@@ -1,0 +1,5465 @@
+{
+ "version": 1,
+ "files": [
+  {
+   "path": "cstrike/cached.wad",
+   "file": "game/cached.wad.br",
+   "size": 129636,
+   "sha256": "2d766ef964049f0a6be6644b12c5d2f628cbfc63cfb8106e7df01caa31f90588"
+  },
+  {
+   "path": "cstrike/classes/ak47.txt",
+   "file": "hud/classes/ak47.txt.br",
+   "size": 381,
+   "sha256": "29a61d4a4449cc2c8c4737972860f192faf0e833cd304d1aca02fd8209ebc49f"
+  },
+  {
+   "path": "cstrike/classes/arctic.txt",
+   "file": "hud/classes/arctic.txt",
+   "size": 100,
+   "sha256": "48d153e0d93813e551735477b1cf0aa3d00c0f23b4cf8e8aa87a69d99ee0956e"
+  },
+  {
+   "path": "cstrike/classes/aug.txt",
+   "file": "hud/classes/aug.txt.br",
+   "size": 382,
+   "sha256": "4e8339485c6764252c29118815377bbdc0439553f35304acaeec485f4246b214"
+  },
+  {
+   "path": "cstrike/classes/autoselect.txt",
+   "file": "hud/classes/autoselect.txt",
+   "size": 47,
+   "sha256": "837ca8e2ac506105b31be37be831448479281c38b6ce46ecb913ef177acd4930"
+  },
+  {
+   "path": "cstrike/classes/awp.txt",
+   "file": "hud/classes/awp.txt.br",
+   "size": 392,
+   "sha256": "a297a4d50f712139c9148b51a09d84ff74ce5c71eb05746e07f0f1eaa893855e"
+  },
+  {
+   "path": "cstrike/classes/deagle.txt",
+   "file": "hud/classes/deagle.txt.br",
+   "size": 379,
+   "sha256": "7708e159d968544290db9c0eca9acdfc87699d7f0947683272dee1e4fea9e4a5"
+  },
+  {
+   "path": "cstrike/classes/defuser.txt",
+   "file": "hud/classes/defuser.txt.br",
+   "size": 226,
+   "sha256": "8ae36abe941752f7ac5e863f134863394e72fe33de31426b880dba80000d193c"
+  },
+  {
+   "path": "cstrike/classes/elite.txt",
+   "file": "hud/classes/elite.txt.br",
+   "size": 378,
+   "sha256": "14183442cda3d1441944ac394e644d425b5a3955b78c00390d55227a1e1cc7c2"
+  },
+  {
+   "path": "cstrike/classes/fiveseven.txt",
+   "file": "hud/classes/fiveseven.txt.br",
+   "size": 376,
+   "sha256": "1b008574dde4170e60cda0bc3dd109b96ee4c47a7b394d3da1e96d6a85e60a58"
+  },
+  {
+   "path": "cstrike/classes/flashbang.txt",
+   "file": "hud/classes/flashbang.txt.br",
+   "size": 299,
+   "sha256": "403c398d9af6c6cbf033014ca44fa851b7506935e37424144e7c2e0141d8ddf5"
+  },
+  {
+   "path": "cstrike/classes/g3sg1.txt",
+   "file": "hud/classes/g3sg1.txt.br",
+   "size": 386,
+   "sha256": "d71738dc04c6957f95f5ee9e25660003e1dee6c1b8d0df4e0a601b8f67ee17a7"
+  },
+  {
+   "path": "cstrike/classes/gign.txt",
+   "file": "hud/classes/gign.txt.br",
+   "size": 264,
+   "sha256": "0ea63168c4ba2064bc928811b19e6d44904fbaf31e560861e65b75e561c4e6ab"
+  },
+  {
+   "path": "cstrike/classes/glock18.txt",
+   "file": "hud/classes/glock18.txt.br",
+   "size": 378,
+   "sha256": "fd8409d05721d16c645e5175d080faad93f28992059789720b397a8ccdabe580"
+  },
+  {
+   "path": "cstrike/classes/gsg9.txt",
+   "file": "hud/classes/gsg9.txt",
+   "size": 139,
+   "sha256": "c80b63d188acf8e5345bedfe62fa225f9d7c43b20d6f95b4d979b4124fedfb96"
+  },
+  {
+   "path": "cstrike/classes/guerilla.txt",
+   "file": "hud/classes/guerilla.txt.br",
+   "size": 229,
+   "sha256": "50166583a4ccd1f17e274a9b8e9d9f3dc1c772c47bc62dbabe9ecb739d78fbac"
+  },
+  {
+   "path": "cstrike/classes/hegrenade.txt",
+   "file": "hud/classes/hegrenade.txt.br",
+   "size": 228,
+   "sha256": "7a63ed605b0609865f956b72a6b3819311ffe996b328a878910d4977b6805a4c"
+  },
+  {
+   "path": "cstrike/classes/kevlar.txt",
+   "file": "hud/classes/kevlar.txt.br",
+   "size": 211,
+   "sha256": "60c60a473fe9e75270fda3e2372bf8060d3ea5348c99f5450ad5ceebedc41f0f"
+  },
+  {
+   "path": "cstrike/classes/kevlar_helmet.txt",
+   "file": "hud/classes/kevlar_helmet.txt.br",
+   "size": 240,
+   "sha256": "31472f345655037b9eb5c7bfdf2238996b8c6b720d6e1a1be4fbb0933120c05a"
+  },
+  {
+   "path": "cstrike/classes/leet.txt",
+   "file": "hud/classes/leet.txt",
+   "size": 90,
+   "sha256": "fe1b80b8bdf14d50c0d64df8812cf7fcd62a1fab3691f895aa460195e3daabd5"
+  },
+  {
+   "path": "cstrike/classes/m249.txt",
+   "file": "hud/classes/m249.txt.br",
+   "size": 383,
+   "sha256": "52ddb33249638f78568676de397a810c5c01a0f0d3d615aa38a0cd9ee9ca2ea4"
+  },
+  {
+   "path": "cstrike/classes/m3.txt",
+   "file": "hud/classes/m3.txt.br",
+   "size": 382,
+   "sha256": "6f98e519fbe7bd7b4dd9e33877982c3deac9d04f2165df1862a242f6c33868e2"
+  },
+  {
+   "path": "cstrike/classes/m4a1.txt",
+   "file": "hud/classes/m4a1.txt.br",
+   "size": 405,
+   "sha256": "306b28a9db4f48d87d94a2d984a577803cb21f09a9b1565a28a1eaf40873aa73"
+  },
+  {
+   "path": "cstrike/classes/mac10.txt",
+   "file": "hud/classes/mac10.txt.br",
+   "size": 399,
+   "sha256": "981a7f12c23f981ec5c1a9be203df5ca2e78214d7e8445ed58637caeb32906ab"
+  },
+  {
+   "path": "cstrike/classes/mp5.txt",
+   "file": "hud/classes/mp5.txt.br",
+   "size": 386,
+   "sha256": "1e68624684f90bd847a0e40319a8143976a11daab0511af0a5c2dbfd40993a82"
+  },
+  {
+   "path": "cstrike/classes/nightvision.txt",
+   "file": "hud/classes/nightvision.txt.br",
+   "size": 254,
+   "sha256": "5945dcf6a1975b04c8ec4ff1addc7a125bad5dfe15e19f3f472d452cc4694434"
+  },
+  {
+   "path": "cstrike/classes/p228.txt",
+   "file": "hud/classes/p228.txt.br",
+   "size": 390,
+   "sha256": "e01baadc11299e6a4d2e475717d85406e54227d3333c973249f76d650302996b"
+  },
+  {
+   "path": "cstrike/classes/p90.txt",
+   "file": "hud/classes/p90.txt.br",
+   "size": 380,
+   "sha256": "a24062cb74049628eb7056b0d11c83875ee6f49576ed051ff21c9aa15b5d5ad7"
+  },
+  {
+   "path": "cstrike/classes/sas.txt",
+   "file": "hud/classes/sas.txt.br",
+   "size": 243,
+   "sha256": "2e7159e6ece800111fb9e800f3a8765dea0bc82ddccd2b6d780158ec45ce2ae1"
+  },
+  {
+   "path": "cstrike/classes/scout.txt",
+   "file": "hud/classes/scout.txt.br",
+   "size": 376,
+   "sha256": "d445c51952cd48a6c57a7be0d0a420cb19ae73b9577e4c8bfdd947be71e23035"
+  },
+  {
+   "path": "cstrike/classes/sg550.txt",
+   "file": "hud/classes/sg550.txt.br",
+   "size": 385,
+   "sha256": "3f3638caf3ee10df3ff4e6adf7c294bab671a2b331445e5b49c3b1093f08f078"
+  },
+  {
+   "path": "cstrike/classes/sg552.txt",
+   "file": "hud/classes/sg552.txt.br",
+   "size": 388,
+   "sha256": "59563c13767755ce6109e14e52638e5ea0ad20cfca25c70b87a1fc6fda93baee"
+  },
+  {
+   "path": "cstrike/classes/smokegrenade.txt",
+   "file": "hud/classes/smokegrenade.txt.br",
+   "size": 262,
+   "sha256": "0f92c67cde55ffc473d0ccc37b08a5b7bcbd80a973d33b93f52ccec81b0f830a"
+  },
+  {
+   "path": "cstrike/classes/terror.txt",
+   "file": "hud/classes/terror.txt.br",
+   "size": 228,
+   "sha256": "6f167bbfeb712410a002805e4cfe0fc7476fa1482375887c4c31eae7b24028da"
+  },
+  {
+   "path": "cstrike/classes/tmp.txt",
+   "file": "hud/classes/tmp.txt.br",
+   "size": 386,
+   "sha256": "8d7f52e24022a715dafc4f3db24289543496abe1b43c324b491806af4b78e1d2"
+  },
+  {
+   "path": "cstrike/classes/ump45.txt",
+   "file": "hud/classes/ump45.txt.br",
+   "size": 382,
+   "sha256": "3125fd02e86e58a886b55d93d5f99591b10f15ef28fd4722526255885cf56299"
+  },
+  {
+   "path": "cstrike/classes/urban.txt",
+   "file": "hud/classes/urban.txt.br",
+   "size": 225,
+   "sha256": "986e1ec110e7e81fc32e4d02743ec3e4b8e1d6528a41e933cfd136b81079d397"
+  },
+  {
+   "path": "cstrike/classes/usp.txt",
+   "file": "hud/classes/usp.txt.br",
+   "size": 376,
+   "sha256": "b6d0dfdba00f864480d837a7145cfda52b7810828c8c54a742f65ef989b84dd7"
+  },
+  {
+   "path": "cstrike/classes/xm1014.txt",
+   "file": "hud/classes/xm1014.txt.br",
+   "size": 385,
+   "sha256": "6c69c6a326e34474fdc831a1063125dd789c9d5a406c51fad49d66d2f3aa2b7e"
+  },
+  {
+   "path": "cstrike/commandmenu.txt",
+   "file": "game/commandmenu.txt.br",
+   "size": 7969,
+   "sha256": "1e0d83c21db092f7288218229f4fdbe390c4f9087b564e828474c9623b02cae3"
+  },
+  {
+   "path": "cstrike/cs_dust.wad",
+   "file": "game/cs_dust.wad.br",
+   "size": 1055884,
+   "sha256": "f6f5b83318d5445a0c44b1c783dfcb04dba568e5670c9271cf1f93071787fa19"
+  },
+  {
+   "path": "cstrike/decals.wad",
+   "file": "game/decals.wad.br",
+   "size": 947444,
+   "sha256": "dbe57250951999b4b664652b3a5bed5f5c8d28836d9132d85ade5e9eeb674fab"
+  },
+  {
+   "path": "cstrike/delta.lst",
+   "file": "game/delta.lst.br",
+   "size": 12105,
+   "sha256": "09f613284de52fb1e770bca418bbbaa134c49bc8c31822e5566d5dc73ae10ba7"
+  },
+  {
+   "path": "cstrike/events/ak47.sc",
+   "file": "events/ak47.sc",
+   "size": 9,
+   "sha256": "89a0f0c5f04ea6da99b4a48fb642b968d32350aa3e6697da24d2736b7bb195d0"
+  },
+  {
+   "path": "cstrike/events/aug.sc",
+   "file": "events/aug.sc",
+   "size": 11,
+   "sha256": "2092e6c9862b42fe817a552f0ecf05a58a2609b2424402404a796c325bdf2098"
+  },
+  {
+   "path": "cstrike/events/awp.sc",
+   "file": "events/awp.sc",
+   "size": 9,
+   "sha256": "89a0f0c5f04ea6da99b4a48fb642b968d32350aa3e6697da24d2736b7bb195d0"
+  },
+  {
+   "path": "cstrike/events/createsmoke.sc",
+   "file": "events/createsmoke.sc",
+   "size": 9,
+   "sha256": "89a0f0c5f04ea6da99b4a48fb642b968d32350aa3e6697da24d2736b7bb195d0"
+  },
+  {
+   "path": "cstrike/events/deagle.sc",
+   "file": "events/deagle.sc",
+   "size": 11,
+   "sha256": "2092e6c9862b42fe817a552f0ecf05a58a2609b2424402404a796c325bdf2098"
+  },
+  {
+   "path": "cstrike/events/decal_reset.sc",
+   "file": "events/decal_reset.sc",
+   "size": 9,
+   "sha256": "89a0f0c5f04ea6da99b4a48fb642b968d32350aa3e6697da24d2736b7bb195d0"
+  },
+  {
+   "path": "cstrike/events/elite_left.sc",
+   "file": "events/elite_left.sc",
+   "size": 11,
+   "sha256": "2092e6c9862b42fe817a552f0ecf05a58a2609b2424402404a796c325bdf2098"
+  },
+  {
+   "path": "cstrike/events/elite_right.sc",
+   "file": "events/elite_right.sc",
+   "size": 11,
+   "sha256": "2092e6c9862b42fe817a552f0ecf05a58a2609b2424402404a796c325bdf2098"
+  },
+  {
+   "path": "cstrike/events/fiveseven.sc",
+   "file": "events/fiveseven.sc",
+   "size": 9,
+   "sha256": "89a0f0c5f04ea6da99b4a48fb642b968d32350aa3e6697da24d2736b7bb195d0"
+  },
+  {
+   "path": "cstrike/events/g3sg1.sc",
+   "file": "events/g3sg1.sc",
+   "size": 9,
+   "sha256": "89a0f0c5f04ea6da99b4a48fb642b968d32350aa3e6697da24d2736b7bb195d0"
+  },
+  {
+   "path": "cstrike/events/glock18.sc",
+   "file": "events/glock18.sc",
+   "size": 9,
+   "sha256": "89a0f0c5f04ea6da99b4a48fb642b968d32350aa3e6697da24d2736b7bb195d0"
+  },
+  {
+   "path": "cstrike/events/knife.sc",
+   "file": "events/knife.sc",
+   "size": 9,
+   "sha256": "89a0f0c5f04ea6da99b4a48fb642b968d32350aa3e6697da24d2736b7bb195d0"
+  },
+  {
+   "path": "cstrike/events/m249.sc",
+   "file": "events/m249.sc",
+   "size": 11,
+   "sha256": "2092e6c9862b42fe817a552f0ecf05a58a2609b2424402404a796c325bdf2098"
+  },
+  {
+   "path": "cstrike/events/m3.sc",
+   "file": "events/m3.sc",
+   "size": 11,
+   "sha256": "2092e6c9862b42fe817a552f0ecf05a58a2609b2424402404a796c325bdf2098"
+  },
+  {
+   "path": "cstrike/events/m4a1.sc",
+   "file": "events/m4a1.sc",
+   "size": 11,
+   "sha256": "2092e6c9862b42fe817a552f0ecf05a58a2609b2424402404a796c325bdf2098"
+  },
+  {
+   "path": "cstrike/events/mac10.sc",
+   "file": "events/mac10.sc",
+   "size": 9,
+   "sha256": "89a0f0c5f04ea6da99b4a48fb642b968d32350aa3e6697da24d2736b7bb195d0"
+  },
+  {
+   "path": "cstrike/events/mp5n.sc",
+   "file": "events/mp5n.sc",
+   "size": 11,
+   "sha256": "2092e6c9862b42fe817a552f0ecf05a58a2609b2424402404a796c325bdf2098"
+  },
+  {
+   "path": "cstrike/events/p228.sc",
+   "file": "events/p228.sc",
+   "size": 11,
+   "sha256": "2092e6c9862b42fe817a552f0ecf05a58a2609b2424402404a796c325bdf2098"
+  },
+  {
+   "path": "cstrike/events/p90.sc",
+   "file": "events/p90.sc",
+   "size": 11,
+   "sha256": "2092e6c9862b42fe817a552f0ecf05a58a2609b2424402404a796c325bdf2098"
+  },
+  {
+   "path": "cstrike/events/scout.sc",
+   "file": "events/scout.sc",
+   "size": 9,
+   "sha256": "89a0f0c5f04ea6da99b4a48fb642b968d32350aa3e6697da24d2736b7bb195d0"
+  },
+  {
+   "path": "cstrike/events/sg550.sc",
+   "file": "events/sg550.sc",
+   "size": 9,
+   "sha256": "89a0f0c5f04ea6da99b4a48fb642b968d32350aa3e6697da24d2736b7bb195d0"
+  },
+  {
+   "path": "cstrike/events/sg552.sc",
+   "file": "events/sg552.sc",
+   "size": 9,
+   "sha256": "89a0f0c5f04ea6da99b4a48fb642b968d32350aa3e6697da24d2736b7bb195d0"
+  },
+  {
+   "path": "cstrike/events/tmp.sc",
+   "file": "events/tmp.sc",
+   "size": 9,
+   "sha256": "89a0f0c5f04ea6da99b4a48fb642b968d32350aa3e6697da24d2736b7bb195d0"
+  },
+  {
+   "path": "cstrike/events/ump45.sc",
+   "file": "events/ump45.sc",
+   "size": 9,
+   "sha256": "89a0f0c5f04ea6da99b4a48fb642b968d32350aa3e6697da24d2736b7bb195d0"
+  },
+  {
+   "path": "cstrike/events/usp.sc",
+   "file": "events/usp.sc",
+   "size": 11,
+   "sha256": "2092e6c9862b42fe817a552f0ecf05a58a2609b2424402404a796c325bdf2098"
+  },
+  {
+   "path": "cstrike/events/vehicle.sc",
+   "file": "events/vehicle.sc",
+   "size": 9,
+   "sha256": "89a0f0c5f04ea6da99b4a48fb642b968d32350aa3e6697da24d2736b7bb195d0"
+  },
+  {
+   "path": "cstrike/events/xm1014.sc",
+   "file": "events/xm1014.sc",
+   "size": 9,
+   "sha256": "89a0f0c5f04ea6da99b4a48fb642b968d32350aa3e6697da24d2736b7bb195d0"
+  },
+  {
+   "path": "cstrike/gfx/env/Desbk.tga",
+   "file": "maps/sky/Desbk.tga.br",
+   "size": 262188,
+   "sha256": "fc59b40b15ca79ee2c8896fe105f56a5e417f1701535a286b862547470e28b70"
+  },
+  {
+   "path": "cstrike/gfx/env/Desdn.tga",
+   "file": "maps/sky/Desdn.tga.br",
+   "size": 262188,
+   "sha256": "7c8b2a82350af60257003114899f81859d3929cdff48eea6cbf10e1c77fe9ff4"
+  },
+  {
+   "path": "cstrike/gfx/env/Desft.tga",
+   "file": "maps/sky/Desft.tga.br",
+   "size": 262188,
+   "sha256": "b88bb20225f781f41a5d65e6e984e658390a7e5a8754db74372479638f94e003"
+  },
+  {
+   "path": "cstrike/gfx/env/Deslf.tga",
+   "file": "maps/sky/Deslf.tga.br",
+   "size": 262188,
+   "sha256": "e162c7371d74a94d8b9ae01381861e5f4677fa0d31d0eda4c331d928b5943cc7"
+  },
+  {
+   "path": "cstrike/gfx/env/Desrt.tga",
+   "file": "maps/sky/Desrt.tga.br",
+   "size": 262188,
+   "sha256": "a97fec049ec866a5281015f7711cb114b9c7fb7012dae89978a6c7d449b00ab5"
+  },
+  {
+   "path": "cstrike/gfx/env/Desup.tga",
+   "file": "maps/sky/Desup.tga.br",
+   "size": 262188,
+   "sha256": "f726e6882bdb6a768e83036646169f738eed69ae05b35954300ef05278733f22"
+  },
+  {
+   "path": "cstrike/gfx/shell/btns_main.bmp",
+   "file": "menu/btns_main.bmp.br",
+   "size": 865008,
+   "sha256": "c47f1d452bc69148e08ffe83124c08370764f9d54173ff600930ef60d015ebbb"
+  },
+  {
+   "path": "cstrike/gfx/shell/colors.lst",
+   "file": "menu/colors.lst",
+   "size": 178,
+   "sha256": "17edb81bc5d3ebd4d1099bc70128a6fe41cbded526191cb572cdee667751d215"
+  },
+  {
+   "path": "cstrike/gfx/shell/divider.bmp",
+   "file": "menu/divider.bmp.br",
+   "size": 1496,
+   "sha256": "9a2629e3d0f1c895002cd25a99833603ac9fcf0353b3bf2f4300f24fcaaadc93"
+  },
+  {
+   "path": "cstrike/gfx/shell/dnarrowf.bmp",
+   "file": "menu/dnarrowf.bmp.br",
+   "size": 1336,
+   "sha256": "d39c4ca19d1dac26d1a5cdd4f5124b8deb69203edfd6083411e05d343d953dce"
+  },
+  {
+   "path": "cstrike/gfx/shell/dnarrowp.bmp",
+   "file": "menu/dnarrowp.bmp.br",
+   "size": 1336,
+   "sha256": "726ecab991c885c848b874d9bc2a49c7be88b73ef961b62bce9ab8550dec9383"
+  },
+  {
+   "path": "cstrike/gfx/shell/down.bmp",
+   "file": "menu/down.bmp.br",
+   "size": 248,
+   "sha256": "6a0f2663977b3b7e70172c878c3312241c01567fa6dbc2978407065096b38b1c"
+  },
+  {
+   "path": "cstrike/gfx/shell/favorite.bmp",
+   "file": "menu/favorite.bmp.br",
+   "size": 824,
+   "sha256": "28e286002a719a79169723cc6fcd6bc55c229e2c04d3adc1224c8cfc22ce928b"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_advanced.bmp",
+   "file": "menu/head_advanced.bmp.br",
+   "size": 37880,
+   "sha256": "caacea54773ab32d045a8e943ee36ed11fd7a667e0c574a9dfedc6c13da406dc"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_advoptions.bmp",
+   "file": "menu/head_advoptions.bmp.br",
+   "size": 37880,
+   "sha256": "caacea54773ab32d045a8e943ee36ed11fd7a667e0c574a9dfedc6c13da406dc"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_audio.bmp",
+   "file": "menu/head_audio.bmp.br",
+   "size": 37880,
+   "sha256": "442edb7712517b6655a7d8bfb335dfd2235e80f04e66ae20b412ed9d0bc8602f"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_config.bmp",
+   "file": "menu/head_config.bmp.br",
+   "size": 37880,
+   "sha256": "29e832b669458faa9b9423eaabc26d9037982563d05c7d0b32e21c619f9f5cf9"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_controls.bmp",
+   "file": "menu/head_controls.bmp.br",
+   "size": 37880,
+   "sha256": "b4e746b20d20544b8660b9ea57f83f23a48374bf19b5e5265ea6362745feefa3"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_creategame.bmp",
+   "file": "menu/head_creategame.bmp.br",
+   "size": 37880,
+   "sha256": "1329a96c1521ea15614a5a64f5b44c92bd0a195abef8ce6783ec53e0ee099c68"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_createroom.bmp",
+   "file": "menu/head_createroom.bmp.br",
+   "size": 37880,
+   "sha256": "dc11cdcd12b924c2b92dbccf855492c17412d79760b491a3f5060a5d4fc88bc5"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_custom.bmp",
+   "file": "menu/head_custom.bmp.br",
+   "size": 37880,
+   "sha256": "1411df278844fc23e43c86b1de0cf6c68ab14d1d0492cc4c757a78ee74bfb55c"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_customize.bmp",
+   "file": "menu/head_customize.bmp.br",
+   "size": 37880,
+   "sha256": "714eafbb2630d956cdc51b4da1c7b871a81917b2348e77ee5f09ca6313a91cc5"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_filter.bmp",
+   "file": "menu/head_filter.bmp.br",
+   "size": 37880,
+   "sha256": "925f54755a2a079a69bb404d434f5de2721e4375e7848be7983194da5eac62e3"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_gameopts.bmp",
+   "file": "menu/head_gameopts.bmp.br",
+   "size": 33080,
+   "sha256": "f55f9f199280bfb5cdcd4c3fd882faacf54f46dc36c3b725804367ecec8f9de4"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_gore.bmp",
+   "file": "menu/head_gore.bmp.br",
+   "size": 37880,
+   "sha256": "79da28f0af5587f00aa17e2545d190a5f9baf370801372ac28d22685b5b34eeb"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_inetgames.bmp",
+   "file": "menu/head_inetgames.bmp.br",
+   "size": 37880,
+   "sha256": "ccbc8bde95273f44d7f6ed3d3592acb61f5a412f05730731893048c4a3143da5"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_keyboard.bmp",
+   "file": "menu/head_keyboard.bmp.br",
+   "size": 33080,
+   "sha256": "19953fd58e2569a489731daa7017c4e2af4917f178e7f1ad158e5ac7ee06900d"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_lan.bmp",
+   "file": "menu/head_lan.bmp.br",
+   "size": 37880,
+   "sha256": "cada42c9e2aa611f6bfce5762eef6db29b116223924ce79679f80c6d496dc876"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_load.bmp",
+   "file": "menu/head_load.bmp.br",
+   "size": 37880,
+   "sha256": "93480eceec3479fecff1dcf47bca4441d7bc707583bd260d161eb93fb9355d4a"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_multi.bmp",
+   "file": "menu/head_multi.bmp.br",
+   "size": 37880,
+   "sha256": "776034700ca9ec4169098e9c87fc1bee40b4021cd58f347c0d1bbd158766183a"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_readme.bmp",
+   "file": "menu/head_readme.bmp.br",
+   "size": 37880,
+   "sha256": "835a3dc1fc58bf2572a242403e8c4d5f211b3c63a38735bebb9628658d93d687"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_room.bmp",
+   "file": "menu/head_room.bmp.br",
+   "size": 37878,
+   "sha256": "31e85241ba6ab1771cc35f8e7dcf7a997f023a365a8bf38095d4a8b6cbb0aab0"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_rooms.bmp",
+   "file": "menu/head_rooms.bmp.br",
+   "size": 37880,
+   "sha256": "9b6457a034b8be4bfc0a7879b6d486225e0d81a2431bd2029991bffaaf553893"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_save.bmp",
+   "file": "menu/head_save.bmp.br",
+   "size": 37880,
+   "sha256": "80d07edd543d8890e0bd79a227ec5f2591f2caa14c8fdb801aba5f2476def678"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_saveload.bmp",
+   "file": "menu/head_saveload.bmp.br",
+   "size": 37880,
+   "sha256": "35c3f27ef39bb96d76e96872ea9621fc2b15b020b7e01299fd4af00fe21f7e9f"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_specgames.bmp",
+   "file": "menu/head_specgames.bmp.br",
+   "size": 37880,
+   "sha256": "1a1b748f4fa884a247d4bce9773f696c8e1172c7eaf67e89c47139b8145b6049"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_video.bmp",
+   "file": "menu/head_video.bmp.br",
+   "size": 37880,
+   "sha256": "6b7420ab06bbf2b84b0467f8ccc02b44c0b534290f61818bd1e45e880e8f9edf"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_vidmodes.bmp",
+   "file": "menu/head_vidmodes.bmp.br",
+   "size": 37880,
+   "sha256": "b2d0dff3fc118eccf823d4de9ca332a2a4ec23202c759c34d6f4a9ee229d38df"
+  },
+  {
+   "path": "cstrike/gfx/shell/head_vidoptions.bmp",
+   "file": "menu/head_vidoptions.bmp.br",
+   "size": 37880,
+   "sha256": "f1e8287fca788cdfe4427868eee9568478812f806d4bea9709110a821f094342"
+  },
+  {
+   "path": "cstrike/gfx/shell/kb_act.lst",
+   "file": "menu/kb_act.lst.br",
+   "size": 2306,
+   "sha256": "f969074e7ce44697ff37f6c50607b06d282bba6ccbf5b6e92268921f2d31f13a"
+  },
+  {
+   "path": "cstrike/gfx/shell/kb_def.lst",
+   "file": "menu/kb_def.lst.br",
+   "size": 1342,
+   "sha256": "ee47bdd0ef4f95abaaf4ec733db5b668c7794903b082a88a5fff915e5df34106"
+  },
+  {
+   "path": "cstrike/gfx/shell/larrowflyover.bmp",
+   "file": "menu/larrowflyover.bmp.br",
+   "size": 1336,
+   "sha256": "fe1d6d22eb09e65e720268270e9e47b545a99865949862787904609dbd24c367"
+  },
+  {
+   "path": "cstrike/gfx/shell/larrowpressed.bmp",
+   "file": "menu/larrowpressed.bmp.br",
+   "size": 1336,
+   "sha256": "3dd121aaa8b8430ef114bb5b8d76cfb47fc2ca789c4e4f1d46c7af004cf045e0"
+  },
+  {
+   "path": "cstrike/gfx/shell/rarrowflyover.bmp",
+   "file": "menu/rarrowflyover.bmp.br",
+   "size": 1336,
+   "sha256": "10293dc9a5fd81796b2521030eca4d1ddb7576ed811a27a3ada9ff85bad4b39c"
+  },
+  {
+   "path": "cstrike/gfx/shell/rarrowpressed.bmp",
+   "file": "menu/rarrowpressed.bmp.br",
+   "size": 1336,
+   "sha256": "aad4b3cc49c617d83a97c85325ab0be1a17c6e68892cda3c7a351e84dbf5784b"
+  },
+  {
+   "path": "cstrike/gfx/shell/sm_dnarf.bmp",
+   "file": "menu/sm_dnarf.bmp.br",
+   "size": 1320,
+   "sha256": "b4dcebcfb6c9ec6aa14f2f4e213bacc36eb62a2ad853aa108f8d2e233c5de57b"
+  },
+  {
+   "path": "cstrike/gfx/shell/splash.bmp",
+   "file": "menu/splash.bmp.br",
+   "size": 921656,
+   "sha256": "5ab028146603049b76de4b63d5b6d99166cedb29ec7d08680f06f25c38ea94c5"
+  },
+  {
+   "path": "cstrike/gfx/shell/strings.lst",
+   "file": "menu/strings.lst.br",
+   "size": 1026,
+   "sha256": "e6ce7942a8b332d68dc9b707c5afd96d326ab97ecfe5280622f55f4751ca9fb4"
+  },
+  {
+   "path": "cstrike/gfx/shell/uparrowf.bmp",
+   "file": "menu/uparrowf.bmp.br",
+   "size": 1336,
+   "sha256": "9b6cb782f14a70c92f97238fedc069d5515fee358a6e89d8da74136b51ed6784"
+  },
+  {
+   "path": "cstrike/gfx/shell/uparrowp.bmp",
+   "file": "menu/uparrowp.bmp.br",
+   "size": 1336,
+   "sha256": "d6fc96a0170dd9f7718b6d3b3b190cf49228f9721303ef4b198cf3d4a98dd100"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_ak47.tga",
+   "file": "hud/640_ak47.tga.br",
+   "size": 65580,
+   "sha256": "d287252f632c3c72a8f8ca97af0333b15edfdfb9fcb9bf0debe3bba087421aef"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_arctic.tga",
+   "file": "hud/640_arctic.tga.br",
+   "size": 131116,
+   "sha256": "ad137d8d6f609ac3f97646ced781620623de2ffe12d8c7d1c629335db01f2a63"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_aug.tga",
+   "file": "hud/640_aug.tga.br",
+   "size": 65580,
+   "sha256": "c6359e4d4817a90edff7fdf5822f08db8739747eabb8cd9f903bc32c6dcadc6d"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_awp.tga",
+   "file": "hud/640_awp.tga.br",
+   "size": 65580,
+   "sha256": "67d48d92c4c9f9807905b0a949f89b87e5cba4f2e21c6a34f452f9eb51b79332"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_ct_random.tga",
+   "file": "hud/640_ct_random.tga.br",
+   "size": 131116,
+   "sha256": "8a2a3fde9dd461e0d8655f35708352f393595c15f7f1bcd59e28ad0ac6f5c869"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_deagle.tga",
+   "file": "hud/640_deagle.tga.br",
+   "size": 65580,
+   "sha256": "cffc81bd58e15ca2e1ab848e91fe7bdd0dd42927599adffb64df524a00f60e90"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_elite.tga",
+   "file": "hud/640_elite.tga.br",
+   "size": 65580,
+   "sha256": "84d7fdd49b801b7b1df31b07adecf14fe26bb1ce954b730f2eac79bc3208ae04"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_fiveseven.tga",
+   "file": "hud/640_fiveseven.tga.br",
+   "size": 65580,
+   "sha256": "10281199993d16a9de744d2ed50d8603b5b2b3d858936ce7fb8162ceb22662d1"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_flashbang.tga",
+   "file": "hud/640_flashbang.tga.br",
+   "size": 65580,
+   "sha256": "7d58e3a4c9c41c08da727d98b405a688558dd47d89e10391d8311a7addb1355b"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_g3sg1.tga",
+   "file": "hud/640_g3sg1.tga.br",
+   "size": 65580,
+   "sha256": "a424d3d2d7b257833ba5aedd628de07ebd7eee40ff36653853670098207fddc8"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_gign.tga",
+   "file": "hud/640_gign.tga.br",
+   "size": 131116,
+   "sha256": "44cc719aa9f7d33d18d88ca4a0dd6f451038740bab901d0920deabeac4ce8b49"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_glock18.tga",
+   "file": "hud/640_glock18.tga.br",
+   "size": 65580,
+   "sha256": "c36ff13a9f97308646849fc5ad1d4bf7f38e6bff4e2a1932e75296f21625135f"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_gsg9.tga",
+   "file": "hud/640_gsg9.tga.br",
+   "size": 131116,
+   "sha256": "612748864785787d5c003ad13fa4ffeb33913e71c0d7858e5bccd0e7dbc2a282"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_guerilla.tga",
+   "file": "hud/640_guerilla.tga.br",
+   "size": 131116,
+   "sha256": "7362e7ce8f5d812aea04337a4c4096f5a728570cc9667ce8a4f69f2393097d3c"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_hegrenade.tga",
+   "file": "hud/640_hegrenade.tga.br",
+   "size": 65580,
+   "sha256": "ddfab34442b605cdef772ea142c2bc36c00bfcfdbb23e2ff2125d7a73a8735c7"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_leet.tga",
+   "file": "hud/640_leet.tga.br",
+   "size": 131116,
+   "sha256": "03d1f7ca0d8c717147ecf3c8512e6c61806431d85e45a5857ad07e9daa9fc146"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_m249.tga",
+   "file": "hud/640_m249.tga.br",
+   "size": 65580,
+   "sha256": "5d58cc28be9ea4a5789973b9e5a4279149f7da75ecf4aedf3cbcab315dc0c1ef"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_m3.tga",
+   "file": "hud/640_m3.tga.br",
+   "size": 65580,
+   "sha256": "e83aa5a8757f2f22abb704ebb9a58e4b524895b1a59a7c81d2b2f744767d78ff"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_m4a1.tga",
+   "file": "hud/640_m4a1.tga.br",
+   "size": 65580,
+   "sha256": "2335e24e7687832496a8c7b6926901c888cfadeee291c15b2ec4ee19ffc8a305"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_mac10.tga",
+   "file": "hud/640_mac10.tga.br",
+   "size": 65580,
+   "sha256": "cf4f4d32565846656207f92849b6334c4b3ef2e9a88448c758691d5df909b1bc"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_mp5.tga",
+   "file": "hud/640_mp5.tga.br",
+   "size": 65580,
+   "sha256": "078b64c0fcab7f4481998d450ec9384dacea88f332cc3116b17205d9462a4290"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_p228.tga",
+   "file": "hud/640_p228.tga.br",
+   "size": 65580,
+   "sha256": "f3f83be150709aff475696b6890b18a8c79190374b18d50a4dab70e0c4745482"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_p90.tga",
+   "file": "hud/640_p90.tga.br",
+   "size": 65580,
+   "sha256": "8172c8806d82064fc27cbefaa24228ae61a8f1369391b8a9473de9973faffd27"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_sas.tga",
+   "file": "hud/640_sas.tga.br",
+   "size": 131116,
+   "sha256": "3a30095db2a9e9cc0714fbda7e6136973e660bacc3be21907afc7b9fb14ffc37"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_scout.tga",
+   "file": "hud/640_scout.tga.br",
+   "size": 65580,
+   "sha256": "fe5ec6e97406d473a053bbb500f4486f2d4fc25edd10edcd69115a82c9bf0751"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_sg550.tga",
+   "file": "hud/640_sg550.tga.br",
+   "size": 65580,
+   "sha256": "636678d0d38f950428d70f3a97430e50fbdb0955930b5eb1ed42c0051763a8dd"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_sg552.tga",
+   "file": "hud/640_sg552.tga.br",
+   "size": 65580,
+   "sha256": "e390a583980a6b6fa404265eb840fa92613d752ff836082a56157bf467591cac"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_smokegrenade.tga",
+   "file": "hud/640_smokegrenade.tga.br",
+   "size": 65580,
+   "sha256": "f1e58ae35e59b537e9d2b7186b16fa45746543a55111ed1a3dc306f2f3c5e398"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_t_random.tga",
+   "file": "hud/640_t_random.tga.br",
+   "size": 131116,
+   "sha256": "4a2ce3520e050f78ac4797af9c10f4c9f4df826af61ed9727d0dc2e5167c36a5"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_terror.tga",
+   "file": "hud/640_terror.tga.br",
+   "size": 131116,
+   "sha256": "5d58ea82c3f58616d61a69fd2a27c94cfefce8d66c67f9c5e75dc1e575324856"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_tmp.tga",
+   "file": "hud/640_tmp.tga.br",
+   "size": 65580,
+   "sha256": "f532da09196f6683146b7f89186ca724af80efc099508b1cc159391fe6846ac1"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_ump45.tga",
+   "file": "hud/640_ump45.tga.br",
+   "size": 65580,
+   "sha256": "f3c9ba50b6aa18dc2c4586dd4de7d85572bcf4d97a97b67a951b00eb256f325a"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_urban.tga",
+   "file": "hud/640_urban.tga.br",
+   "size": 131116,
+   "sha256": "86208d44e65fc160b6f7dc291f857572939c5edd3069ab65a31f3e3601b150e9"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_usp.tga",
+   "file": "hud/640_usp.tga.br",
+   "size": 65580,
+   "sha256": "f3e32bd09e872e4eda2fe1b74e8fd23d1783ef32252de59ab3b8c40c75cefb4f"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_vip.tga",
+   "file": "hud/640_vip.tga.br",
+   "size": 131116,
+   "sha256": "4d2030ce6f26748b6e1b5d44408b78c472cd293dafc58e20c188ec13ac3c6d31"
+  },
+  {
+   "path": "cstrike/gfx/vgui/640_xm1014.tga",
+   "file": "hud/640_xm1014.tga.br",
+   "size": 65580,
+   "sha256": "b40590e3c90f190fecb1731dbe4ff601bc63e93ffb4b2617e2c806c74dfde929"
+  },
+  {
+   "path": "cstrike/liblist.gam",
+   "file": "game/liblist.gam.br",
+   "size": 301,
+   "sha256": "a9c67f0906d3dfd746b92355e2126b42b18930537897bf476290506e07c2265b"
+  },
+  {
+   "path": "cstrike/mapcycle.txt",
+   "file": "game/mapcycle.txt.br",
+   "size": 221,
+   "sha256": "16cec5db724804a956c44007e6329e99a83620880911ffbc307a5833d0163281"
+  },
+  {
+   "path": "cstrike/maps/de_dust.bsp",
+   "file": "maps/de_dust.bsp.br",
+   "size": 1359684,
+   "sha256": "ac94fbda94e4a170b971f05936fe8706cb9aa895e55f7797916dc160171cab11"
+  },
+  {
+   "path": "cstrike/maps/de_dust.txt",
+   "file": "maps/de_dust.txt.br",
+   "size": 434,
+   "sha256": "b251d04182ccad0ed66f0c8f5b0c24938ebd2876c874ad78757c8aae30af3f42"
+  },
+  {
+   "path": "cstrike/media/launch_deny1.wav",
+   "file": "sounds/media/launch_deny1.wav.br",
+   "size": 3062,
+   "sha256": "c80e1ae22325a45302f107899e9feb99b23d2ee867f071745df916a636b60ed6"
+  },
+  {
+   "path": "cstrike/media/launch_deny2.wav",
+   "file": "sounds/media/launch_deny2.wav.br",
+   "size": 2620,
+   "sha256": "343e14613d639ec3ba2a20218825fcfadd36051cbc5079eef126d9a5e885b84d"
+  },
+  {
+   "path": "cstrike/media/launch_dnmenu1.wav",
+   "file": "sounds/media/launch_dnmenu1.wav.br",
+   "size": 10530,
+   "sha256": "ff821788730e6445b676e6fcf0d50cfb5695111d3f568c53f72c3639d5616955"
+  },
+  {
+   "path": "cstrike/media/launch_glow1.wav",
+   "file": "sounds/media/launch_glow1.wav.br",
+   "size": 10534,
+   "sha256": "89bc64b6711ab12cd20a570174dddb6b48b35bb4e953dec8e1b4711a0d985d34"
+  },
+  {
+   "path": "cstrike/media/launch_select1.wav",
+   "file": "sounds/media/launch_select1.wav.br",
+   "size": 7864,
+   "sha256": "ba5cf5deeeddb0eaf97226d673ccf89e96ef6995fab19e14653fb50a94121958"
+  },
+  {
+   "path": "cstrike/media/launch_select2.wav",
+   "file": "sounds/media/launch_select2.wav.br",
+   "size": 7496,
+   "sha256": "d03e68ca394f1cfeff6535de17d4d3a01bd82546bd57430009299eb6f58e8b4c"
+  },
+  {
+   "path": "cstrike/media/launch_upmenu1.wav",
+   "file": "sounds/media/launch_upmenu1.wav.br",
+   "size": 8016,
+   "sha256": "5c5561660c98c8f78cf38fe62a8c27e82db4d36de3b06d240811cf4fb50788df"
+  },
+  {
+   "path": "cstrike/models/p_ak47.mdl",
+   "file": "models/p_ak47.mdl.br",
+   "size": 30740,
+   "sha256": "ac00592dff7f9a9c6ff5a2160b3086d5608907424dc60950a01cda9a679b912a"
+  },
+  {
+   "path": "cstrike/models/p_aug.mdl",
+   "file": "models/p_aug.mdl.br",
+   "size": 28412,
+   "sha256": "db44c009ff7c21890dd2d0d86c203c153d6e1384da5a23b6cf9e1246d3320c86"
+  },
+  {
+   "path": "cstrike/models/p_awp.mdl",
+   "file": "models/p_awp.mdl.br",
+   "size": 23304,
+   "sha256": "fb374b8a1d8daa333fd08bb26594d12b778fe3f0419b5cf88384792b09ab968c"
+  },
+  {
+   "path": "cstrike/models/p_c4.mdl",
+   "file": "models/p_c4.mdl.br",
+   "size": 25760,
+   "sha256": "fbd567e6a58c35be853d1d80d903eaa7d980cf3691b4191484b1040e4ac85106"
+  },
+  {
+   "path": "cstrike/models/p_deagle.mdl",
+   "file": "models/p_deagle.mdl.br",
+   "size": 44156,
+   "sha256": "3b247587dde46643bac76830aff57b9ca69dd4b511e6dce9d8279af84789b774"
+  },
+  {
+   "path": "cstrike/models/p_elite.mdl",
+   "file": "models/p_elite.mdl.br",
+   "size": 41784,
+   "sha256": "fdc1fd799518306aa4a17553d63c85279c779063de758eb4d3d0fabbaae6642a"
+  },
+  {
+   "path": "cstrike/models/p_fiveseven.mdl",
+   "file": "models/p_fiveseven.mdl.br",
+   "size": 42760,
+   "sha256": "5e964245640f6a40f635e9339f257c680e488fa53318b7f832329e67c43c9784"
+  },
+  {
+   "path": "cstrike/models/p_flashbang.mdl",
+   "file": "models/p_flashbang.mdl.br",
+   "size": 30968,
+   "sha256": "d010126f7fb1df20af132fea4668efa49f108b9f95b35c02cb75012505dfc0f1"
+  },
+  {
+   "path": "cstrike/models/p_g3sg1.mdl",
+   "file": "models/p_g3sg1.mdl.br",
+   "size": 24284,
+   "sha256": "007a467a6ce0eb003470f2b2299b5e66512adbaf7a8e5d9a05fc516ec3f55659"
+  },
+  {
+   "path": "cstrike/models/p_glock18.mdl",
+   "file": "models/p_glock18.mdl.br",
+   "size": 14240,
+   "sha256": "b2c686766664e75c34a3810e89d409fde14e601b061a8eaccc3c9bd1fe527bfc"
+  },
+  {
+   "path": "cstrike/models/p_hegrenade.mdl",
+   "file": "models/p_hegrenade.mdl.br",
+   "size": 55832,
+   "sha256": "845c7564af5defe91a81ecef1aad4b216136190f673d86304a74887339bd2f7e"
+  },
+  {
+   "path": "cstrike/models/p_knife.mdl",
+   "file": "models/p_knife.mdl.br",
+   "size": 35896,
+   "sha256": "4955d8879ff350693fa5d50338a25ee417460fe1bdc50e8c8ff79e12154950ef"
+  },
+  {
+   "path": "cstrike/models/p_m249.mdl",
+   "file": "models/p_m249.mdl.br",
+   "size": 26736,
+   "sha256": "707a62063b17a8cf3552d9600ee9ff631730a2bb0c62b6f9432f7e2f873343d1"
+  },
+  {
+   "path": "cstrike/models/p_m3.mdl",
+   "file": "models/p_m3.mdl.br",
+   "size": 19280,
+   "sha256": "e3a8587aaebc14ccb62912c7a7121541c2c550cf642a91b97608aecffdafc290"
+  },
+  {
+   "path": "cstrike/models/p_m4a1.mdl",
+   "file": "models/p_m4a1.mdl.br",
+   "size": 24084,
+   "sha256": "df0ea587ea39997cb0544ae6449b6710f4a57178402c17991473e42d1060c8e6"
+  },
+  {
+   "path": "cstrike/models/p_mac10.mdl",
+   "file": "models/p_mac10.mdl.br",
+   "size": 44532,
+   "sha256": "fc732df86cbb414ebfbe32c069e1626ccfb6f996ccf1dc241777fec2989fdaae"
+  },
+  {
+   "path": "cstrike/models/p_mp5.mdl",
+   "file": "models/p_mp5.mdl.br",
+   "size": 28180,
+   "sha256": "7f897e2dabb28374e512247371ee49e2f3a197974b2fc70fa975eba275f4222a"
+  },
+  {
+   "path": "cstrike/models/p_p228.mdl",
+   "file": "models/p_p228.mdl.br",
+   "size": 38276,
+   "sha256": "d74ce92c1245b66652f133ecfcc58ad8166af7bcce3cf14628b149fb69ad2e47"
+  },
+  {
+   "path": "cstrike/models/p_p90.mdl",
+   "file": "models/p_p90.mdl.br",
+   "size": 30828,
+   "sha256": "e5420a1b3725c621cfeda56ac501e2a0263e11ae19e9dbb0c0a9f616e5c85706"
+  },
+  {
+   "path": "cstrike/models/p_scout.mdl",
+   "file": "models/p_scout.mdl.br",
+   "size": 17112,
+   "sha256": "541bf3e97ba4a795ba42762ea80699cd089510e844836d2702ea49fec0d33fa9"
+  },
+  {
+   "path": "cstrike/models/p_sg550.mdl",
+   "file": "models/p_sg550.mdl.br",
+   "size": 43456,
+   "sha256": "ee3d254011ba3e80d070817e36792caeaa481d327875dc2eee931ee0fe6bab4a"
+  },
+  {
+   "path": "cstrike/models/p_sg552.mdl",
+   "file": "models/p_sg552.mdl.br",
+   "size": 30168,
+   "sha256": "ed992b60e0939705f18455485aa87ce313c87bc3c5a5d2417c36efffea56d6b2"
+  },
+  {
+   "path": "cstrike/models/p_smokegrenade.mdl",
+   "file": "models/p_smokegrenade.mdl.br",
+   "size": 55832,
+   "sha256": "fb878240e17df603a5560e17a0d00a899e69399b1045b3c0b8c04671274aa489"
+  },
+  {
+   "path": "cstrike/models/p_tmp.mdl",
+   "file": "models/p_tmp.mdl.br",
+   "size": 37896,
+   "sha256": "c4b4ac3277e27706a6069d17be7a1abd1ec1b48594ab59996697e1b1723b6bfa"
+  },
+  {
+   "path": "cstrike/models/p_ump45.mdl",
+   "file": "models/p_ump45.mdl.br",
+   "size": 41852,
+   "sha256": "b3f4083523144c45ae0326d5d5a54d21852c4a39f85641817f32be1c67fbdd61"
+  },
+  {
+   "path": "cstrike/models/p_usp.mdl",
+   "file": "models/p_usp.mdl.br",
+   "size": 30620,
+   "sha256": "5163512e0b14fca6d248af7aaf56efb5da1a2597e53b42b1e23535ed90c1e861"
+  },
+  {
+   "path": "cstrike/models/p_xm1014.mdl",
+   "file": "models/p_xm1014.mdl.br",
+   "size": 23832,
+   "sha256": "f5736ee54c6f20bfc88c20e9f3e12b983f024afb98baf02f3d6c8524ca952e07"
+  },
+  {
+   "path": "cstrike/models/player.mdl",
+   "file": "models/player.mdl.br",
+   "size": 2041532,
+   "sha256": "1713c97c396aae355d18bca3be5b3e933e6ff29bafff64fab2fa0a6e60a06492"
+  },
+  {
+   "path": "cstrike/models/player/arctic/arctic.mdl",
+   "file": "models/players/arctic.mdl.br",
+   "size": 2041532,
+   "sha256": "1713c97c396aae355d18bca3be5b3e933e6ff29bafff64fab2fa0a6e60a06492"
+  },
+  {
+   "path": "cstrike/models/player/gign/gign.mdl",
+   "file": "models/players/gign.mdl.br",
+   "size": 1983028,
+   "sha256": "a04af929a78f2cddeafb0a58495af278cb29edd2123d1f70952ff2a7e7c78c14"
+  },
+  {
+   "path": "cstrike/models/player/gsg9/gsg9.mdl",
+   "file": "models/players/gsg9.mdl.br",
+   "size": 1987548,
+   "sha256": "e6ad6e359ce192be0bab406e00b8a89ee2d2d1f706d9e0162438723a7b315337"
+  },
+  {
+   "path": "cstrike/models/player/guerilla/guerilla.mdl",
+   "file": "models/players/guerilla.mdl.br",
+   "size": 1995464,
+   "sha256": "2b0d32076705fc2c96d9e1164024427f7a1292594b639317ed198dbad2c6e339"
+  },
+  {
+   "path": "cstrike/models/player/leet/leet.mdl",
+   "file": "models/players/leet.mdl.br",
+   "size": 2047580,
+   "sha256": "265fa5a563c3278ad46969a4c4dc5eb050e2704a8d733f15a86ab26cfb038710"
+  },
+  {
+   "path": "cstrike/models/player/sas/sas.mdl",
+   "file": "models/players/sas.mdl.br",
+   "size": 2034504,
+   "sha256": "29f81b5f9b6a7dc00f86d18bafb751db4f3803e9b3719dbb8b92833ddd893226"
+  },
+  {
+   "path": "cstrike/models/player/terror/terror.mdl",
+   "file": "models/players/terror.mdl.br",
+   "size": 1994400,
+   "sha256": "f7e0b86e81a43d4fc3bf248ecf7913f7ce6ed9d9a21e7eb37b848edabe1c001f"
+  },
+  {
+   "path": "cstrike/models/player/urban/urban.mdl",
+   "file": "models/players/urban.mdl.br",
+   "size": 1982844,
+   "sha256": "657334e6478a1aa946e169b46bab93e5fc0db78bbc7d0c174e1f34f2bbe4e853"
+  },
+  {
+   "path": "cstrike/models/player/vip/vip.mdl",
+   "file": "models/players/vip.mdl.br",
+   "size": 1824872,
+   "sha256": "237a8742f480f1e9c152e089473886ce6ede2cf9a5adeaf2ddbe42f410636850"
+  },
+  {
+   "path": "cstrike/models/pshell.mdl",
+   "file": "models/pshell.mdl.br",
+   "size": 7404,
+   "sha256": "5cff2c288600c5861e1fd84b64b7c9964327a4aa796ed1a578bf965d0f7691cc"
+  },
+  {
+   "path": "cstrike/models/rshell.mdl",
+   "file": "models/rshell.mdl.br",
+   "size": 9772,
+   "sha256": "6775dfe6c227b66d7f3f171b1066c6c0dbd7d6f64878021d7d68da2b62ed2e61"
+  },
+  {
+   "path": "cstrike/models/rshell_big.mdl",
+   "file": "models/rshell_big.mdl.br",
+   "size": 9804,
+   "sha256": "280daa1089d1a2740cc7f250da7b0628bafd2710a14ae060956fd43406a99510"
+  },
+  {
+   "path": "cstrike/models/scientist.mdl",
+   "file": "models/scientist.mdl.br",
+   "size": 174732,
+   "sha256": "5995e3caea74e4f15ca8e382a90199795b30ea5d216d6bc4738c1f2ad23311c5"
+  },
+  {
+   "path": "cstrike/models/v_ak47.mdl",
+   "file": "models/v_ak47.mdl.br",
+   "size": 220272,
+   "sha256": "d579a47d34227f7cfc2fdb2f5a1a89a9286ab0a27c1f747f1197a77740bb32ee"
+  },
+  {
+   "path": "cstrike/models/v_ak47_r.mdl",
+   "file": "models/v_ak47_r.mdl.br",
+   "size": 220496,
+   "sha256": "10099c22001741a85ec7e044aff91248f294f5a2ce6151d5137749f1c8b99163"
+  },
+  {
+   "path": "cstrike/models/v_aug.mdl",
+   "file": "models/v_aug.mdl.br",
+   "size": 171292,
+   "sha256": "d60232b964153239dd8a385fc878f09ca6d178e6010bf4ef011bf7c7a1f168bc"
+  },
+  {
+   "path": "cstrike/models/v_aug_r.mdl",
+   "file": "models/v_aug_r.mdl.br",
+   "size": 170724,
+   "sha256": "53ce73943ad34811d81bfd9a46533c51960ff3fb56458aa110df229f924fce13"
+  },
+  {
+   "path": "cstrike/models/v_awp.mdl",
+   "file": "models/v_awp.mdl.br",
+   "size": 254688,
+   "sha256": "4bca932c1f9fd9914a92402ab19494efdc5875f416bb618f7e1ddbf27b547382"
+  },
+  {
+   "path": "cstrike/models/v_awp_r.mdl",
+   "file": "models/v_awp_r.mdl.br",
+   "size": 254016,
+   "sha256": "4dce895ceee9826da29e0ae9203d9b8a485ba691dbcd8751e9befdf7bfb5271b"
+  },
+  {
+   "path": "cstrike/models/v_c4.mdl",
+   "file": "models/v_c4.mdl.br",
+   "size": 118976,
+   "sha256": "5f88299e554333b15ce671c0150916d8a82a3b4e36e20978a86325063d617955"
+  },
+  {
+   "path": "cstrike/models/v_deagle.mdl",
+   "file": "models/v_deagle.mdl.br",
+   "size": 156548,
+   "sha256": "49703a71a7af743c031437349fbf05725542ff528623e18b235b5ed3adb16386"
+  },
+  {
+   "path": "cstrike/models/v_deagle_r.mdl",
+   "file": "models/v_deagle_r.mdl.br",
+   "size": 156020,
+   "sha256": "5a7ac533a46cc775a2ca4d1f63044f320038ee927535a043a0d3ca8729530f49"
+  },
+  {
+   "path": "cstrike/models/v_elite.mdl",
+   "file": "models/v_elite.mdl.br",
+   "size": 264464,
+   "sha256": "96159a3adbac225f0a2a22fe11a964399bdba6f133b8a50729a672d21eb3f5b3"
+  },
+  {
+   "path": "cstrike/models/v_fiveseven.mdl",
+   "file": "models/v_fiveseven.mdl.br",
+   "size": 287104,
+   "sha256": "304911e702f3995475a7ce38997172c09a3162048ed7236f0a7c7e3f77f5cac6"
+  },
+  {
+   "path": "cstrike/models/v_fiveseven_r.mdl",
+   "file": "models/v_fiveseven_r.mdl.br",
+   "size": 286696,
+   "sha256": "8189cfa356a1cffa391ae3d1db54158dc3df912c222f049e20af84a2d0bc48f8"
+  },
+  {
+   "path": "cstrike/models/v_flashbang.mdl",
+   "file": "models/v_flashbang.mdl.br",
+   "size": 156292,
+   "sha256": "f7a9ae51a00a8f796a87363512ba6c40c1dd111d114e90624e6b610d2c3f71f0"
+  },
+  {
+   "path": "cstrike/models/v_flashbang_r.mdl",
+   "file": "models/v_flashbang_r.mdl.br",
+   "size": 156036,
+   "sha256": "219dd366972a3427c5291f2347c8fa379225d9e95cc0c9d1552342efe9dffc77"
+  },
+  {
+   "path": "cstrike/models/v_g3sg1.mdl",
+   "file": "models/v_g3sg1.mdl.br",
+   "size": 249156,
+   "sha256": "60a7730238de23596bb7b6434f0e348ea9199e49800beacafea16cfa0be0cdda"
+  },
+  {
+   "path": "cstrike/models/v_g3sg1_r.mdl",
+   "file": "models/v_g3sg1_r.mdl.br",
+   "size": 249188,
+   "sha256": "044a737739f630eb211c3f25f60fadd7cd8faad75aa993b15f3cac92caf4e5dd"
+  },
+  {
+   "path": "cstrike/models/v_glock18.mdl",
+   "file": "models/v_glock18.mdl.br",
+   "size": 187024,
+   "sha256": "4e28b79dad3dc4f879e792f3cc135db300d4f449ad9104240d8ac70ae5dc38c3"
+  },
+  {
+   "path": "cstrike/models/v_glock18_r.mdl",
+   "file": "models/v_glock18_r.mdl.br",
+   "size": 186788,
+   "sha256": "dc29aa866df276e6318717272532eedae5b7836daaa6c9270479f90a9b9a85ee"
+  },
+  {
+   "path": "cstrike/models/v_hegrenade.mdl",
+   "file": "models/v_hegrenade.mdl.br",
+   "size": 156292,
+   "sha256": "872ed43a0a532fad1e65260b55e28ee157203776d65b96d0d45a4a6251742e07"
+  },
+  {
+   "path": "cstrike/models/v_hegrenade_r.mdl",
+   "file": "models/v_hegrenade_r.mdl.br",
+   "size": 156036,
+   "sha256": "15aff29bc0deef68af59d5c10c9c0b627f5ea2bada3c680c099d30d3283fafb6"
+  },
+  {
+   "path": "cstrike/models/v_knife.mdl",
+   "file": "models/v_knife.mdl.br",
+   "size": 180548,
+   "sha256": "6af1e9517583922c8599d03386f7124b9408760c65359cf3ca8fbf671cb857fb"
+  },
+  {
+   "path": "cstrike/models/v_knife_r.mdl",
+   "file": "models/v_knife_r.mdl.br",
+   "size": 163476,
+   "sha256": "5f73702eea03ff59c51ac3e2a02af7e56d95538d656c15b7c2950f63ae9ce87a"
+  },
+  {
+   "path": "cstrike/models/v_m249.mdl",
+   "file": "models/v_m249.mdl.br",
+   "size": 187856,
+   "sha256": "f9b7698cd3277289acb609606c6f215310fcb36ba1a2c73dcb023dcb1c236003"
+  },
+  {
+   "path": "cstrike/models/v_m249_r.mdl",
+   "file": "models/v_m249_r.mdl.br",
+   "size": 187908,
+   "sha256": "219cfdac1bd6387b96fc0ea2bed57df934c58946a0b0d5ce9a0b2e4839b0aae2"
+  },
+  {
+   "path": "cstrike/models/v_m3.mdl",
+   "file": "models/v_m3.mdl.br",
+   "size": 174632,
+   "sha256": "a54ab646e37d7e7107989b46d5c5fe652d677a0bb1c9675e6373d7c2f9d9d743"
+  },
+  {
+   "path": "cstrike/models/v_m3_r.mdl",
+   "file": "models/v_m3_r.mdl.br",
+   "size": 174084,
+   "sha256": "30f6352e56ae57f5b2f1adaea0b867f7dc94879b45c79b164ada896561096e53"
+  },
+  {
+   "path": "cstrike/models/v_m4a1.mdl",
+   "file": "models/v_m4a1.mdl.br",
+   "size": 243788,
+   "sha256": "73735bdf6b1db90b047f48c17f18f279137469cb02ab90eb1e9e9b114d0f3cce"
+  },
+  {
+   "path": "cstrike/models/v_m4a1_r.mdl",
+   "file": "models/v_m4a1_r.mdl.br",
+   "size": 243044,
+   "sha256": "7d9fd96724d8378dac748d7efe059e1005eac2b4a5f1970069491465e75a3108"
+  },
+  {
+   "path": "cstrike/models/v_mac10.mdl",
+   "file": "models/v_mac10.mdl.br",
+   "size": 159640,
+   "sha256": "20a2b887948c1d7d6e949667970f79fd62bb7ee77ac1098dc56aaa16b81786b5"
+  },
+  {
+   "path": "cstrike/models/v_mac10_r.mdl",
+   "file": "models/v_mac10_r.mdl.br",
+   "size": 159188,
+   "sha256": "8140a69ad68b0f3d1277af7d7e3c2f3e615059987054502d5825b12b0323cbc5"
+  },
+  {
+   "path": "cstrike/models/v_mp5.mdl",
+   "file": "models/v_mp5.mdl.br",
+   "size": 203760,
+   "sha256": "b5f625b91bc4db509edc8818afd7f13ea0faa0ca85ee653453f54e5d979228ec"
+  },
+  {
+   "path": "cstrike/models/v_mp5_r.mdl",
+   "file": "models/v_mp5_r.mdl.br",
+   "size": 203012,
+   "sha256": "29a514243d714e257a089c2d1c0a5d292c0813fd746be85ee68be58d557ddd96"
+  },
+  {
+   "path": "cstrike/models/v_p228.mdl",
+   "file": "models/v_p228.mdl.br",
+   "size": 341304,
+   "sha256": "8e6b83d472059633379c41667cf261c1ad681a49f9a6930ab4729b6b790781b2"
+  },
+  {
+   "path": "cstrike/models/v_p228_r.mdl",
+   "file": "models/v_p228_r.mdl.br",
+   "size": 341160,
+   "sha256": "1d04d5243b28fed240994353238c9c8473fc01952be929ad6fd235c0a8105415"
+  },
+  {
+   "path": "cstrike/models/v_p90.mdl",
+   "file": "models/v_p90.mdl.br",
+   "size": 231348,
+   "sha256": "db2dd752c6dbbab174468f722aa02255e61facd7ea3fa108e57da94c398aee30"
+  },
+  {
+   "path": "cstrike/models/v_p90_r.mdl",
+   "file": "models/v_p90_r.mdl.br",
+   "size": 230528,
+   "sha256": "5624b4fb885ceaf89cb0e8ff95e8b16d9c7f4763117778ceadb5616327562514"
+  },
+  {
+   "path": "cstrike/models/v_scout.mdl",
+   "file": "models/v_scout.mdl.br",
+   "size": 209472,
+   "sha256": "1308cdfffca6d02f4caccb816745dc6f1cedf4b4e035556a0cbb82ce7b27a565"
+  },
+  {
+   "path": "cstrike/models/v_scout_r.mdl",
+   "file": "models/v_scout_r.mdl.br",
+   "size": 208592,
+   "sha256": "875b52a1c7fb418157f1dbe6a6137bb78f592626a35ae45d5e2fff64ce9ba134"
+  },
+  {
+   "path": "cstrike/models/v_sg550.mdl",
+   "file": "models/v_sg550.mdl.br",
+   "size": 302464,
+   "sha256": "d73b36b86085e21b4acacdc52484e7f7f2b51e5320c089d4d01725a9c869c969"
+  },
+  {
+   "path": "cstrike/models/v_sg550_r.mdl",
+   "file": "models/v_sg550_r.mdl.br",
+   "size": 301372,
+   "sha256": "1bf7a7a6e55b2aea777be9a6c9d44f974d99e7cf1d7e10a4e4b8d446109659ec"
+  },
+  {
+   "path": "cstrike/models/v_sg552.mdl",
+   "file": "models/v_sg552.mdl.br",
+   "size": 323916,
+   "sha256": "7808cd6e61636b4ec193effbe3c1d8c0738f1feda56f91deee441a608e4a6a58"
+  },
+  {
+   "path": "cstrike/models/v_sg552_r.mdl",
+   "file": "models/v_sg552_r.mdl.br",
+   "size": 322672,
+   "sha256": "6b954d848980df89976bf6fb71f275bc03b7176c7b49080dc53f06f0cefafa5b"
+  },
+  {
+   "path": "cstrike/models/v_smokegrenade.mdl",
+   "file": "models/v_smokegrenade.mdl.br",
+   "size": 156292,
+   "sha256": "c5a1263c9f84e56d21e6d36a744aba963551234dc83670567677aede7e6f9bcd"
+  },
+  {
+   "path": "cstrike/models/v_smokegrenade_r.mdl",
+   "file": "models/v_smokegrenade_r.mdl.br",
+   "size": 156036,
+   "sha256": "8cdfb037cb6cfb9cbdebcbc6304cdbd386d28719d15a234d044fd67cb5acba6b"
+  },
+  {
+   "path": "cstrike/models/v_tmp.mdl",
+   "file": "models/v_tmp.mdl.br",
+   "size": 247208,
+   "sha256": "af8af52634a5d06f8ded156a6601995540de5610f7bcfd0f16f97e993f7a2255"
+  },
+  {
+   "path": "cstrike/models/v_tmp_r.mdl",
+   "file": "models/v_tmp_r.mdl.br",
+   "size": 246916,
+   "sha256": "793a988383b9ed9ab3ad50290805249bb70281f2315684c65918abd950ad427d"
+  },
+  {
+   "path": "cstrike/models/v_ump45.mdl",
+   "file": "models/v_ump45.mdl.br",
+   "size": 315644,
+   "sha256": "512f17673049c88dcf1b1657b9fbb2e13043ede2a16724adc43cd523724c3576"
+  },
+  {
+   "path": "cstrike/models/v_ump45_r.mdl",
+   "file": "models/v_ump45_r.mdl.br",
+   "size": 316328,
+   "sha256": "eb8b9a04d1dc0b96e4c3638f05aac09cc816f31abccca171e692460ecec59c05"
+  },
+  {
+   "path": "cstrike/models/v_usp.mdl",
+   "file": "models/v_usp.mdl.br",
+   "size": 301216,
+   "sha256": "636031ed84643bfc8448cbc5f9a7b2a710676fa14455027126cf11aae2610bb4"
+  },
+  {
+   "path": "cstrike/models/v_usp_r.mdl",
+   "file": "models/v_usp_r.mdl.br",
+   "size": 299432,
+   "sha256": "64bdd90bc8c1473074e2ec14a4ddfde4a5b96d72c97e63c5005fca02d1cb47dc"
+  },
+  {
+   "path": "cstrike/models/v_xm1014.mdl",
+   "file": "models/v_xm1014.mdl.br",
+   "size": 171588,
+   "sha256": "5b1a34bdfe0b2f3189eb400510de089d3d0919b7be2ee53ac560afb9a967aebf"
+  },
+  {
+   "path": "cstrike/models/v_xm1014_r.mdl",
+   "file": "models/v_xm1014_r.mdl.br",
+   "size": 171256,
+   "sha256": "c94e1b05a7b16a956bfceaa141371c7636d97ac370146e0df08c48bcec0f87d7"
+  },
+  {
+   "path": "cstrike/models/w_ak47.mdl",
+   "file": "models/w_ak47.mdl.br",
+   "size": 25412,
+   "sha256": "0108a1af316621c153cefc697153aa348fb19ba44642e8badf3b0fd44a05141d"
+  },
+  {
+   "path": "cstrike/models/w_assault.mdl",
+   "file": "models/w_assault.mdl.br",
+   "size": 21272,
+   "sha256": "0efa0d78cf766e5c7dcdfeec4a442ea9b2051e921c130ccb2c52461971e0fe7e"
+  },
+  {
+   "path": "cstrike/models/w_aug.mdl",
+   "file": "models/w_aug.mdl.br",
+   "size": 26836,
+   "sha256": "cca948e1b902b2effa4feb38c4b8ed31f95a80839a0a20c67e736ab421f7d9fd"
+  },
+  {
+   "path": "cstrike/models/w_awp.mdl",
+   "file": "models/w_awp.mdl.br",
+   "size": 17676,
+   "sha256": "e6772258c67ad08739a47a07081f5db354ffb07b971bb1e4f5869ea53c9f4aa1"
+  },
+  {
+   "path": "cstrike/models/w_backpack.mdl",
+   "file": "models/w_backpack.mdl.br",
+   "size": 18104,
+   "sha256": "83a286609dbd47ad7b6139b40abf59056d11d05cded15ccf95d5f782e53ff017"
+  },
+  {
+   "path": "cstrike/models/w_c4.mdl",
+   "file": "models/w_c4.mdl.br",
+   "size": 23992,
+   "sha256": "6d1014eb9fd47a05b726098c51b8632cc5dc6d627306f980035da03ce96b3f5b"
+  },
+  {
+   "path": "cstrike/models/w_deagle.mdl",
+   "file": "models/w_deagle.mdl.br",
+   "size": 42580,
+   "sha256": "897686235e9478e8326a29ce31be10253a78ab4a11c942ab905c33fcdd8d1179"
+  },
+  {
+   "path": "cstrike/models/w_elite.mdl",
+   "file": "models/w_elite.mdl.br",
+   "size": 39488,
+   "sha256": "edd9a95659e07d5e8a10b976492cd812fb7029e2943333644c11cfbc2379c068"
+  },
+  {
+   "path": "cstrike/models/w_fiveseven.mdl",
+   "file": "models/w_fiveseven.mdl.br",
+   "size": 41184,
+   "sha256": "8c54f14cf91e307c0b10bdb6e49f6dc2b051473f63383505ecfc64e7b6d9e7cd"
+  },
+  {
+   "path": "cstrike/models/w_flashbang.mdl",
+   "file": "models/w_flashbang.mdl.br",
+   "size": 31572,
+   "sha256": "8a9a71092a9d67f84a0bd2e3b4d4620a91b90a27e9169d7ec126b1b7c75aca8a"
+  },
+  {
+   "path": "cstrike/models/w_g3sg1.mdl",
+   "file": "models/w_g3sg1.mdl.br",
+   "size": 18400,
+   "sha256": "d49c23874bd33a277684f0f8a79fa36643c4a9c4826a7be120e7c0555361cf6f"
+  },
+  {
+   "path": "cstrike/models/w_glock18.mdl",
+   "file": "models/w_glock18.mdl.br",
+   "size": 12664,
+   "sha256": "063c93493d72143f7e33cdfa9c258d8181c4cfc29566a12a8364f00eec3116fa"
+  },
+  {
+   "path": "cstrike/models/w_hegrenade.mdl",
+   "file": "models/w_hegrenade.mdl.br",
+   "size": 56436,
+   "sha256": "57b99b67f774b1bbc1adfe0226b448c5363f11dac5f8480dffe8f4f3dbf1f4c5"
+  },
+  {
+   "path": "cstrike/models/w_kevlar.mdl",
+   "file": "models/w_kevlar.mdl.br",
+   "size": 21272,
+   "sha256": "0efa0d78cf766e5c7dcdfeec4a442ea9b2051e921c130ccb2c52461971e0fe7e"
+  },
+  {
+   "path": "cstrike/models/w_knife.mdl",
+   "file": "models/w_knife.mdl.br",
+   "size": 35960,
+   "sha256": "78e04d2883771dae1ad98d28ece557a9feaa540e9f0bfa09af7f8a683014d2d2"
+  },
+  {
+   "path": "cstrike/models/w_m249.mdl",
+   "file": "models/w_m249.mdl.br",
+   "size": 23676,
+   "sha256": "822a33c19c7cbe2960f64ed51f028734bbd383f45fd1e9c107e670b42f06b015"
+  },
+  {
+   "path": "cstrike/models/w_m3.mdl",
+   "file": "models/w_m3.mdl.br",
+   "size": 17672,
+   "sha256": "96953081ac3279f8a66008fb8fd7fa97cce6911cdc86bd07d1dd4d9350f3ce2e"
+  },
+  {
+   "path": "cstrike/models/w_m4a1.mdl",
+   "file": "models/w_m4a1.mdl.br",
+   "size": 22476,
+   "sha256": "bfb141e8c9c7876281ae36b2a90d2c4f034a4282da369862734b298b6c3bbdd8"
+  },
+  {
+   "path": "cstrike/models/w_mac10.mdl",
+   "file": "models/w_mac10.mdl.br",
+   "size": 42956,
+   "sha256": "def41d92f100a1981d1f949e2cb1031887c3d45203df13a47387cfae318ca025"
+  },
+  {
+   "path": "cstrike/models/w_mp5.mdl",
+   "file": "models/w_mp5.mdl.br",
+   "size": 24884,
+   "sha256": "3c00b7e41c5790a36fe3843a9dcfff50d3384652ab788ab54284f2162862e9c9"
+  },
+  {
+   "path": "cstrike/models/w_p228.mdl",
+   "file": "models/w_p228.mdl.br",
+   "size": 36700,
+   "sha256": "a34d97755e1d46f7c4ede0712a95459ae1e85f278ead1a33ab1824b2b972ee7c"
+  },
+  {
+   "path": "cstrike/models/w_p90.mdl",
+   "file": "models/w_p90.mdl.br",
+   "size": 24660,
+   "sha256": "0925e6129fb1a5f5af08e7ce17ef85157996ac4c002cfe7e4f835dd7d031ddb8"
+  },
+  {
+   "path": "cstrike/models/w_scout.mdl",
+   "file": "models/w_scout.mdl.br",
+   "size": 15504,
+   "sha256": "f31d8cd4d4092bfe3b21a1fd5261ea62d7631cdbfc9206e99e9b087e81fb2f2c"
+  },
+  {
+   "path": "cstrike/models/w_sg550.mdl",
+   "file": "models/w_sg550.mdl.br",
+   "size": 41848,
+   "sha256": "687929080d77594c584b72c75218f266a11f0d5d629aecff05fd4c6e7e4e5187"
+  },
+  {
+   "path": "cstrike/models/w_sg552.mdl",
+   "file": "models/w_sg552.mdl.br",
+   "size": 23188,
+   "sha256": "3fc6753fbe23a01712778c50b00e705db2ba2cf612649bf450d88f545540515a"
+  },
+  {
+   "path": "cstrike/models/w_smokegrenade.mdl",
+   "file": "models/w_smokegrenade.mdl.br",
+   "size": 56436,
+   "sha256": "e1c447429cd16eacd5c8d096f905ce8e3dd6f6222e9ccbb2ba550a528e795e0b"
+  },
+  {
+   "path": "cstrike/models/w_thighpack.mdl",
+   "file": "models/w_thighpack.mdl.br",
+   "size": 7752,
+   "sha256": "3d3697d0e254646199c6a9106991d1fa8a18919e0d4852355b611d75f1f1bbad"
+  },
+  {
+   "path": "cstrike/models/w_tmp.mdl",
+   "file": "models/w_tmp.mdl.br",
+   "size": 32428,
+   "sha256": "f4e403f3db5d74db27a8b9de205cf0337bde31fed5d75197a13a430be0b188a3"
+  },
+  {
+   "path": "cstrike/models/w_ump45.mdl",
+   "file": "models/w_ump45.mdl.br",
+   "size": 38228,
+   "sha256": "7acf8d676b7fc22f665bfa6a2bbe25f2532f9f623a2aeebe6bf6b5eae8944ea7"
+  },
+  {
+   "path": "cstrike/models/w_usp.mdl",
+   "file": "models/w_usp.mdl.br",
+   "size": 29012,
+   "sha256": "26b9da2823c51bced2f4e672b0021753e7046b537b66911a2cbbcd81f968fc52"
+  },
+  {
+   "path": "cstrike/models/w_xm1014.mdl",
+   "file": "models/w_xm1014.mdl.br",
+   "size": 22224,
+   "sha256": "4b7a18446b752b921126370d16f38577f118c644fcb252851446cb53361ac6f7"
+  },
+  {
+   "path": "cstrike/motd.txt",
+   "file": "game/motd.txt.br",
+   "size": 201,
+   "sha256": "1ecb30503f72593c5c4634fa534480317edbccdf88025d2e03a588da918935b9"
+  },
+  {
+   "path": "cstrike/overviews/de_dust.BMP",
+   "file": "maps/overviews/de_dust.BMP.br",
+   "size": 787510,
+   "sha256": "ab3bac886263d25cb2882a992403c646a106a1f4c2034c60c4b66509cbac0cd1"
+  },
+  {
+   "path": "cstrike/overviews/de_dust.txt",
+   "file": "maps/overviews/de_dust.txt",
+   "size": 174,
+   "sha256": "a3025c960a8ad4a6503ac191a4f073fe658139a4ae057493e9b37ee1510bd517"
+  },
+  {
+   "path": "cstrike/pldecal.wad",
+   "file": "game/pldecal.wad.br",
+   "size": 6296,
+   "sha256": "99746c823577403c0354cd576267648563ed3dcfa761bd5e63805d4f60a4c7b8"
+  },
+  {
+   "path": "cstrike/resource/cstrike_english.txt",
+   "file": "game/cstrike_english.txt.br",
+   "size": 246458,
+   "sha256": "81b9051ff5cfc05b328b39fcb4dd414fbdfee718ed598bd0d825310c8e19e6aa"
+  },
+  {
+   "path": "cstrike/settings.scr",
+   "file": "game/settings.scr.br",
+   "size": 1782,
+   "sha256": "cd542213aded8f65032cb443e747a6be78e853312772a8dd0621593ce59b9eb3"
+  },
+  {
+   "path": "cstrike/sound/items/equip_nvg.wav",
+   "file": "sounds/items/equip_nvg.wav.br",
+   "size": 11070,
+   "sha256": "ee25642d00d071694c0ef8a89e75eb524ec90a79df8908df76911435571b6884"
+  },
+  {
+   "path": "cstrike/sound/items/kevlar.wav",
+   "file": "sounds/items/kevlar.wav.br",
+   "size": 11164,
+   "sha256": "6fe1c8aa2235946ad984dcf8f3d871649c477ef7db01701f02ef57c9a11c2bb9"
+  },
+  {
+   "path": "cstrike/sound/items/nvg_off.wav",
+   "file": "sounds/items/nvg_off.wav.br",
+   "size": 5848,
+   "sha256": "d0c23d677bbf16bf3b9a988d4d189f328c2b5f087600fc7928d515be0a843d57"
+  },
+  {
+   "path": "cstrike/sound/items/nvg_on.wav",
+   "file": "sounds/items/nvg_on.wav.br",
+   "size": 38836,
+   "sha256": "9b437e9f2251c53e840584db826e2bbf0c1cca7c6f248f0cbf32da54f3a2e143"
+  },
+  {
+   "path": "cstrike/sound/items/tr_kevlar.wav",
+   "file": "sounds/items/tr_kevlar.wav.br",
+   "size": 18282,
+   "sha256": "a376e65e032df4570e827f384687a65ab7b4aea818a806b91eed82019e1a956a"
+  },
+  {
+   "path": "cstrike/sound/materials.txt",
+   "file": "sounds/materials.txt.br",
+   "size": 8585,
+   "sha256": "6161ef9ed02cb4ea5b74737cc0d33de2837c0d4e2524ff85cce7a518a75bb2ad"
+  },
+  {
+   "path": "cstrike/sound/misc/talk.wav",
+   "file": "sounds/misc/talk.wav.br",
+   "size": 1397,
+   "sha256": "38c59b6c396ecc321e290072c84cd0f45ea78682c40e246fe00d9efec098571e"
+  },
+  {
+   "path": "cstrike/sound/plats/vehicle_ignition.wav",
+   "file": "sounds/plats/vehicle_ignition.wav.br",
+   "size": 32992,
+   "sha256": "a12b5ebd21782f35a0b72bf2a1819bb279ef80b41dc4c9db018134211b02fda0"
+  },
+  {
+   "path": "cstrike/sound/player/bhit_flesh-1.wav",
+   "file": "sounds/player/bhit_flesh-1.wav.br",
+   "size": 7020,
+   "sha256": "1ff855e59dc1d55fbdd899b3734bf65747078f41738b7ebdb1e6fdda54298e6b"
+  },
+  {
+   "path": "cstrike/sound/player/bhit_flesh-2.wav",
+   "file": "sounds/player/bhit_flesh-2.wav.br",
+   "size": 7650,
+   "sha256": "bb2b7393b580220df80966a5d4ed89c1f4eaa7e0d4690f27221e9dc021c4d9f2"
+  },
+  {
+   "path": "cstrike/sound/player/bhit_flesh-3.wav",
+   "file": "sounds/player/bhit_flesh-3.wav.br",
+   "size": 6520,
+   "sha256": "ebabd453fd91ef46f4067720bedf2ff51140e1d0f9f5cafd29c530c29bfddd4a"
+  },
+  {
+   "path": "cstrike/sound/player/bhit_helmet-1.wav",
+   "file": "sounds/player/bhit_helmet-1.wav.br",
+   "size": 5670,
+   "sha256": "7f1580af4027326e93e53f70f377b2af7d7d0bab676174c6a3ca6e5db2e1f9a8"
+  },
+  {
+   "path": "cstrike/sound/player/bhit_kevlar-1.wav",
+   "file": "sounds/player/bhit_kevlar-1.wav.br",
+   "size": 7238,
+   "sha256": "ab1505cf915c54896b669da0e4e563c213ecf7b84554160854af07dcaa804513"
+  },
+  {
+   "path": "cstrike/sound/player/breathe1.wav",
+   "file": "sounds/player/breathe1.wav.br",
+   "size": 79562,
+   "sha256": "7e7cf2e83517cb52ee8990040bc60c2817495fb74a0a9eaa85ed9c866ddb8a0d"
+  },
+  {
+   "path": "cstrike/sound/player/breathe2.wav",
+   "file": "sounds/player/breathe2.wav.br",
+   "size": 20070,
+   "sha256": "b0518e0fa3324e1fabbc6d0c333cc897a367b2e21a66d36989e44ebfe40a5fdb"
+  },
+  {
+   "path": "cstrike/sound/player/damage1.wav",
+   "file": "sounds/player/damage1.wav.br",
+   "size": 26988,
+   "sha256": "51907d981d26f3212db3d81b89a3859a151e4adb9f9aaa65fe2badc697710b63"
+  },
+  {
+   "path": "cstrike/sound/player/damage2.wav",
+   "file": "sounds/player/damage2.wav.br",
+   "size": 21254,
+   "sha256": "21081efe362c62e6e1173dc58cc1aac5c2c3ab9a0b2a5ee86bb91b4c78a07d5d"
+  },
+  {
+   "path": "cstrike/sound/player/damage3.wav",
+   "file": "sounds/player/damage3.wav.br",
+   "size": 26988,
+   "sha256": "51907d981d26f3212db3d81b89a3859a151e4adb9f9aaa65fe2badc697710b63"
+  },
+  {
+   "path": "cstrike/sound/player/death1.wav",
+   "file": "sounds/player/death1.wav.br",
+   "size": 50970,
+   "sha256": "a1e92032c3565a346a4a7ee959466d66095a6106487aaf258b52f7b90c1288f2"
+  },
+  {
+   "path": "cstrike/sound/player/death2.wav",
+   "file": "sounds/player/death2.wav.br",
+   "size": 61978,
+   "sha256": "331851cebb53ebd6933ca1462c3efbf46fdce1b930b0c0359ee68c0f319d4edc"
+  },
+  {
+   "path": "cstrike/sound/player/death3.wav",
+   "file": "sounds/player/death3.wav.br",
+   "size": 46842,
+   "sha256": "d380f17beef780961eed7680f89aa9f8f2ce8806f02802453726f997ad17654a"
+  },
+  {
+   "path": "cstrike/sound/player/death4.wav",
+   "file": "sounds/player/death4.wav.br",
+   "size": 85370,
+   "sha256": "18a4155ae925dfa1b10a538dc5830159e652a200728ec6e9dcddd752de2d2027"
+  },
+  {
+   "path": "cstrike/sound/player/death5.wav",
+   "file": "sounds/player/death5.wav.br",
+   "size": 50970,
+   "sha256": "a1e92032c3565a346a4a7ee959466d66095a6106487aaf258b52f7b90c1288f2"
+  },
+  {
+   "path": "cstrike/sound/player/death6.wav",
+   "file": "sounds/player/death6.wav.br",
+   "size": 61978,
+   "sha256": "331851cebb53ebd6933ca1462c3efbf46fdce1b930b0c0359ee68c0f319d4edc"
+  },
+  {
+   "path": "cstrike/sound/player/die1.wav",
+   "file": "sounds/player/die1.wav.br",
+   "size": 21244,
+   "sha256": "529f36cfe49fbba140d3cf0c098c9699ebbbf3362872cb92090be2a7a665fcbf"
+  },
+  {
+   "path": "cstrike/sound/player/die2.wav",
+   "file": "sounds/player/die2.wav.br",
+   "size": 43776,
+   "sha256": "144929d82bbaa7a6bab07e2d9b8d713e16c0fcae64273ed7cd921c6fd6301af9"
+  },
+  {
+   "path": "cstrike/sound/player/die3.wav",
+   "file": "sounds/player/die3.wav.br",
+   "size": 21646,
+   "sha256": "e60f173d9985c57024ccf5b4264e9017487c569c7dca3da9512b5f4ca191a1d9"
+  },
+  {
+   "path": "cstrike/sound/player/headshot1.wav",
+   "file": "sounds/player/headshot1.wav.br",
+   "size": 19134,
+   "sha256": "578e8d2b4a44fa3fc3d06855eb9de061df368e628b8a800461e2c08c50977a59"
+  },
+  {
+   "path": "cstrike/sound/player/headshot2.wav",
+   "file": "sounds/player/headshot2.wav.br",
+   "size": 22184,
+   "sha256": "b951d5a5f8d13b3d0490493aca14642dcc07a269b698e1d94bc79dde76447920"
+  },
+  {
+   "path": "cstrike/sound/player/headshot3.wav",
+   "file": "sounds/player/headshot3.wav.br",
+   "size": 15700,
+   "sha256": "3f4b68573da14c7329b96fbef96fdd7e884009c03d344b1186a86c0ec38cc8d5"
+  },
+  {
+   "path": "cstrike/sound/player/heartbeat1.wav",
+   "file": "sounds/player/heartbeat1.wav.br",
+   "size": 8150,
+   "sha256": "fed76a9cba6283426121562020fd14f85793867e0e8e251014a9e69119adf304"
+  },
+  {
+   "path": "cstrike/sound/player/pl_die1.wav",
+   "file": "sounds/player/pl_die1.wav.br",
+   "size": 15824,
+   "sha256": "c756a1922b52f028f325a7a6fc35059cc572b26602c57d4326b4f29937c78c6c"
+  },
+  {
+   "path": "cstrike/sound/player/pl_dirt1.wav",
+   "file": "sounds/player/pl_dirt1.wav.br",
+   "size": 3894,
+   "sha256": "fcb33d313c4a30a1eee6b0428881c06d1924aa8d753fd38079d1962268250fae"
+  },
+  {
+   "path": "cstrike/sound/player/pl_dirt2.wav",
+   "file": "sounds/player/pl_dirt2.wav.br",
+   "size": 3368,
+   "sha256": "7eda8b0e72aa8c950f0f2249b1a6969e1534fda57e334c469b963bf59565f155"
+  },
+  {
+   "path": "cstrike/sound/player/pl_dirt3.wav",
+   "file": "sounds/player/pl_dirt3.wav.br",
+   "size": 4234,
+   "sha256": "dc936d6d7001fdf6f75b98621a029df1bb0eae7dd38833cc6bcb1f9c609760c5"
+  },
+  {
+   "path": "cstrike/sound/player/pl_dirt4.wav",
+   "file": "sounds/player/pl_dirt4.wav.br",
+   "size": 5060,
+   "sha256": "767404ec2f441c730e6081c6a482440d3a5d8518ee4a84f491db0d66905b27b6"
+  },
+  {
+   "path": "cstrike/sound/player/pl_duct1.wav",
+   "file": "sounds/player/pl_duct1.wav.br",
+   "size": 9500,
+   "sha256": "b83fdaeeb2a3ae304bc34d4259ce90b623293446bc611eaff326e399743b43d4"
+  },
+  {
+   "path": "cstrike/sound/player/pl_duct2.wav",
+   "file": "sounds/player/pl_duct2.wav.br",
+   "size": 9532,
+   "sha256": "a41d652c5857d18d2df63622260c7fc1615857e3f89c53f293f6bf364a8a9303"
+  },
+  {
+   "path": "cstrike/sound/player/pl_duct3.wav",
+   "file": "sounds/player/pl_duct3.wav.br",
+   "size": 10184,
+   "sha256": "cc6315d5c1a30ed910029fb32d1b85c2cc3f497c3f03e7669109fd9c13b55c73"
+  },
+  {
+   "path": "cstrike/sound/player/pl_duct4.wav",
+   "file": "sounds/player/pl_duct4.wav.br",
+   "size": 9160,
+   "sha256": "277b6b0b9f8f2b423bb335640c7dd0bf0fb840fb45c24426db147fa578b15417"
+  },
+  {
+   "path": "cstrike/sound/player/pl_fallpain1.wav",
+   "file": "sounds/player/pl_fallpain1.wav.br",
+   "size": 11080,
+   "sha256": "7d7813ebb70a7a839358f8d3011c1af258b4039ce5751390b4bf1db7f200c664"
+  },
+  {
+   "path": "cstrike/sound/player/pl_fallpain2.wav",
+   "file": "sounds/player/pl_fallpain2.wav.br",
+   "size": 11080,
+   "sha256": "03b9d2dcb4039173272bbfd3f4c3c2b41d5246ddb346c684f8e21358dedfc822"
+  },
+  {
+   "path": "cstrike/sound/player/pl_fallpain3.wav",
+   "file": "sounds/player/pl_fallpain3.wav.br",
+   "size": 7308,
+   "sha256": "8a7438e218419929e69f59ebdc217edb60c81c2437f7ef3c8136499ccf08f377"
+  },
+  {
+   "path": "cstrike/sound/player/pl_grate1.wav",
+   "file": "sounds/player/pl_grate1.wav.br",
+   "size": 9188,
+   "sha256": "1cdf3fed37f77c938c6666313eac0feff70ca10c50e28d5c38c0f01c548333ff"
+  },
+  {
+   "path": "cstrike/sound/player/pl_grate2.wav",
+   "file": "sounds/player/pl_grate2.wav.br",
+   "size": 9618,
+   "sha256": "d49dade9765fd7bba37c607d60ea7573503ddf627bbbadee8ec7d44c972c0128"
+  },
+  {
+   "path": "cstrike/sound/player/pl_grate3.wav",
+   "file": "sounds/player/pl_grate3.wav.br",
+   "size": 9342,
+   "sha256": "9177f653f4db8b73d283d9656a33c55a5add708172742481990f8bdad992579c"
+  },
+  {
+   "path": "cstrike/sound/player/pl_grate4.wav",
+   "file": "sounds/player/pl_grate4.wav.br",
+   "size": 10314,
+   "sha256": "a32d5a993c4089ff5ef8dc0569fbe7a288e2a845e8bee41eb9b8e50e4337d5b1"
+  },
+  {
+   "path": "cstrike/sound/player/pl_jump1.wav",
+   "file": "sounds/player/pl_jump1.wav.br",
+   "size": 6198,
+   "sha256": "bfc849a26357a6a46060c61fde15fcfdfcbe8027cc8a9b0ad96f48945808fcea"
+  },
+  {
+   "path": "cstrike/sound/player/pl_jump2.wav",
+   "file": "sounds/player/pl_jump2.wav.br",
+   "size": 5268,
+   "sha256": "45244e8fa68ddc383449ee9f60c03dad52dcc9a41e135e1d9b4e65512afc39a9"
+  },
+  {
+   "path": "cstrike/sound/player/pl_jumpland2.wav",
+   "file": "sounds/player/pl_jumpland2.wav.br",
+   "size": 4616,
+   "sha256": "53d737772129c31ebb2cc0f95495dd0b011043cd64827afdda205caa1fa15730"
+  },
+  {
+   "path": "cstrike/sound/player/pl_ladder1.wav",
+   "file": "sounds/player/pl_ladder1.wav.br",
+   "size": 4098,
+   "sha256": "4f048d9c98bcb561ddf825c3ff4b2fbc74df561ac1360c5f4de4a20669da86a2"
+  },
+  {
+   "path": "cstrike/sound/player/pl_ladder2.wav",
+   "file": "sounds/player/pl_ladder2.wav.br",
+   "size": 4054,
+   "sha256": "4954ae11600736de1b9cbad92535d121422a2e0f96dbcc9712eaa3b002c98805"
+  },
+  {
+   "path": "cstrike/sound/player/pl_ladder3.wav",
+   "file": "sounds/player/pl_ladder3.wav.br",
+   "size": 5006,
+   "sha256": "f2b23d5ce9f942d9cb2b9623e9fdc1191b34490c757508911423b33fac9925a7"
+  },
+  {
+   "path": "cstrike/sound/player/pl_ladder4.wav",
+   "file": "sounds/player/pl_ladder4.wav.br",
+   "size": 4910,
+   "sha256": "60ce92b08b346cf3ba7d8a8099bcbca85066d738297603ef945fbe7e999d498b"
+  },
+  {
+   "path": "cstrike/sound/player/pl_metal1.wav",
+   "file": "sounds/player/pl_metal1.wav.br",
+   "size": 6546,
+   "sha256": "7d4458e1ce4bb12fb016c5e47b5a38b7f0365e0f9bec0864ad2333eb4f510918"
+  },
+  {
+   "path": "cstrike/sound/player/pl_metal2.wav",
+   "file": "sounds/player/pl_metal2.wav.br",
+   "size": 6216,
+   "sha256": "b2a5e41dafa1b1326d3b10b884d0cdb4c4badfc1f5382f673738e37904b6372e"
+  },
+  {
+   "path": "cstrike/sound/player/pl_metal3.wav",
+   "file": "sounds/player/pl_metal3.wav.br",
+   "size": 6808,
+   "sha256": "1ed0c8e87a42b77bccf767524aaf884daadb3a6b47da87d1aa114bd419e04937"
+  },
+  {
+   "path": "cstrike/sound/player/pl_metal4.wav",
+   "file": "sounds/player/pl_metal4.wav.br",
+   "size": 6190,
+   "sha256": "ad9916f30ed83c0dc832733ab961afeff54119f0863a7c182aa2b6ceedd05eed"
+  },
+  {
+   "path": "cstrike/sound/player/pl_pain2.wav",
+   "file": "sounds/player/pl_pain2.wav.br",
+   "size": 7650,
+   "sha256": "47355ecc7540834db51b7e5184a08ce7aeee6d2d2092d485e1f0742d678ace8b"
+  },
+  {
+   "path": "cstrike/sound/player/pl_pain4.wav",
+   "file": "sounds/player/pl_pain4.wav.br",
+   "size": 7020,
+   "sha256": "7d47f61514a0ae116b6fa8cd93563c52885624d0b7d71011e78f2177acb203ea"
+  },
+  {
+   "path": "cstrike/sound/player/pl_pain5.wav",
+   "file": "sounds/player/pl_pain5.wav.br",
+   "size": 7020,
+   "sha256": "7d47f61514a0ae116b6fa8cd93563c52885624d0b7d71011e78f2177acb203ea"
+  },
+  {
+   "path": "cstrike/sound/player/pl_pain6.wav",
+   "file": "sounds/player/pl_pain6.wav.br",
+   "size": 7650,
+   "sha256": "47355ecc7540834db51b7e5184a08ce7aeee6d2d2092d485e1f0742d678ace8b"
+  },
+  {
+   "path": "cstrike/sound/player/pl_pain7.wav",
+   "file": "sounds/player/pl_pain7.wav.br",
+   "size": 6520,
+   "sha256": "dbe1f165e3e986dfbe97551c98a761c133040c26f020f54ccebcbef99e4516b1"
+  },
+  {
+   "path": "cstrike/sound/player/pl_shell1.wav",
+   "file": "sounds/player/pl_shell1.wav.br",
+   "size": 4904,
+   "sha256": "abfcd98f0ff44be35d2ba4ddfe9d84862a643239ece961e0de2176d7fcc499aa"
+  },
+  {
+   "path": "cstrike/sound/player/pl_shell2.wav",
+   "file": "sounds/player/pl_shell2.wav.br",
+   "size": 9884,
+   "sha256": "7aa2804c243180470d9e0bf1501619383096c953b574cc7b492fcb098ee3f059"
+  },
+  {
+   "path": "cstrike/sound/player/pl_shell3.wav",
+   "file": "sounds/player/pl_shell3.wav.br",
+   "size": 8456,
+   "sha256": "125c7841f45f4c050c3dc7a2d9b492d8d60f6db1457f81ee484dd0153c7d9c42"
+  },
+  {
+   "path": "cstrike/sound/player/pl_shot1.wav",
+   "file": "sounds/player/pl_shot1.wav.br",
+   "size": 6520,
+   "sha256": "dbe1f165e3e986dfbe97551c98a761c133040c26f020f54ccebcbef99e4516b1"
+  },
+  {
+   "path": "cstrike/sound/player/pl_slosh1.wav",
+   "file": "sounds/player/pl_slosh1.wav.br",
+   "size": 9892,
+   "sha256": "8f8e4d4402e70680c620090d4e2b91d739ce1836328ef789bb31d5a1515c0d1c"
+  },
+  {
+   "path": "cstrike/sound/player/pl_slosh2.wav",
+   "file": "sounds/player/pl_slosh2.wav.br",
+   "size": 9440,
+   "sha256": "853baeea685193ea46908aa748e014afe097ad23b47c603152eeef822c3a4908"
+  },
+  {
+   "path": "cstrike/sound/player/pl_slosh3.wav",
+   "file": "sounds/player/pl_slosh3.wav.br",
+   "size": 8990,
+   "sha256": "85bca96463e6e1be8c61b6ba8fb95256b079b0e2e7edf0de77be85416ee79eb3"
+  },
+  {
+   "path": "cstrike/sound/player/pl_slosh4.wav",
+   "file": "sounds/player/pl_slosh4.wav.br",
+   "size": 7688,
+   "sha256": "f7072aaa82208f2b16144d6bde7a26652f0569c151848c86ae556ab012b28de0"
+  },
+  {
+   "path": "cstrike/sound/player/pl_snow1.wav",
+   "file": "sounds/player/pl_snow1.wav.br",
+   "size": 9132,
+   "sha256": "7aed23807ebe98cebaaa890d66972133256015338b90dca185c4bdc085ad5824"
+  },
+  {
+   "path": "cstrike/sound/player/pl_snow2.wav",
+   "file": "sounds/player/pl_snow2.wav.br",
+   "size": 7148,
+   "sha256": "a79731016352758931fcdbcc955bf81d0fdfbbb454e0c6b3df340e28b02feee9"
+  },
+  {
+   "path": "cstrike/sound/player/pl_snow3.wav",
+   "file": "sounds/player/pl_snow3.wav.br",
+   "size": 6124,
+   "sha256": "bcbdc9db0321ca9e4ee7db0c8a9eeac1169a2e7ccfed71916251d85118521803"
+  },
+  {
+   "path": "cstrike/sound/player/pl_snow4.wav",
+   "file": "sounds/player/pl_snow4.wav.br",
+   "size": 9132,
+   "sha256": "1e2a981684069bb242a5256ee8bada10e936abe2f8df353388fff1c1c3fec233"
+  },
+  {
+   "path": "cstrike/sound/player/pl_snow5.wav",
+   "file": "sounds/player/pl_snow5.wav.br",
+   "size": 6892,
+   "sha256": "9961ed622ccccd89471a2d2c0f24630d18f5ebd3d1023da9bd259636a78772f0"
+  },
+  {
+   "path": "cstrike/sound/player/pl_snow6.wav",
+   "file": "sounds/player/pl_snow6.wav.br",
+   "size": 6124,
+   "sha256": "44bc2087bad8548acfa2afff0d87509255e07adf239254d1d5a845f4f44a8e4b"
+  },
+  {
+   "path": "cstrike/sound/player/pl_step1.wav",
+   "file": "sounds/player/pl_step1.wav.br",
+   "size": 3064,
+   "sha256": "287fcb5e7514076308895f741c1f6c9eea49a301e6026e24b806c5516798028f"
+  },
+  {
+   "path": "cstrike/sound/player/pl_step2.wav",
+   "file": "sounds/player/pl_step2.wav.br",
+   "size": 2556,
+   "sha256": "54ff1723d360277f38ea8afdbeeb91b3c0fd5136c23ff0ba603ba280d3a9b89a"
+  },
+  {
+   "path": "cstrike/sound/player/pl_step3.wav",
+   "file": "sounds/player/pl_step3.wav.br",
+   "size": 2344,
+   "sha256": "fdfb38b853f854939da2ad4d9f73c8f0198ef77e465b965546a8c015171cc818"
+  },
+  {
+   "path": "cstrike/sound/player/pl_step4.wav",
+   "file": "sounds/player/pl_step4.wav.br",
+   "size": 2948,
+   "sha256": "233580d4dadaf111df1ceaa2f1e93d2f7e487b34ce4a90f86f29f0241e3a36dc"
+  },
+  {
+   "path": "cstrike/sound/player/pl_swim1.wav",
+   "file": "sounds/player/pl_swim1.wav.br",
+   "size": 6794,
+   "sha256": "98f57971cabc11a1a6a70a79d332a619fff0c7d75d00b21d5ff6cb07b1193e2f"
+  },
+  {
+   "path": "cstrike/sound/player/pl_swim2.wav",
+   "file": "sounds/player/pl_swim2.wav.br",
+   "size": 15992,
+   "sha256": "7d3325782cf7186d3c749d484d0ad7baf370216b9d69aa8fc0b5b2bf1c98ffff"
+  },
+  {
+   "path": "cstrike/sound/player/pl_swim3.wav",
+   "file": "sounds/player/pl_swim3.wav.br",
+   "size": 8758,
+   "sha256": "0c227dad2e53d92711e74801a30792112744a0b72f56ecd2de3c08f75f468403"
+  },
+  {
+   "path": "cstrike/sound/player/pl_swim4.wav",
+   "file": "sounds/player/pl_swim4.wav.br",
+   "size": 10044,
+   "sha256": "4fb6bc44a0940a320aa881f9b9311348ee7258d28611ece3f15cf51815ca2e3a"
+  },
+  {
+   "path": "cstrike/sound/player/pl_tile1.wav",
+   "file": "sounds/player/pl_tile1.wav.br",
+   "size": 2636,
+   "sha256": "759ea170ce2d62f1fbe30c234e9f2b95f3992f03e870ecf20407103b0a2d2cd2"
+  },
+  {
+   "path": "cstrike/sound/player/pl_tile2.wav",
+   "file": "sounds/player/pl_tile2.wav.br",
+   "size": 2626,
+   "sha256": "7e6c3ebbadf820c49398767f4059000d3028f035e07e3115b839fb3745b66f01"
+  },
+  {
+   "path": "cstrike/sound/player/pl_tile3.wav",
+   "file": "sounds/player/pl_tile3.wav.br",
+   "size": 2990,
+   "sha256": "e963052ac1e8b2d24740e1c11d48588acf2b48fde1af72494024de538dd401d2"
+  },
+  {
+   "path": "cstrike/sound/player/pl_tile4.wav",
+   "file": "sounds/player/pl_tile4.wav.br",
+   "size": 2840,
+   "sha256": "6620397e2ee3a8c096a68b41f58906fb1cdd4a0dd12fefa7047cc6382b2e582f"
+  },
+  {
+   "path": "cstrike/sound/player/pl_tile5.wav",
+   "file": "sounds/player/pl_tile5.wav.br",
+   "size": 3554,
+   "sha256": "0073d81840934bf3762a63d252770207f36b4361b58756e37e724b233320e0eb"
+  },
+  {
+   "path": "cstrike/sound/player/pl_wade1.wav",
+   "file": "sounds/player/pl_wade1.wav.br",
+   "size": 26620,
+   "sha256": "1481e1d501245cf3ae26d7e4b2993c7c683ebf48867daafadfdbd693bc09c199"
+  },
+  {
+   "path": "cstrike/sound/player/pl_wade2.wav",
+   "file": "sounds/player/pl_wade2.wav.br",
+   "size": 19910,
+   "sha256": "24ec971ea6f30028e47c95303a4621dfa95b92773c47ac6ee867af48bd899493"
+  },
+  {
+   "path": "cstrike/sound/player/pl_wade3.wav",
+   "file": "sounds/player/pl_wade3.wav.br",
+   "size": 26100,
+   "sha256": "00c4f1097322e6ac181146e489fbfb2eca683cfb96f8d5faefcd0c694f5a8265"
+  },
+  {
+   "path": "cstrike/sound/player/pl_wade4.wav",
+   "file": "sounds/player/pl_wade4.wav.br",
+   "size": 25814,
+   "sha256": "9fa82584bd99b6de0550ed35be1d1c3620ef63995cc04841931a9f4c36f1b71d"
+  },
+  {
+   "path": "cstrike/sound/player/sprayer.wav",
+   "file": "sounds/player/sprayer.wav.br",
+   "size": 10128,
+   "sha256": "335a965ea8ffd64aed630c2a3548ffd2b384ffe9205031a242308cf664b3f66c"
+  },
+  {
+   "path": "cstrike/sound/radio/blow.wav",
+   "file": "sounds/radio/blow.wav.br",
+   "size": 57850,
+   "sha256": "1f1e94a5665220f6c8e9cf8b9120c1d732b17db7114b35efd0f89e1add43a147"
+  },
+  {
+   "path": "cstrike/sound/radio/bombdef.wav",
+   "file": "sounds/radio/bombdef.wav.br",
+   "size": 115922,
+   "sha256": "d61aa4fb00b2262411225c1503371713affdb226a45398fbb898a2f9c3f1d29d"
+  },
+  {
+   "path": "cstrike/sound/radio/bombpl.wav",
+   "file": "sounds/radio/bombpl.wav.br",
+   "size": 113798,
+   "sha256": "62c930dca5190619b509a001b2748336c0fabb84e6f7139711bc44850866b96c"
+  },
+  {
+   "path": "cstrike/sound/radio/circleback.wav",
+   "file": "sounds/radio/circleback.wav.br",
+   "size": 25586,
+   "sha256": "28495817adbfdb194f484b4b87ea5d6f097e104c712ca4bb61c06986b085e1a6"
+  },
+  {
+   "path": "cstrike/sound/radio/clear.wav",
+   "file": "sounds/radio/clear.wav.br",
+   "size": 48218,
+   "sha256": "4488586bd38b8eaac2a96e3d4d2bfcc8f2fd4b2354b40a2202c2a97e161330ae"
+  },
+  {
+   "path": "cstrike/sound/radio/com_followcom.wav",
+   "file": "sounds/radio/com_followcom.wav.br",
+   "size": 44572,
+   "sha256": "c55814e42c59324d598de1d365073ae320c2945869f5b7537674fceee5064b63"
+  },
+  {
+   "path": "cstrike/sound/radio/com_getinpos.wav",
+   "file": "sounds/radio/com_getinpos.wav.br",
+   "size": 48218,
+   "sha256": "5fba6882a8ea4a0af6bcd7229eefc55c0ff2f05a0035bcf635874700e2feabe6"
+  },
+  {
+   "path": "cstrike/sound/radio/com_go.wav",
+   "file": "sounds/radio/com_go.wav.br",
+   "size": 59226,
+   "sha256": "8ec188219c90de5a622936769e118d488cf79be571eaaee0d175dc0e3e2d6beb"
+  },
+  {
+   "path": "cstrike/sound/radio/com_reportin.wav",
+   "file": "sounds/radio/com_reportin.wav.br",
+   "size": 56474,
+   "sha256": "4b3226ec19b023a5b2d1f8aff792fb263a80da75598c750875537d4973744570"
+  },
+  {
+   "path": "cstrike/sound/radio/ct_affirm.wav",
+   "file": "sounds/radio/ct_affirm.wav.br",
+   "size": 30142,
+   "sha256": "2c7cc11abdaec611078dee428b1ff2894ee5f6c2dc4e72217f863dc1a545cf66"
+  },
+  {
+   "path": "cstrike/sound/radio/ct_backup.wav",
+   "file": "sounds/radio/ct_backup.wav.br",
+   "size": 89818,
+   "sha256": "74a352014ad1ef869fb97aefee235c33babf9092073c5e0fe05110acd6be641d"
+  },
+  {
+   "path": "cstrike/sound/radio/ct_coverme.wav",
+   "file": "sounds/radio/ct_coverme.wav.br",
+   "size": 35654,
+   "sha256": "2dbb45e757ac577fa530ed124a1c8cc47f2a2320119fcc505a13225205a889f2"
+  },
+  {
+   "path": "cstrike/sound/radio/ct_enemys.wav",
+   "file": "sounds/radio/ct_enemys.wav.br",
+   "size": 41168,
+   "sha256": "eafca581074ca9ecac4afde3ac6bb5187a2c0e7d900189cf86ea4c4f2715a694"
+  },
+  {
+   "path": "cstrike/sound/radio/ct_fireinhole.wav",
+   "file": "sounds/radio/ct_fireinhole.wav.br",
+   "size": 35654,
+   "sha256": "583f703c9f7e609ad35caa08a15a0e586d8155d619cbe7d1da1637d907e4cc74"
+  },
+  {
+   "path": "cstrike/sound/radio/ct_imhit.wav",
+   "file": "sounds/radio/ct_imhit.wav.br",
+   "size": 13830,
+   "sha256": "4d1a9a24475cf7ca9a3d41c52ad3a3d4cb7ccf5669765444aa3cc2e79dbf4050"
+  },
+  {
+   "path": "cstrike/sound/radio/ct_inpos.wav",
+   "file": "sounds/radio/ct_inpos.wav.br",
+   "size": 41168,
+   "sha256": "7e4d35352b48792ba9b51221a3f1a9766d4c1d2a266958d390fe749073a2ec8a"
+  },
+  {
+   "path": "cstrike/sound/radio/ct_point.wav",
+   "file": "sounds/radio/ct_point.wav.br",
+   "size": 29222,
+   "sha256": "c119f0244b8139002118944388ccfecf9abc1865bab8bab8a189a7cc0f44a0b2"
+  },
+  {
+   "path": "cstrike/sound/radio/ct_reportingin.wav",
+   "file": "sounds/radio/ct_reportingin.wav.br",
+   "size": 41168,
+   "sha256": "b0cb18fe052e46243be61ef4a6e837a82bc8937357e196d1e8f5266ad24b816a"
+  },
+  {
+   "path": "cstrike/sound/radio/ctwin.wav",
+   "file": "sounds/radio/ctwin.wav.br",
+   "size": 276634,
+   "sha256": "4c29f12d23beb00f2bb4e99a877e3884c7603eb70d458f5d03a1cc29c98f47cd"
+  },
+  {
+   "path": "cstrike/sound/radio/enemydown.wav",
+   "file": "sounds/radio/enemydown.wav.br",
+   "size": 78598,
+   "sha256": "18bfa5e066765ef4c5309dc4573ea18eb7cbc60c4d103231097b49a1a366a970"
+  },
+  {
+   "path": "cstrike/sound/radio/fallback.wav",
+   "file": "sounds/radio/fallback.wav.br",
+   "size": 48238,
+   "sha256": "46a7469c39263b5261ee2a4e2ea175908f1a740a8a497142c18435d870679b44"
+  },
+  {
+   "path": "cstrike/sound/radio/fireassis.wav",
+   "file": "sounds/radio/fireassis.wav.br",
+   "size": 56818,
+   "sha256": "7e0b746411622416868187a399a830a48aa88e713c3e00fab7ae55bcfc8fe50a"
+  },
+  {
+   "path": "cstrike/sound/radio/followme.wav",
+   "file": "sounds/radio/followme.wav.br",
+   "size": 48898,
+   "sha256": "4ff912a201913a23f61310c9e1de6db46a289de3877f3a12634f9710478b2a19"
+  },
+  {
+   "path": "cstrike/sound/radio/getout.wav",
+   "file": "sounds/radio/getout.wav.br",
+   "size": 42774,
+   "sha256": "fcb785a1bb681d9b6e7261ab74539384155a21d833e2c97049449acf9a8c9423"
+  },
+  {
+   "path": "cstrike/sound/radio/go.wav",
+   "file": "sounds/radio/go.wav.br",
+   "size": 40978,
+   "sha256": "883cf72b53c0c447223eb89e754a2c94b29f4547fca944a21ed007033082899c"
+  },
+  {
+   "path": "cstrike/sound/radio/hitassist.wav",
+   "file": "sounds/radio/hitassist.wav.br",
+   "size": 45188,
+   "sha256": "339a7f2a8532d4922955f11eaa245abab4c4df8ee6615c518ac68586c29a1f75"
+  },
+  {
+   "path": "cstrike/sound/radio/hosdown.wav",
+   "file": "sounds/radio/hosdown.wav.br",
+   "size": 46680,
+   "sha256": "e042d4b49560e42a9fbd1b01fc0231f838652a554149ecb600d1505ad0851f02"
+  },
+  {
+   "path": "cstrike/sound/radio/hostagecompromised.wav",
+   "file": "sounds/radio/hostagecompromised.wav.br",
+   "size": 18356,
+   "sha256": "7324ad89293be748e676c2444b34f6fa51f3b367feda6a9c4b5af1355fc8c8b1"
+  },
+  {
+   "path": "cstrike/sound/radio/letsgo.wav",
+   "file": "sounds/radio/letsgo.wav.br",
+   "size": 30858,
+   "sha256": "90f570944f8eaea770109734ea2a1eb5efa4e0f236e81cf7b44089177e5233d1"
+  },
+  {
+   "path": "cstrike/sound/radio/locknload.wav",
+   "file": "sounds/radio/locknload.wav.br",
+   "size": 46680,
+   "sha256": "23d4f55963ab0ad386c82efd14d5bb70b4ca092d8ef42e2d96f3b7aa04a9c846"
+  },
+  {
+   "path": "cstrike/sound/radio/matedown.wav",
+   "file": "sounds/radio/matedown.wav.br",
+   "size": 34136,
+   "sha256": "063cba36a57249f5b97debfccd2c84ae545f2ec69b3ae344533e55c33c80ffc5"
+  },
+  {
+   "path": "cstrike/sound/radio/meetme.wav",
+   "file": "sounds/radio/meetme.wav.br",
+   "size": 36534,
+   "sha256": "ba31865dd15e9a6f510899aee2612b87edcf9b77b1caf169a300075277223269"
+  },
+  {
+   "path": "cstrike/sound/radio/moveout.wav",
+   "file": "sounds/radio/moveout.wav.br",
+   "size": 41168,
+   "sha256": "465d0407da938cd0f9235ca94c35c8b190b3471214343abb136ea629220f7311"
+  },
+  {
+   "path": "cstrike/sound/radio/negative.wav",
+   "file": "sounds/radio/negative.wav.br",
+   "size": 35654,
+   "sha256": "e1e232d9386436e8ec1902ae77d395bf26074e81d63b4f5ae84dbf6a99d9384d"
+  },
+  {
+   "path": "cstrike/sound/radio/position.wav",
+   "file": "sounds/radio/position.wav.br",
+   "size": 41168,
+   "sha256": "15196928179bdeb63c96f3b1c62fe45cdd16a7b01392ca73feaa675b3c34de2d"
+  },
+  {
+   "path": "cstrike/sound/radio/regroup.wav",
+   "file": "sounds/radio/regroup.wav.br",
+   "size": 41168,
+   "sha256": "a7498a1e5e65ef9e4ee648ee16e6f2013897396bc5259e2d7c6ac3ad4b477006"
+  },
+  {
+   "path": "cstrike/sound/radio/rescued.wav",
+   "file": "sounds/radio/rescued.wav.br",
+   "size": 115560,
+   "sha256": "157fca9f5ec4ddf89f76aa89f66438242a2ed0eecc7ccea8e6ed6ff05a49bc24"
+  },
+  {
+   "path": "cstrike/sound/radio/roger.wav",
+   "file": "sounds/radio/roger.wav.br",
+   "size": 24628,
+   "sha256": "672e9016cdab8902cfb254ddf561faa54252b02d87f4c97d84167a3aa1586818"
+  },
+  {
+   "path": "cstrike/sound/radio/rounddraw.wav",
+   "file": "sounds/radio/rounddraw.wav.br",
+   "size": 46680,
+   "sha256": "a05d2b53578d19a26163392f643a5769a83e963fe32ca2f88290e1c06913bdec"
+  },
+  {
+   "path": "cstrike/sound/radio/sticktog.wav",
+   "file": "sounds/radio/sticktog.wav.br",
+   "size": 70458,
+   "sha256": "698170b8bdd0278a1409ea32fd6ddae3bfe16d5845d0b026f8bf284600807523"
+  },
+  {
+   "path": "cstrike/sound/radio/stormfront.wav",
+   "file": "sounds/radio/stormfront.wav.br",
+   "size": 35654,
+   "sha256": "c90e71481f3ed1b29e68481b3f52c0f80ee03a00fd8cbe42cfb2472463343a82"
+  },
+  {
+   "path": "cstrike/sound/radio/takepoint.wav",
+   "file": "sounds/radio/takepoint.wav.br",
+   "size": 35654,
+   "sha256": "7c1082e7b0065aa34b081aa67fdd98021d9d425b8b1864a9d35fde7c02123032"
+  },
+  {
+   "path": "cstrike/sound/radio/terwin.wav",
+   "file": "sounds/radio/terwin.wav.br",
+   "size": 67158,
+   "sha256": "9b2f3168929638e6d0ed9531cdc12b9fd5f13fc61070b222f4d7239e91f11b9c"
+  },
+  {
+   "path": "cstrike/sound/radio/vip.wav",
+   "file": "sounds/radio/vip.wav.br",
+   "size": 46680,
+   "sha256": "70e1400710943d662df36bb62b6ccbae4e73c072c6a92c7cf4b95b4d961c585e"
+  },
+  {
+   "path": "cstrike/sound/sentences.txt",
+   "file": "sounds/sentences.txt.br",
+   "size": 21860,
+   "sha256": "ea850d30fc680f87c0cd09684e910ed75c174c28fdf1944725a924c43c4bc8f0"
+  },
+  {
+   "path": "cstrike/sound/weapons/ak47-1.wav",
+   "file": "sounds/weapons/ak47-1.wav.br",
+   "size": 25975,
+   "sha256": "ae3ea373da00cf553affba1efce8fcf563910d25c67c2ad244752cf6f9f0e157"
+  },
+  {
+   "path": "cstrike/sound/weapons/ak47-2.wav",
+   "file": "sounds/weapons/ak47-2.wav.br",
+   "size": 25975,
+   "sha256": "ae3ea373da00cf553affba1efce8fcf563910d25c67c2ad244752cf6f9f0e157"
+  },
+  {
+   "path": "cstrike/sound/weapons/ak47_boltpull.wav",
+   "file": "sounds/weapons/ak47_boltpull.wav.br",
+   "size": 7524,
+   "sha256": "51b6133babf6ebb5b1fba00272f05e6a54fd3cc3572874558492d2d9edfdeda4"
+  },
+  {
+   "path": "cstrike/sound/weapons/ak47_clipin.wav",
+   "file": "sounds/weapons/ak47_clipin.wav.br",
+   "size": 15364,
+   "sha256": "1869420d5f9ca659f4c94e965c231e9c718ea800c2ffbf3dfe5f5f2df05ce847"
+  },
+  {
+   "path": "cstrike/sound/weapons/ak47_clipout.wav",
+   "file": "sounds/weapons/ak47_clipout.wav.br",
+   "size": 17366,
+   "sha256": "59870ffa5e0c1b1df7e8a5c6ab40c61dfbabe385b06877db74ae46924b55cbe1"
+  },
+  {
+   "path": "cstrike/sound/weapons/aug-1.wav",
+   "file": "sounds/weapons/aug-1.wav.br",
+   "size": 33718,
+   "sha256": "fe08a71c3ad4130c8d2cfac718ddcfa770183199f2200e4e330368b9dc0ac132"
+  },
+  {
+   "path": "cstrike/sound/weapons/aug_boltpull.wav",
+   "file": "sounds/weapons/aug_boltpull.wav.br",
+   "size": 7382,
+   "sha256": "f0fa216389e4b1ef7c0a7f0b8db4c6d246abb5fdfbefc4318e425c9c8399fddb"
+  },
+  {
+   "path": "cstrike/sound/weapons/aug_boltslap.wav",
+   "file": "sounds/weapons/aug_boltslap.wav.br",
+   "size": 8204,
+   "sha256": "9c6e01989d1b4f101a7f911e0f59f17c585906a335fdfa38be6c489a85b9b1a7"
+  },
+  {
+   "path": "cstrike/sound/weapons/aug_clipin.wav",
+   "file": "sounds/weapons/aug_clipin.wav.br",
+   "size": 10530,
+   "sha256": "ff821788730e6445b676e6fcf0d50cfb5695111d3f568c53f72c3639d5616955"
+  },
+  {
+   "path": "cstrike/sound/weapons/aug_clipout.wav",
+   "file": "sounds/weapons/aug_clipout.wav.br",
+   "size": 3876,
+   "sha256": "676625ec6e1b323243d0d62988606c7b3b509ffb2e5b6c2cbc9a225ace6f8f79"
+  },
+  {
+   "path": "cstrike/sound/weapons/aug_forearm.wav",
+   "file": "sounds/weapons/aug_forearm.wav.br",
+   "size": 10158,
+   "sha256": "fe8beacb5dde14a0566033d7e00bc9e247132e8051e0f0a100210cc4b2b02d36"
+  },
+  {
+   "path": "cstrike/sound/weapons/awp1.wav",
+   "file": "sounds/weapons/awp1.wav.br",
+   "size": 51124,
+   "sha256": "f9b8104b950f93d004c463de82eac534ae66ffce37f04f9b3f1b38581c5ba227"
+  },
+  {
+   "path": "cstrike/sound/weapons/awp_clipin.wav",
+   "file": "sounds/weapons/awp_clipin.wav.br",
+   "size": 16310,
+   "sha256": "154292433481756c8a2122a799291cdcc5ff7e2f9baf75a26be1c6ca4b9bbc64"
+  },
+  {
+   "path": "cstrike/sound/weapons/awp_clipout.wav",
+   "file": "sounds/weapons/awp_clipout.wav.br",
+   "size": 15194,
+   "sha256": "a501d171cb4738d2cd96944ee48f10e78c760063db716aa6f6a76b1359bb03d6"
+  },
+  {
+   "path": "cstrike/sound/weapons/awp_deploy.wav",
+   "file": "sounds/weapons/awp_deploy.wav.br",
+   "size": 11196,
+   "sha256": "dca22bf6a8a1cd844123153098d97ddf0cca10dd6d95ff005e3854731f94f1ad"
+  },
+  {
+   "path": "cstrike/sound/weapons/boltdown.wav",
+   "file": "sounds/weapons/boltdown.wav.br",
+   "size": 6302,
+   "sha256": "138c439206fa79552bc8f07e731f4cfde8dc04042583176d3cf9fbc2c4b5dcb6"
+  },
+  {
+   "path": "cstrike/sound/weapons/boltpull1.wav",
+   "file": "sounds/weapons/boltpull1.wav.br",
+   "size": 5822,
+   "sha256": "0a286095aa421d7ef12b9264654efee7c02310445bccca582d083d21ee9e0fe4"
+  },
+  {
+   "path": "cstrike/sound/weapons/boltup.wav",
+   "file": "sounds/weapons/boltup.wav.br",
+   "size": 5560,
+   "sha256": "7aecc28b678565fa1241422d31aaeab617a83b0fcba47e59879b0561a8012c00"
+  },
+  {
+   "path": "cstrike/sound/weapons/c4_beep1.wav",
+   "file": "sounds/weapons/c4_beep1.wav.br",
+   "size": 33206,
+   "sha256": "afce45457f73331e116e6b1b6596d57e59d3bd40352c1b99284aec0166eacaa5"
+  },
+  {
+   "path": "cstrike/sound/weapons/c4_beep2.wav",
+   "file": "sounds/weapons/c4_beep2.wav.br",
+   "size": 33206,
+   "sha256": "6a6d5a7b9eca859811e4917acb000a4a501c05611bd718f811a341f749fc63aa"
+  },
+  {
+   "path": "cstrike/sound/weapons/c4_beep3.wav",
+   "file": "sounds/weapons/c4_beep3.wav.br",
+   "size": 33206,
+   "sha256": "15b482ced6391b0e369b14656cacf937a74cb345060d4376175a57bdb2bfaf0a"
+  },
+  {
+   "path": "cstrike/sound/weapons/c4_beep4.wav",
+   "file": "sounds/weapons/c4_beep4.wav.br",
+   "size": 33206,
+   "sha256": "e1c253472c98c811978a7703c2f2dc9065ef7f9cdd8c43ff1fdd702435fbc480"
+  },
+  {
+   "path": "cstrike/sound/weapons/c4_beep5.wav",
+   "file": "sounds/weapons/c4_beep5.wav.br",
+   "size": 33132,
+   "sha256": "d0081aac58745a11b809bc64bfd066a82bca10f9c98b882b739a3b0d60808de0"
+  },
+  {
+   "path": "cstrike/sound/weapons/c4_click.wav",
+   "file": "sounds/weapons/c4_click.wav.br",
+   "size": 3167,
+   "sha256": "27869247f2682193585c17be5f062223fad22cc518cfc53f8ec67605de57bdb3"
+  },
+  {
+   "path": "cstrike/sound/weapons/c4_disarm.wav",
+   "file": "sounds/weapons/c4_disarm.wav.br",
+   "size": 12318,
+   "sha256": "beec0d6971c4f266218e1839d87c63065b7fd6cbdc94846a1944dfee924e75bf"
+  },
+  {
+   "path": "cstrike/sound/weapons/c4_disarmed.wav",
+   "file": "sounds/weapons/c4_disarmed.wav.br",
+   "size": 5505,
+   "sha256": "fc9ddd991c9bd10043d519d8d9a0d09c735183e06f4d8e654618dc0b4f3cdaad"
+  },
+  {
+   "path": "cstrike/sound/weapons/c4_explode1.wav",
+   "file": "sounds/weapons/c4_explode1.wav.br",
+   "size": 82516,
+   "sha256": "2eae6ca69fb20ee96a729ab481f2c45d926ad568f7398d4dbe8f28c1bc29b474"
+  },
+  {
+   "path": "cstrike/sound/weapons/c4_plant.wav",
+   "file": "sounds/weapons/c4_plant.wav.br",
+   "size": 3608,
+   "sha256": "982c6c1d931cf26c7eed1b0129cfa35cae0384d6f875f1b89519557093bbfe1b"
+  },
+  {
+   "path": "cstrike/sound/weapons/clipin1.wav",
+   "file": "sounds/weapons/clipin1.wav.br",
+   "size": 6718,
+   "sha256": "c18e32795af346e2bf6552dc387f34d5fc8482f0a2f4dd26e1dad25c61fb8ebd"
+  },
+  {
+   "path": "cstrike/sound/weapons/clipout1.wav",
+   "file": "sounds/weapons/clipout1.wav.br",
+   "size": 12536,
+   "sha256": "523128273afaa928c151f46fe3f9f8d36d01bdb1fbc4118a7d80b64dea1ad1db"
+  },
+  {
+   "path": "cstrike/sound/weapons/de_clipin.wav",
+   "file": "sounds/weapons/de_clipin.wav.br",
+   "size": 14574,
+   "sha256": "a84cf03771036ab0f25ad27e058ab7bcaedd71475fe7fdca218a715d725a7e13"
+  },
+  {
+   "path": "cstrike/sound/weapons/de_clipout.wav",
+   "file": "sounds/weapons/de_clipout.wav.br",
+   "size": 7864,
+   "sha256": "ba5cf5deeeddb0eaf97226d673ccf89e96ef6995fab19e14653fb50a94121958"
+  },
+  {
+   "path": "cstrike/sound/weapons/de_deploy.wav",
+   "file": "sounds/weapons/de_deploy.wav.br",
+   "size": 11070,
+   "sha256": "ee25642d00d071694c0ef8a89e75eb524ec90a79df8908df76911435571b6884"
+  },
+  {
+   "path": "cstrike/sound/weapons/deagle-1.wav",
+   "file": "sounds/weapons/deagle-1.wav.br",
+   "size": 31734,
+   "sha256": "533360c526ff7587715236e1751e072a2b33daf4c67b8d15139ea342a252ec79"
+  },
+  {
+   "path": "cstrike/sound/weapons/deagle-2.wav",
+   "file": "sounds/weapons/deagle-2.wav.br",
+   "size": 31734,
+   "sha256": "533360c526ff7587715236e1751e072a2b33daf4c67b8d15139ea342a252ec79"
+  },
+  {
+   "path": "cstrike/sound/weapons/dryfire_pistol.wav",
+   "file": "sounds/weapons/dryfire_pistol.wav.br",
+   "size": 2620,
+   "sha256": "343e14613d639ec3ba2a20218825fcfadd36051cbc5079eef126d9a5e885b84d"
+  },
+  {
+   "path": "cstrike/sound/weapons/dryfire_rifle.wav",
+   "file": "sounds/weapons/dryfire_rifle.wav.br",
+   "size": 3062,
+   "sha256": "c80e1ae22325a45302f107899e9feb99b23d2ee867f071745df916a636b60ed6"
+  },
+  {
+   "path": "cstrike/sound/weapons/elite_clipout.wav",
+   "file": "sounds/weapons/elite_clipout.wav.br",
+   "size": 12100,
+   "sha256": "8742746054f189081d2c00d6bd37e55069c32cd6d8a6ce394aadcf61cc0cfc07"
+  },
+  {
+   "path": "cstrike/sound/weapons/elite_deploy.wav",
+   "file": "sounds/weapons/elite_deploy.wav.br",
+   "size": 12374,
+   "sha256": "56c196ed72e51a58549c2e5a37900fb600b0fc428f38d455b8b5d02c8358e50d"
+  },
+  {
+   "path": "cstrike/sound/weapons/elite_fire.wav",
+   "file": "sounds/weapons/elite_fire.wav.br",
+   "size": 31320,
+   "sha256": "539924494c31c6fdcfa3c7a05f8ac0823269ba6ee3ea7de4b9ad1a6545a15827"
+  },
+  {
+   "path": "cstrike/sound/weapons/elite_leftclipin.wav",
+   "file": "sounds/weapons/elite_leftclipin.wav.br",
+   "size": 14692,
+   "sha256": "2ebbea31183105b5d305027e960bb89dc2e2582b81ba712b01b1851501b6092d"
+  },
+  {
+   "path": "cstrike/sound/weapons/elite_reloadstart.wav",
+   "file": "sounds/weapons/elite_reloadstart.wav.br",
+   "size": 21890,
+   "sha256": "f9e8c7e079477f6e75aa848d251816c8fbd75c54124a50161c48a019989d7d11"
+  },
+  {
+   "path": "cstrike/sound/weapons/elite_rightclipin.wav",
+   "file": "sounds/weapons/elite_rightclipin.wav.br",
+   "size": 11402,
+   "sha256": "0f00af7dc8b97318c8799923da1da06ab03e4c28099c0598affe4fa367653cee"
+  },
+  {
+   "path": "cstrike/sound/weapons/elite_sliderelease.wav",
+   "file": "sounds/weapons/elite_sliderelease.wav.br",
+   "size": 7496,
+   "sha256": "d03e68ca394f1cfeff6535de17d4d3a01bd82546bd57430009299eb6f58e8b4c"
+  },
+  {
+   "path": "cstrike/sound/weapons/elite_twirl.wav",
+   "file": "sounds/weapons/elite_twirl.wav.br",
+   "size": 12374,
+   "sha256": "c168512e335ace65048f6e75d332c5db8710eb5fdd8ab0b48d70b72ccfb39081"
+  },
+  {
+   "path": "cstrike/sound/weapons/fiveseven-1.wav",
+   "file": "sounds/weapons/fiveseven-1.wav.br",
+   "size": 19282,
+   "sha256": "cfb54bbe3518edfb75ab1319cb53b4b29a0880c81ea59be73302bd2b466a1fd3"
+  },
+  {
+   "path": "cstrike/sound/weapons/fiveseven_clipin.wav",
+   "file": "sounds/weapons/fiveseven_clipin.wav.br",
+   "size": 21922,
+   "sha256": "00bbeb0b28abe5b4dd217dac62e3269dd3311a37dd2b8b3de1075059d8bdbe0e"
+  },
+  {
+   "path": "cstrike/sound/weapons/fiveseven_clipout.wav",
+   "file": "sounds/weapons/fiveseven_clipout.wav.br",
+   "size": 8188,
+   "sha256": "616e07c58c0d3d332c3c7fe65c1b7e6ef49d5c26d09d8132d1e7c36c3899ea46"
+  },
+  {
+   "path": "cstrike/sound/weapons/fiveseven_slidepull.wav",
+   "file": "sounds/weapons/fiveseven_slidepull.wav.br",
+   "size": 5316,
+   "sha256": "2113e38a06dad60f31cccf35e4e8e8e9958ea41a1fdf872616526dedbf5c34ff"
+  },
+  {
+   "path": "cstrike/sound/weapons/fiveseven_sliderelease.wav",
+   "file": "sounds/weapons/fiveseven_sliderelease.wav.br",
+   "size": 9688,
+   "sha256": "b4976bbab31e27bb9b62476179ae4b0c98b3b693397a77eabe360f8e680f654e"
+  },
+  {
+   "path": "cstrike/sound/weapons/flashbang-1.wav",
+   "file": "sounds/weapons/flashbang-1.wav.br",
+   "size": 36476,
+   "sha256": "5ad715740b345d84a881b70fbcd203d25770d9aa6f39b38bc84d120578fdb5a3"
+  },
+  {
+   "path": "cstrike/sound/weapons/flashbang-2.wav",
+   "file": "sounds/weapons/flashbang-2.wav.br",
+   "size": 36476,
+   "sha256": "5ad715740b345d84a881b70fbcd203d25770d9aa6f39b38bc84d120578fdb5a3"
+  },
+  {
+   "path": "cstrike/sound/weapons/g3sg1-1.wav",
+   "file": "sounds/weapons/g3sg1-1.wav.br",
+   "size": 33129,
+   "sha256": "9688429f9cee76dd35e2b11467151bc6d5998d2dde86172f622c0a6edc293210"
+  },
+  {
+   "path": "cstrike/sound/weapons/g3sg1_clipin.wav",
+   "file": "sounds/weapons/g3sg1_clipin.wav.br",
+   "size": 14102,
+   "sha256": "56203d61f98de62d00771911a5cd8e96ad649d983b22ba7f5a4c9779707e7287"
+  },
+  {
+   "path": "cstrike/sound/weapons/g3sg1_clipout.wav",
+   "file": "sounds/weapons/g3sg1_clipout.wav.br",
+   "size": 12536,
+   "sha256": "523128273afaa928c151f46fe3f9f8d36d01bdb1fbc4118a7d80b64dea1ad1db"
+  },
+  {
+   "path": "cstrike/sound/weapons/g3sg1_slide.wav",
+   "file": "sounds/weapons/g3sg1_slide.wav.br",
+   "size": 11176,
+   "sha256": "d392bce4d2df7a5ea644669568fa3a140519d9da7daf2b438125204d4b4cb55a"
+  },
+  {
+   "path": "cstrike/sound/weapons/generic_reload.wav",
+   "file": "sounds/weapons/generic_reload.wav.br",
+   "size": 34464,
+   "sha256": "95a9ab12ddf7af958f6021703610d55700d488757bcd9d0f6ed11971b69d5bfe"
+  },
+  {
+   "path": "cstrike/sound/weapons/generic_shot_reload.wav",
+   "file": "sounds/weapons/generic_shot_reload.wav.br",
+   "size": 30296,
+   "sha256": "40307132cc81a80d4c0f1420cedc854b5d58b2c0790d6a36cfbeefe887297e98"
+  },
+  {
+   "path": "cstrike/sound/weapons/glock18-1.wav",
+   "file": "sounds/weapons/glock18-1.wav.br",
+   "size": 27592,
+   "sha256": "67a8fb3f65440135dce828912573ee0ea57f14a13e781bd2945c4fee87236973"
+  },
+  {
+   "path": "cstrike/sound/weapons/glock18-2.wav",
+   "file": "sounds/weapons/glock18-2.wav.br",
+   "size": 24144,
+   "sha256": "b065dc356b72c1cbc602f32d64bc3d9fa0c0fd23d4d22203f19efbf8ac294d88"
+  },
+  {
+   "path": "cstrike/sound/weapons/grenade_hit1.wav",
+   "file": "sounds/weapons/grenade_hit1.wav.br",
+   "size": 10830,
+   "sha256": "ffdaf0a862ce1f47615dc1ac59af868010796eeef50de895414c40a04da3680e"
+  },
+  {
+   "path": "cstrike/sound/weapons/grenade_hit2.wav",
+   "file": "sounds/weapons/grenade_hit2.wav.br",
+   "size": 10830,
+   "sha256": "ffdaf0a862ce1f47615dc1ac59af868010796eeef50de895414c40a04da3680e"
+  },
+  {
+   "path": "cstrike/sound/weapons/grenade_hit3.wav",
+   "file": "sounds/weapons/grenade_hit3.wav.br",
+   "size": 10830,
+   "sha256": "ffdaf0a862ce1f47615dc1ac59af868010796eeef50de895414c40a04da3680e"
+  },
+  {
+   "path": "cstrike/sound/weapons/he_bounce-1.wav",
+   "file": "sounds/weapons/he_bounce-1.wav.br",
+   "size": 10746,
+   "sha256": "bdb1182d370d12814250df15cb97f38d67d422c4ce66858f5d6dd71a91f423ec"
+  },
+  {
+   "path": "cstrike/sound/weapons/headshot2.wav",
+   "file": "sounds/weapons/headshot2.wav.br",
+   "size": 22312,
+   "sha256": "f8e2e5061fe31e683ac288b4f818b5bcff8774a50525879d8609aeb515d951f2"
+  },
+  {
+   "path": "cstrike/sound/weapons/hegrenade-1.wav",
+   "file": "sounds/weapons/hegrenade-1.wav.br",
+   "size": 83651,
+   "sha256": "a2ee76c403cef7e400dde8420dade1116af0bde700cfec358c0bb374280dde9a"
+  },
+  {
+   "path": "cstrike/sound/weapons/hegrenade-2.wav",
+   "file": "sounds/weapons/hegrenade-2.wav.br",
+   "size": 83651,
+   "sha256": "a2ee76c403cef7e400dde8420dade1116af0bde700cfec358c0bb374280dde9a"
+  },
+  {
+   "path": "cstrike/sound/weapons/knife_deploy1.wav",
+   "file": "sounds/weapons/knife_deploy1.wav.br",
+   "size": 7614,
+   "sha256": "a04167a1c9f4a54aa99423d5ae1876bc2ca7113fd9cbe53328fe480471895b08"
+  },
+  {
+   "path": "cstrike/sound/weapons/knife_hit1.wav",
+   "file": "sounds/weapons/knife_hit1.wav.br",
+   "size": 10624,
+   "sha256": "b719152bff78b8a13ae12110308be3c2747d1f836fe18de64c34945126c722fa"
+  },
+  {
+   "path": "cstrike/sound/weapons/knife_hit2.wav",
+   "file": "sounds/weapons/knife_hit2.wav.br",
+   "size": 13284,
+   "sha256": "7c61fe404910abbc2a007865606fb34ee265deb1c7391c00ad9c5291acc10c0c"
+  },
+  {
+   "path": "cstrike/sound/weapons/knife_hit3.wav",
+   "file": "sounds/weapons/knife_hit3.wav.br",
+   "size": 9080,
+   "sha256": "16cef29b959affed7f56a69ce09306d17638d36a96d2e1f0e6fe66c9a17376ec"
+  },
+  {
+   "path": "cstrike/sound/weapons/knife_hit4.wav",
+   "file": "sounds/weapons/knife_hit4.wav.br",
+   "size": 13284,
+   "sha256": "49aab2b56de7e926bb6a4312fbfc94ff2479bdfe216eb1187c1f7693614e73ec"
+  },
+  {
+   "path": "cstrike/sound/weapons/knife_hitwall1.wav",
+   "file": "sounds/weapons/knife_hitwall1.wav.br",
+   "size": 10858,
+   "sha256": "8f04f1a580f13c21b02b8beaa8de9894ba69d9ee70e87fbb1197f011d556d82a"
+  },
+  {
+   "path": "cstrike/sound/weapons/knife_slash1.wav",
+   "file": "sounds/weapons/knife_slash1.wav.br",
+   "size": 2916,
+   "sha256": "40b8adb712883d3895890578b249d5e2334f3d5816cd958f2933c36a454f7149"
+  },
+  {
+   "path": "cstrike/sound/weapons/knife_slash2.wav",
+   "file": "sounds/weapons/knife_slash2.wav.br",
+   "size": 2916,
+   "sha256": "d757123a07a381749034c03d305e946a129e8acac315210babbd1271e8d36818"
+  },
+  {
+   "path": "cstrike/sound/weapons/knife_stab.wav",
+   "file": "sounds/weapons/knife_stab.wav.br",
+   "size": 29418,
+   "sha256": "84b8e8acd0e311a59c526bd41f6948139a8922c0d5a3e4eaf10a6ecd29ccb562"
+  },
+  {
+   "path": "cstrike/sound/weapons/m249-1.wav",
+   "file": "sounds/weapons/m249-1.wav.br",
+   "size": 25267,
+   "sha256": "ced40e622ef4db16f01bd89fe61b354fa0eb196bd47543dfbf3b0dc3166bb7c2"
+  },
+  {
+   "path": "cstrike/sound/weapons/m249-2.wav",
+   "file": "sounds/weapons/m249-2.wav.br",
+   "size": 25267,
+   "sha256": "ced40e622ef4db16f01bd89fe61b354fa0eb196bd47543dfbf3b0dc3166bb7c2"
+  },
+  {
+   "path": "cstrike/sound/weapons/m249_boxin.wav",
+   "file": "sounds/weapons/m249_boxin.wav.br",
+   "size": 27850,
+   "sha256": "ea6ef063c8aff01f527bda8fce5a571301d1f6ceeeb4c005b011dbb85e5d7959"
+  },
+  {
+   "path": "cstrike/sound/weapons/m249_boxout.wav",
+   "file": "sounds/weapons/m249_boxout.wav.br",
+   "size": 42964,
+   "sha256": "01b7967c4d45cd604f19fe8c4c88d4dfcac0f78407e56aec88f0dfb60d460cdf"
+  },
+  {
+   "path": "cstrike/sound/weapons/m249_chain.wav",
+   "file": "sounds/weapons/m249_chain.wav.br",
+   "size": 22916,
+   "sha256": "acb351cf289853a3d7d951b498c28c0477f4bd766a2c67e0ee0ee3a691306a8a"
+  },
+  {
+   "path": "cstrike/sound/weapons/m249_coverdown.wav",
+   "file": "sounds/weapons/m249_coverdown.wav.br",
+   "size": 6108,
+   "sha256": "c65ea86d4021312527dccc59a26d9fdc0199dd55060bf7729752bd1badb9f0e6"
+  },
+  {
+   "path": "cstrike/sound/weapons/m249_coverup.wav",
+   "file": "sounds/weapons/m249_coverup.wav.br",
+   "size": 8208,
+   "sha256": "2adf150c1b7468f87bfcb3a569674dbb4208d3a62a677e1bc8bea51489d8b747"
+  },
+  {
+   "path": "cstrike/sound/weapons/m3-1.wav",
+   "file": "sounds/weapons/m3-1.wav.br",
+   "size": 35354,
+   "sha256": "d4e25d6e794cf4dd8e0c24e0966e433db139195e2786e9ea102f9d4a15dd0942"
+  },
+  {
+   "path": "cstrike/sound/weapons/m3_insertshell.wav",
+   "file": "sounds/weapons/m3_insertshell.wav.br",
+   "size": 8100,
+   "sha256": "590e719162eaa306bbfad5862ef7b31d38da098e9626ccc44266f5494f0e7c7d"
+  },
+  {
+   "path": "cstrike/sound/weapons/m3_pump.wav",
+   "file": "sounds/weapons/m3_pump.wav.br",
+   "size": 7930,
+   "sha256": "73bfb511d05cb4d69d8c10af5ff40faf78fa63abb57f8598dd3afd157261ca54"
+  },
+  {
+   "path": "cstrike/sound/weapons/m4a1-1.wav",
+   "file": "sounds/weapons/m4a1-1.wav.br",
+   "size": 18936,
+   "sha256": "276890a21dc994e9c2c0dd8f16ca6066bf5ac3101700404cb7d743ea51a20b33"
+  },
+  {
+   "path": "cstrike/sound/weapons/m4a1_boltpull.wav",
+   "file": "sounds/weapons/m4a1_boltpull.wav.br",
+   "size": 6382,
+   "sha256": "3852293059269966adc4e977d1d3153290ccb67584cf6914cc63348e3a12178a"
+  },
+  {
+   "path": "cstrike/sound/weapons/m4a1_clipin.wav",
+   "file": "sounds/weapons/m4a1_clipin.wav.br",
+   "size": 12038,
+   "sha256": "8abeeaf5415da3e41b32987dc795967dced65fbf7ed5690b28fb3dc442aa8107"
+  },
+  {
+   "path": "cstrike/sound/weapons/m4a1_clipout.wav",
+   "file": "sounds/weapons/m4a1_clipout.wav.br",
+   "size": 9228,
+   "sha256": "61c2443035604b8bc34068e6fa2830de9a9ea43cddb5a4b5e4f714f0cf2ebdf6"
+  },
+  {
+   "path": "cstrike/sound/weapons/m4a1_deploy.wav",
+   "file": "sounds/weapons/m4a1_deploy.wav.br",
+   "size": 9286,
+   "sha256": "44f46a1cd37a3c13278eff273c055360378a40664e5f79ca3527945c2974ae0a"
+  },
+  {
+   "path": "cstrike/sound/weapons/m4a1_silencer_off.wav",
+   "file": "sounds/weapons/m4a1_silencer_off.wav.br",
+   "size": 13148,
+   "sha256": "1b2a5859d38c99eaec6dfcb2d7fa5e8caa80de1a6f6ed47777e6a44ff15dd731"
+  },
+  {
+   "path": "cstrike/sound/weapons/m4a1_silencer_on.wav",
+   "file": "sounds/weapons/m4a1_silencer_on.wav.br",
+   "size": 14026,
+   "sha256": "783dd4ba9ada9f59f4fd0d4b69a039e7ca04631e39a484456ef4749bdf976cb3"
+  },
+  {
+   "path": "cstrike/sound/weapons/m4a1_unsil-1.wav",
+   "file": "sounds/weapons/m4a1_unsil-1.wav.br",
+   "size": 18704,
+   "sha256": "a887f14dddf8dce04c761ff4b76bd6ac67806da4c8fd7577f5ed2a7844049015"
+  },
+  {
+   "path": "cstrike/sound/weapons/m4a1_unsil-2.wav",
+   "file": "sounds/weapons/m4a1_unsil-2.wav.br",
+   "size": 11098,
+   "sha256": "6e8e5ec6afb86f318876b0ae6646247ba84dbe54456e2238c0542f4c34318daa"
+  },
+  {
+   "path": "cstrike/sound/weapons/mac10-1.wav",
+   "file": "sounds/weapons/mac10-1.wav.br",
+   "size": 8794,
+   "sha256": "a35ad34f6411a931a2f3216bbb68ac4a64e4589439a4ccc16e09f105cc36fe70"
+  },
+  {
+   "path": "cstrike/sound/weapons/mac10_boltpull.wav",
+   "file": "sounds/weapons/mac10_boltpull.wav.br",
+   "size": 5228,
+   "sha256": "e8850cb54fe9f03d7d0df57e2762521dc853a7f814a4f806d1747ea3c6ffb8b4"
+  },
+  {
+   "path": "cstrike/sound/weapons/mac10_clipin.wav",
+   "file": "sounds/weapons/mac10_clipin.wav.br",
+   "size": 16120,
+   "sha256": "a725708f8f96adb910ecc411fa06c4228d267138d5c095ee810e7a56c9a54321"
+  },
+  {
+   "path": "cstrike/sound/weapons/mac10_clipout.wav",
+   "file": "sounds/weapons/mac10_clipout.wav.br",
+   "size": 3870,
+   "sha256": "ed42a1b2b755015baeb5396a6991e5d2e66dd9b234db3ae414d52ee63ff5e5ab"
+  },
+  {
+   "path": "cstrike/sound/weapons/mp5-1.wav",
+   "file": "sounds/weapons/mp5-1.wav.br",
+   "size": 30486,
+   "sha256": "9a45492612576a0242a135412eb2a053c820c777be39963e066f8b7967ced80d"
+  },
+  {
+   "path": "cstrike/sound/weapons/mp5-2.wav",
+   "file": "sounds/weapons/mp5-2.wav.br",
+   "size": 30486,
+   "sha256": "242b38a84e905279c3391c10e5e17137b1a896a7a99207497a684d17dc65d0c9"
+  },
+  {
+   "path": "cstrike/sound/weapons/mp5_clipin.wav",
+   "file": "sounds/weapons/mp5_clipin.wav.br",
+   "size": 13726,
+   "sha256": "0dbe2052f70ee80f6f3815dc9eabb13a934caee0c3f5bdc31d107557307ae8ca"
+  },
+  {
+   "path": "cstrike/sound/weapons/mp5_clipout.wav",
+   "file": "sounds/weapons/mp5_clipout.wav.br",
+   "size": 14174,
+   "sha256": "f357d3fd26da3ccaee2583b4b9bdb24f268d023a94863efbec034da1a8dd7d09"
+  },
+  {
+   "path": "cstrike/sound/weapons/mp5_slideback.wav",
+   "file": "sounds/weapons/mp5_slideback.wav.br",
+   "size": 6312,
+   "sha256": "d7639d5cfc915f37f723c52a1557e2be9fd6a869153740d336572d012ed99a7d"
+  },
+  {
+   "path": "cstrike/sound/weapons/p228-1.wav",
+   "file": "sounds/weapons/p228-1.wav.br",
+   "size": 15408,
+   "sha256": "f9d5272a58a347f3858a7a49e3e9f2de0f5c037d5aa7b0e7000802f3e9c2e41e"
+  },
+  {
+   "path": "cstrike/sound/weapons/p228_clipin.wav",
+   "file": "sounds/weapons/p228_clipin.wav.br",
+   "size": 14692,
+   "sha256": "2ebbea31183105b5d305027e960bb89dc2e2582b81ba712b01b1851501b6092d"
+  },
+  {
+   "path": "cstrike/sound/weapons/p228_clipout.wav",
+   "file": "sounds/weapons/p228_clipout.wav.br",
+   "size": 8188,
+   "sha256": "616e07c58c0d3d332c3c7fe65c1b7e6ef49d5c26d09d8132d1e7c36c3899ea46"
+  },
+  {
+   "path": "cstrike/sound/weapons/p228_slidepull.wav",
+   "file": "sounds/weapons/p228_slidepull.wav.br",
+   "size": 11062,
+   "sha256": "9a1323aaadf22531a94cf8e3136b77f312473cf084a77ed8c51d854abb01e38d"
+  },
+  {
+   "path": "cstrike/sound/weapons/p228_sliderelease.wav",
+   "file": "sounds/weapons/p228_sliderelease.wav.br",
+   "size": 11094,
+   "sha256": "88c9b75b82086c271e1e3462375d9c6195528fc940ffd8db066c6763f93ad8cb"
+  },
+  {
+   "path": "cstrike/sound/weapons/p90-1.wav",
+   "file": "sounds/weapons/p90-1.wav.br",
+   "size": 14024,
+   "sha256": "5ced537bb433b8258a234fae16c536e439bf20453bf64a4079cda8652c884e07"
+  },
+  {
+   "path": "cstrike/sound/weapons/p90_boltpull.wav",
+   "file": "sounds/weapons/p90_boltpull.wav.br",
+   "size": 8962,
+   "sha256": "fc6daac18a31d84ee275eeaea7126c50b7644061677cadf9a06c6fb3584d9d3c"
+  },
+  {
+   "path": "cstrike/sound/weapons/p90_clipin.wav",
+   "file": "sounds/weapons/p90_clipin.wav.br",
+   "size": 9732,
+   "sha256": "ba968428fddd66fca47fb47892c521f9c31aebca4271337274ee5eb423457e6d"
+  },
+  {
+   "path": "cstrike/sound/weapons/p90_clipout.wav",
+   "file": "sounds/weapons/p90_clipout.wav.br",
+   "size": 10396,
+   "sha256": "548b1762f7a0c79da765b6aef08e62ab1b66f9e0667fe15b96b688521e5c28c0"
+  },
+  {
+   "path": "cstrike/sound/weapons/p90_cliprelease.wav",
+   "file": "sounds/weapons/p90_cliprelease.wav.br",
+   "size": 8116,
+   "sha256": "1bd6c91484d5e0ff265679610d2492a298390bf0f6a329120b5c04b8e45e5e80"
+  },
+  {
+   "path": "cstrike/sound/weapons/pinpull.wav",
+   "file": "sounds/weapons/pinpull.wav.br",
+   "size": 2809,
+   "sha256": "39e4e79d8b52ef0ea1a3f04b81b944fceaebb0de377df41faf4ecac51b437fb5"
+  },
+  {
+   "path": "cstrike/sound/weapons/ric1.wav",
+   "file": "sounds/weapons/ric1.wav.br",
+   "size": 6124,
+   "sha256": "97fd0207f230ec8bda965c4a241d23896ce4fe73ca816c1839c0a3a3d925c4a5"
+  },
+  {
+   "path": "cstrike/sound/weapons/ric2.wav",
+   "file": "sounds/weapons/ric2.wav.br",
+   "size": 7052,
+   "sha256": "3ae429f875f1a06fe9e001b38b2453bbaca20f4c4e638ce75c4064367df7ca93"
+  },
+  {
+   "path": "cstrike/sound/weapons/ric3.wav",
+   "file": "sounds/weapons/ric3.wav.br",
+   "size": 5440,
+   "sha256": "0be68c0c96ca8fc62073c3c6643de5b3f1b464609da38ef111d1a8f5d779cc4d"
+  },
+  {
+   "path": "cstrike/sound/weapons/ric4.wav",
+   "file": "sounds/weapons/ric4.wav.br",
+   "size": 6596,
+   "sha256": "52f4f955d738a6d32a236f81372835c9b132cce0afe685449e9753ac15423575"
+  },
+  {
+   "path": "cstrike/sound/weapons/ric5.wav",
+   "file": "sounds/weapons/ric5.wav.br",
+   "size": 5352,
+   "sha256": "8506b07b44bba069559612438ea278153113586173c7036a2ddf242179f1e27c"
+  },
+  {
+   "path": "cstrike/sound/weapons/ric_conc-1.wav",
+   "file": "sounds/weapons/ric_conc-1.wav.br",
+   "size": 12802,
+   "sha256": "c836b03cba4647154a1abf390f6d1f055064b78a3ebd23fab0683d6f9c5fae60"
+  },
+  {
+   "path": "cstrike/sound/weapons/ric_conc-2.wav",
+   "file": "sounds/weapons/ric_conc-2.wav.br",
+   "size": 12588,
+   "sha256": "f22f28b4c8b7cf3b29991bbc3252939abb7668e2b7f8bbcabbab2bf04fcb27b1"
+  },
+  {
+   "path": "cstrike/sound/weapons/ric_metal-1.wav",
+   "file": "sounds/weapons/ric_metal-1.wav.br",
+   "size": 16118,
+   "sha256": "df70b5f3b054016eae6188f6318f165de2f8b37e031ead0cba67afc9d7e5623f"
+  },
+  {
+   "path": "cstrike/sound/weapons/ric_metal-2.wav",
+   "file": "sounds/weapons/ric_metal-2.wav.br",
+   "size": 12372,
+   "sha256": "6f9d545ae480c2f282df1fb266f8886989892a765285fe2a6ae86ebd1f7b4b48"
+  },
+  {
+   "path": "cstrike/sound/weapons/scout_bolt.wav",
+   "file": "sounds/weapons/scout_bolt.wav.br",
+   "size": 12900,
+   "sha256": "179a9dba6ab36e31bdffbcdca8d21a1b790c15bd54f0e84c2ae7eaccb93dd64e"
+  },
+  {
+   "path": "cstrike/sound/weapons/scout_clipin.wav",
+   "file": "sounds/weapons/scout_clipin.wav.br",
+   "size": 14118,
+   "sha256": "9835f7b0253dd5702b2ebdf3db4bbe99f2064758043fce8061f0b354a1af94d4"
+  },
+  {
+   "path": "cstrike/sound/weapons/scout_clipout.wav",
+   "file": "sounds/weapons/scout_clipout.wav.br",
+   "size": 11026,
+   "sha256": "6bfb146bd733ef37c06e81b423f37402a61e74d45874406bd284dec3fc8fdb13"
+  },
+  {
+   "path": "cstrike/sound/weapons/scout_fire-1.wav",
+   "file": "sounds/weapons/scout_fire-1.wav.br",
+   "size": 35500,
+   "sha256": "011f0733cf6c7073b849ce106fa53aebf7011c2926fbfaf0f27b98ed582cdf84"
+  },
+  {
+   "path": "cstrike/sound/weapons/sg550-1.wav",
+   "file": "sounds/weapons/sg550-1.wav.br",
+   "size": 45536,
+   "sha256": "0862bd9c24d2327f848e0b2253be01473fa71f5e95ccf4f2344e220ff2aad39e"
+  },
+  {
+   "path": "cstrike/sound/weapons/sg550_boltpull.wav",
+   "file": "sounds/weapons/sg550_boltpull.wav.br",
+   "size": 6648,
+   "sha256": "bdfa15c4bbc24ec951f1d8355e41c05c84ffa4bc630b649aa257dd8afac5a883"
+  },
+  {
+   "path": "cstrike/sound/weapons/sg550_clipin.wav",
+   "file": "sounds/weapons/sg550_clipin.wav.br",
+   "size": 18060,
+   "sha256": "bf1e986720e750793e986e99c678dba29e138438ce202a52d868e0f93e9d97fd"
+  },
+  {
+   "path": "cstrike/sound/weapons/sg550_clipout.wav",
+   "file": "sounds/weapons/sg550_clipout.wav.br",
+   "size": 9228,
+   "sha256": "61c2443035604b8bc34068e6fa2830de9a9ea43cddb5a4b5e4f714f0cf2ebdf6"
+  },
+  {
+   "path": "cstrike/sound/weapons/sg552-1.wav",
+   "file": "sounds/weapons/sg552-1.wav.br",
+   "size": 24492,
+   "sha256": "920a8ff6d3041eda2e0e237a7bc702e93ee303a3d58cfb0b85be9204b6fd20a7"
+  },
+  {
+   "path": "cstrike/sound/weapons/sg552-2.wav",
+   "file": "sounds/weapons/sg552-2.wav.br",
+   "size": 24492,
+   "sha256": "bb5c1c47ccc6b578aab2e92273d1e8968bc49c99f07871bcd981e601dc675c08"
+  },
+  {
+   "path": "cstrike/sound/weapons/sg552_boltpull.wav",
+   "file": "sounds/weapons/sg552_boltpull.wav.br",
+   "size": 14778,
+   "sha256": "c70e22ca226a20bd68ab974b56e2a91f91bc751c89376c83d1284fa3a17b9192"
+  },
+  {
+   "path": "cstrike/sound/weapons/sg552_clipin.wav",
+   "file": "sounds/weapons/sg552_clipin.wav.br",
+   "size": 8294,
+   "sha256": "f718db26192690331bfd45945f14b9a564ffe607c6a65fadd053389c6b628571"
+  },
+  {
+   "path": "cstrike/sound/weapons/sg552_clipout.wav",
+   "file": "sounds/weapons/sg552_clipout.wav.br",
+   "size": 15810,
+   "sha256": "7250af928cb4560fc62ab8861ebad80aa11b863af5492e50107fce02204be8ce"
+  },
+  {
+   "path": "cstrike/sound/weapons/sg_explode.wav",
+   "file": "sounds/weapons/sg_explode.wav.br",
+   "size": 22322,
+   "sha256": "ab79987344cf6b6b0607c53bb7ad77fa2ce9cab482dea8ef58f9b24d25381bd3"
+  },
+  {
+   "path": "cstrike/sound/weapons/slideback1.wav",
+   "file": "sounds/weapons/slideback1.wav.br",
+   "size": 5778,
+   "sha256": "f64cc961bada54bf6bada2c7b736f940011bf9e36b0732985757e16b2e692b92"
+  },
+  {
+   "path": "cstrike/sound/weapons/sliderelease1.wav",
+   "file": "sounds/weapons/sliderelease1.wav.br",
+   "size": 10534,
+   "sha256": "89bc64b6711ab12cd20a570174dddb6b48b35bb4e953dec8e1b4711a0d985d34"
+  },
+  {
+   "path": "cstrike/sound/weapons/tmp-1.wav",
+   "file": "sounds/weapons/tmp-1.wav.br",
+   "size": 5628,
+   "sha256": "ad639a5078516499cbccee2600b5ce084643e5aeeea336340862f6fcf5608d2a"
+  },
+  {
+   "path": "cstrike/sound/weapons/tmp-2.wav",
+   "file": "sounds/weapons/tmp-2.wav.br",
+   "size": 5628,
+   "sha256": "ad639a5078516499cbccee2600b5ce084643e5aeeea336340862f6fcf5608d2a"
+  },
+  {
+   "path": "cstrike/sound/weapons/ump45-1.wav",
+   "file": "sounds/weapons/ump45-1.wav.br",
+   "size": 21420,
+   "sha256": "4ddd40d5dfdb3307c21135712eb439b5f5cd70c3e4947a79f34de56d29b78d53"
+  },
+  {
+   "path": "cstrike/sound/weapons/ump45_boltslap.wav",
+   "file": "sounds/weapons/ump45_boltslap.wav.br",
+   "size": 6584,
+   "sha256": "5a02b520b191e6f0f566c88c2078db887ab2a6d3fd6cdbe236808c6b5d4e47a8"
+  },
+  {
+   "path": "cstrike/sound/weapons/ump45_clipin.wav",
+   "file": "sounds/weapons/ump45_clipin.wav.br",
+   "size": 13818,
+   "sha256": "c027229a2174208ca4f4b99fe36ffde7f5ddb0230af0cf70b9b58668c8bb7dbb"
+  },
+  {
+   "path": "cstrike/sound/weapons/ump45_clipout.wav",
+   "file": "sounds/weapons/ump45_clipout.wav.br",
+   "size": 3870,
+   "sha256": "ed42a1b2b755015baeb5396a6991e5d2e66dd9b234db3ae414d52ee63ff5e5ab"
+  },
+  {
+   "path": "cstrike/sound/weapons/usp1.wav",
+   "file": "sounds/weapons/usp1.wav.br",
+   "size": 5845,
+   "sha256": "20fae7d8f92159564ce249509d28f3557ec3ab850080b49eca21119e09722456"
+  },
+  {
+   "path": "cstrike/sound/weapons/usp2.wav",
+   "file": "sounds/weapons/usp2.wav.br",
+   "size": 5845,
+   "sha256": "20fae7d8f92159564ce249509d28f3557ec3ab850080b49eca21119e09722456"
+  },
+  {
+   "path": "cstrike/sound/weapons/usp_clipin.wav",
+   "file": "sounds/weapons/usp_clipin.wav.br",
+   "size": 14692,
+   "sha256": "2ebbea31183105b5d305027e960bb89dc2e2582b81ba712b01b1851501b6092d"
+  },
+  {
+   "path": "cstrike/sound/weapons/usp_clipout.wav",
+   "file": "sounds/weapons/usp_clipout.wav.br",
+   "size": 8188,
+   "sha256": "616e07c58c0d3d332c3c7fe65c1b7e6ef49d5c26d09d8132d1e7c36c3899ea46"
+  },
+  {
+   "path": "cstrike/sound/weapons/usp_silencer_off.wav",
+   "file": "sounds/weapons/usp_silencer_off.wav.br",
+   "size": 25640,
+   "sha256": "636917f9c7d70bd25938765dcc5e5322bd610d54b3bb6e080bc64a5ae9da12d8"
+  },
+  {
+   "path": "cstrike/sound/weapons/usp_silencer_on.wav",
+   "file": "sounds/weapons/usp_silencer_on.wav.br",
+   "size": 31024,
+   "sha256": "0fd4076926ba16cebbac386727dc56b8db871279683c570473eebaec74583429"
+  },
+  {
+   "path": "cstrike/sound/weapons/usp_slideback.wav",
+   "file": "sounds/weapons/usp_slideback.wav.br",
+   "size": 6604,
+   "sha256": "5194aedcf2533fefec38fbd9f7fd3d51d0e60c2d74b35c9e502ae27267d45efc"
+  },
+  {
+   "path": "cstrike/sound/weapons/usp_sliderelease.wav",
+   "file": "sounds/weapons/usp_sliderelease.wav.br",
+   "size": 10534,
+   "sha256": "89bc64b6711ab12cd20a570174dddb6b48b35bb4e953dec8e1b4711a0d985d34"
+  },
+  {
+   "path": "cstrike/sound/weapons/usp_unsil-1.wav",
+   "file": "sounds/weapons/usp_unsil-1.wav.br",
+   "size": 20138,
+   "sha256": "5eb818067995485f8373fec0aa5991c6902d890e26dba4eb3356406e1d17cbe6"
+  },
+  {
+   "path": "cstrike/sound/weapons/xm1014-1.wav",
+   "file": "sounds/weapons/xm1014-1.wav.br",
+   "size": 21652,
+   "sha256": "4140ee7a74682686110300fd97d2afbf636814a0bfca180328a1105ce13f7603"
+  },
+  {
+   "path": "cstrike/sound/weapons/zoom.wav",
+   "file": "sounds/weapons/zoom.wav.br",
+   "size": 8016,
+   "sha256": "15bc0611f8e78fb5cfa360cf1b821973cf025ea2d32db90171420804be3fd9ef"
+  },
+  {
+   "path": "cstrike/sprites/320hud1.spr",
+   "file": "sprites/320hud1.spr.br",
+   "size": 66366,
+   "sha256": "73a05a64c87dd3d30d4d8932a0e33fbca578aae8e77a89bfed7e65d8bd8bf761"
+  },
+  {
+   "path": "cstrike/sprites/320hud2.spr",
+   "file": "sprites/320hud2.spr.br",
+   "size": 66366,
+   "sha256": "3e38da774e195f6255464ef8f07eb0293bc7d8666f7ad2baf6b12ffecbb805bf"
+  },
+  {
+   "path": "cstrike/sprites/320hud3.spr",
+   "file": "sprites/320hud3.spr.br",
+   "size": 17214,
+   "sha256": "b511b93c4a57942200049f4685c32d53beca3be8c0deeab3c2b0fc3a062a098c"
+  },
+  {
+   "path": "cstrike/sprites/3dmflaora.spr",
+   "file": "sprites/3dmflaora.spr.br",
+   "size": 4926,
+   "sha256": "263c7caf82ffb178815857096fe643174f51689464778f829d361f4ae49a3ca5"
+  },
+  {
+   "path": "cstrike/sprites/3dmflared.spr",
+   "file": "sprites/3dmflared.spr.br",
+   "size": 4926,
+   "sha256": "e51530d933962f676125ee9aa8d141b256671bce6461bb801aa76adacd04cf77"
+  },
+  {
+   "path": "cstrike/sprites/640hud1.spr",
+   "file": "sprites/640hud1.spr.br",
+   "size": 66366,
+   "sha256": "af9c9f87f681b1095f25ac59a3c7999d5eefc2d52be9709642bf06e6e5c52407"
+  },
+  {
+   "path": "cstrike/sprites/640hud10.spr",
+   "file": "sprites/640hud10.spr.br",
+   "size": 66366,
+   "sha256": "ab453fb66bc526197810ac8dd6a96df2fbd672a78c789bea0f0e7d31865536dc"
+  },
+  {
+   "path": "cstrike/sprites/640hud11.spr",
+   "file": "sprites/640hud11.spr.br",
+   "size": 66366,
+   "sha256": "4999a14ad3fc646ae26cc6ab0a497f4219ea502ec5367539c1b6256652ef6c1b"
+  },
+  {
+   "path": "cstrike/sprites/640hud12.spr",
+   "file": "sprites/640hud12.spr.br",
+   "size": 66366,
+   "sha256": "0439f6755839efd2dd2048f1a747a2da38bf805e167de198fc76b7332e5bf2a5"
+  },
+  {
+   "path": "cstrike/sprites/640hud13.spr",
+   "file": "sprites/640hud13.spr.br",
+   "size": 66366,
+   "sha256": "185f6b23b6a69bf744498bacff8752a2b0726fcc6ed3af4e7ecc13a893637d6a"
+  },
+  {
+   "path": "cstrike/sprites/640hud14.spr",
+   "file": "sprites/640hud14.spr.br",
+   "size": 66366,
+   "sha256": "553e8bbc844f30b0452336a939f122c83396cae24d194ae11c2e2c12f898a41d"
+  },
+  {
+   "path": "cstrike/sprites/640hud15.spr",
+   "file": "sprites/640hud15.spr.br",
+   "size": 66366,
+   "sha256": "50844dc10cb16960ddf734515b5357fd410cb10b79bc803987702b14c9ad8d66"
+  },
+  {
+   "path": "cstrike/sprites/640hud16.spr",
+   "file": "sprites/640hud16.spr.br",
+   "size": 66366,
+   "sha256": "13589fd915af580aba377f2a364de9829a39f2ea059f739967a8a5703937e549"
+  },
+  {
+   "path": "cstrike/sprites/640hud2.spr",
+   "file": "sprites/640hud2.spr.br",
+   "size": 66366,
+   "sha256": "4d63a9dfb4c6dff26eeb63742744b49bedbfa690451007b84e108b33d68e9f95"
+  },
+  {
+   "path": "cstrike/sprites/640hud3.spr",
+   "file": "sprites/640hud3.spr.br",
+   "size": 66366,
+   "sha256": "bc84cf45f5a024656d55d9bab18ed94371479533766a053f23f5acadbb03e281"
+  },
+  {
+   "path": "cstrike/sprites/640hud4.spr",
+   "file": "sprites/640hud4.spr.br",
+   "size": 66366,
+   "sha256": "17a98c4d84b6146602a354e5dc2fd0acff2cead91dd8e01e5f3fb9d1b4a3459d"
+  },
+  {
+   "path": "cstrike/sprites/640hud5.spr",
+   "file": "sprites/640hud5.spr.br",
+   "size": 66366,
+   "sha256": "80d03d13bedf261bbe20753e26540746dc4c59addd2cce1273bf14b0d15a321c"
+  },
+  {
+   "path": "cstrike/sprites/640hud6.spr",
+   "file": "sprites/640hud6.spr.br",
+   "size": 66366,
+   "sha256": "bc84cf45f5a024656d55d9bab18ed94371479533766a053f23f5acadbb03e281"
+  },
+  {
+   "path": "cstrike/sprites/640hud7.spr",
+   "file": "sprites/640hud7.spr.br",
+   "size": 66366,
+   "sha256": "aa54f27b2e1735eb38846c63599cd066696a5bfcbfbd5cf093c4494c4d746746"
+  },
+  {
+   "path": "cstrike/sprites/640hud8.spr",
+   "file": "sprites/640hud8.spr.br",
+   "size": 17214,
+   "sha256": "6345eea226684d19b8cfd2cc28600c7c09949361fe19eb7d92113bac55e25998"
+  },
+  {
+   "path": "cstrike/sprites/640hud9.spr",
+   "file": "sprites/640hud9.spr.br",
+   "size": 17214,
+   "sha256": "30001c3f9b1b5e71903110426d92ffcd9cde92c7438c9a42c6c220d3b42005ae"
+  },
+  {
+   "path": "cstrike/sprites/black_smoke1.spr",
+   "file": "sprites/black_smoke1.spr.br",
+   "size": 156930,
+   "sha256": "4e1fc505cccad4afef2b6cb54e5869842b12ec83d216c973de8f8458ea0e4c06"
+  },
+  {
+   "path": "cstrike/sprites/black_smoke2.spr",
+   "file": "sprites/black_smoke2.spr.br",
+   "size": 156930,
+   "sha256": "393c531e12a4625524a12cb840876b81882db54b9e0a489f2be0e2ac6b36a114"
+  },
+  {
+   "path": "cstrike/sprites/black_smoke3.spr",
+   "file": "sprites/black_smoke3.spr.br",
+   "size": 156930,
+   "sha256": "8539f22177ae5ec673316d76939211dc9dc1c1c2dacdb6a52e100e1e7d5c15ea"
+  },
+  {
+   "path": "cstrike/sprites/black_smoke4.spr",
+   "file": "sprites/black_smoke4.spr.br",
+   "size": 156930,
+   "sha256": "8539f22177ae5ec673316d76939211dc9dc1c1c2dacdb6a52e100e1e7d5c15ea"
+  },
+  {
+   "path": "cstrike/sprites/bottom.spr",
+   "file": "sprites/bottom.spr.br",
+   "size": 29502,
+   "sha256": "3de9245e99aa9c157bb9df93996fb0ea4cfd9a3eaa09f98ff74191d4aca53459"
+  },
+  {
+   "path": "cstrike/sprites/bottom2.spr",
+   "file": "sprites/bottom2.spr.br",
+   "size": 45886,
+   "sha256": "223dbc196a88a59b4004aba05c3aadac951b35e5046445f0e2c518c0280fa88b"
+  },
+  {
+   "path": "cstrike/sprites/bottom3.spr",
+   "file": "sprites/bottom3.spr.br",
+   "size": 66366,
+   "sha256": "71c4117d48c2bc7e359a41f008c53a9ee00a6b87356f36283d503959f56b41ce"
+  },
+  {
+   "path": "cstrike/sprites/bottom_left.spr",
+   "file": "sprites/bottom_left.spr.br",
+   "size": 22334,
+   "sha256": "f55173dc6c7e6e07f429ed91a83eed22efe2eb4454aae43ad856fc3e06c0085e"
+  },
+  {
+   "path": "cstrike/sprites/bottom_left2.spr",
+   "file": "sprites/bottom_left2.spr.br",
+   "size": 45886,
+   "sha256": "b285475e33aac37b64f296e50e78130b749e177434479de5497d7467c140b440"
+  },
+  {
+   "path": "cstrike/sprites/bottom_left3.spr",
+   "file": "sprites/bottom_left3.spr.br",
+   "size": 66366,
+   "sha256": "6ab177838131504fec399770e39896c442919b5ebf97dce7d5457351fabe14f3"
+  },
+  {
+   "path": "cstrike/sprites/bottom_right.spr",
+   "file": "sprites/bottom_right.spr.br",
+   "size": 22334,
+   "sha256": "3416460756caa84b87cd7143af1443b076440b7a1483fba801c8e001e90160b5"
+  },
+  {
+   "path": "cstrike/sprites/bottom_right2.spr",
+   "file": "sprites/bottom_right2.spr.br",
+   "size": 45886,
+   "sha256": "39557c59a60c8da5499b0b288858c5150884e16d2aa9d467363796fb75c03bcc"
+  },
+  {
+   "path": "cstrike/sprites/bottom_right3.spr",
+   "file": "sprites/bottom_right3.spr.br",
+   "size": 66366,
+   "sha256": "f2b882e5194d22a2be2240a65b355708d174747aef8f6cf56d333398accaac94"
+  },
+  {
+   "path": "cstrike/sprites/c4.spr",
+   "file": "sprites/c4.spr.br",
+   "size": 1854,
+   "sha256": "0666f689605454cb433bacd87fd6d9aecac259d962afb7e85b6d65ab593eeaa5"
+  },
+  {
+   "path": "cstrike/sprites/ch_sniper.spr",
+   "file": "sprites/ch_sniper.spr.br",
+   "size": 66366,
+   "sha256": "2722eb365c6f9c5b0fab8cbab8aacc332e276d6f61209eff23210a8f84edb4cc"
+  },
+  {
+   "path": "cstrike/sprites/ch_sniper2.spr",
+   "file": "sprites/ch_sniper2.spr.br",
+   "size": 66366,
+   "sha256": "830967ed7fb9afa3a2ea116df8bc34777de3ea81223a5f9661153ee88e8397dd"
+  },
+  {
+   "path": "cstrike/sprites/cs13_admin.spr",
+   "file": "sprites/cs13_admin.spr.br",
+   "size": 1854,
+   "sha256": "bfae2e74d8f897187e005d798e2268aee6b49c8dda1ce65558882a9c97d9b50a"
+  },
+  {
+   "path": "cstrike/sprites/defuser.spr",
+   "file": "sprites/defuser.spr.br",
+   "size": 1854,
+   "sha256": "3b9ecaa2158a87242778fc9e1ffec87af722b5112c753ea92bd9f6084bd7925c"
+  },
+  {
+   "path": "cstrike/sprites/eexplo.spr",
+   "file": "sprites/eexplo.spr.br",
+   "size": 161310,
+   "sha256": "cebc88024c092fce37476a0ffac3744af521c8f9ff9808f392b1262d50186502"
+  },
+  {
+   "path": "cstrike/sprites/fast_wallpuff1.spr",
+   "file": "sprites/fast_wallpuff1.spr.br",
+   "size": 156930,
+   "sha256": "e348129eb9cf8d661f91e99aa4defebbf41da7e5efa43fc2b23cbacb88d38c5e"
+  },
+  {
+   "path": "cstrike/sprites/fexplo.spr",
+   "file": "sprites/fexplo.spr.br",
+   "size": 231810,
+   "sha256": "b89ee20a8f588ac5517d43d4e73e2d5411b1f6962a057792c4f13741a9419255"
+  },
+  {
+   "path": "cstrike/sprites/fexplo1.spr",
+   "file": "sprites/fexplo1.spr.br",
+   "size": 98470,
+   "sha256": "bae026084fda072c6a742e0462f7350a401cb8cb0dda57f224aac71aa98a25c3"
+  },
+  {
+   "path": "cstrike/sprites/horizontal.spr",
+   "file": "sprites/horizontal.spr.br",
+   "size": 9022,
+   "sha256": "3e80b94db777d625c61f30fdf874810e647c829c77b1c33a692bb358f39ee391"
+  },
+  {
+   "path": "cstrike/sprites/hud.txt",
+   "file": "sprites/hud.txt.br",
+   "size": 8373,
+   "sha256": "5f0a4f5f743a7e4f085fdbe17c0cd3294ec192447f492350db7c5f9f1cb06ff4"
+  },
+  {
+   "path": "cstrike/sprites/ibackpack.spr",
+   "file": "sprites/ibackpack.spr.br",
+   "size": 1854,
+   "sha256": "4bb49c86c5c63cc2798585e534ce152d51d0f5f29125b5af0b40e5b85f3fb311"
+  },
+  {
+   "path": "cstrike/sprites/ic4.spr",
+   "file": "sprites/ic4.spr.br",
+   "size": 1854,
+   "sha256": "1c0c9a6273be6b4061aab7f7de7160b1632491e84e7bf9bd24b22ce46adb4b75"
+  },
+  {
+   "path": "cstrike/sprites/ihostage.spr",
+   "file": "sprites/ihostage.spr.br",
+   "size": 1854,
+   "sha256": "bd2d2d2d864eca24c5a97e82fbb9ad96fa5d99a51132369a16a7ddeb39de0f06"
+  },
+  {
+   "path": "cstrike/sprites/iplayerc4.spr",
+   "file": "sprites/iplayerc4.spr.br",
+   "size": 1854,
+   "sha256": "966ad0e5abcb9b59c08c5dae499262ac1b18c51baf33110dfc15a1aeb1ecf72c"
+  },
+  {
+   "path": "cstrike/sprites/iplayervip.spr",
+   "file": "sprites/iplayervip.spr.br",
+   "size": 1854,
+   "sha256": "b2bc2b59c6115ac0c851b694944befb12f07eaaf58de867e52345219a4fcfac6"
+  },
+  {
+   "path": "cstrike/sprites/ledglow.spr",
+   "file": "sprites/ledglow.spr.br",
+   "size": 9042,
+   "sha256": "3ad8e2e3e1299f087d0fe244aa2e638f32d1bfad5445da0686ac5a55b010834e"
+  },
+  {
+   "path": "cstrike/sprites/left.spr",
+   "file": "sprites/left.spr.br",
+   "size": 49982,
+   "sha256": "024d0867c2fba5d94c3962abd397af3eed4c55891ae9e941c6c83fa6a7ffadc0"
+  },
+  {
+   "path": "cstrike/sprites/left2.spr",
+   "file": "sprites/left2.spr.br",
+   "size": 66366,
+   "sha256": "b2d487a16a8da8f2bd8a95b6e638f156cd3599b30e5fe75e335e699fcf71d66a"
+  },
+  {
+   "path": "cstrike/sprites/left3.spr",
+   "file": "sprites/left3.spr.br",
+   "size": 66366,
+   "sha256": "6cc18d86d5d4796f42453f803a4ea20d32870e9768f95aa289e71dd6924db6fa"
+  },
+  {
+   "path": "cstrike/sprites/muzzleflash1.spr",
+   "file": "sprites/muzzleflash1.spr.br",
+   "size": 3134,
+   "sha256": "401813604b4888956b880658e22466be9837697b19d635ed0d150e9e0ffb0371"
+  },
+  {
+   "path": "cstrike/sprites/muzzleflash2.spr",
+   "file": "sprites/muzzleflash2.spr.br",
+   "size": 13158,
+   "sha256": "8d5de8592cd691bd4d228f2922208acfe33d20870406a48863dbb1a3c1bc9693"
+  },
+  {
+   "path": "cstrike/sprites/muzzleflash3.spr",
+   "file": "sprites/muzzleflash3.spr.br",
+   "size": 16422,
+   "sha256": "1240366a4701811cd63eaaa6f4cfadf6619408a9d77995c382f5ae8ae0bd7be5"
+  },
+  {
+   "path": "cstrike/sprites/muzzleflash4.spr",
+   "file": "sprites/muzzleflash4.spr.br",
+   "size": 3134,
+   "sha256": "d3de5d0f1a35052bc7aa7c6fd7e33cc496a245c29a89e5fd39ad99f061d46aa2"
+  },
+  {
+   "path": "cstrike/sprites/observer.txt",
+   "file": "sprites/observer.txt",
+   "size": 79,
+   "sha256": "fcd19feaffeeeee4cba69d31bb290f8d17792014181b8aafac7c0ab7ffcd4efb"
+  },
+  {
+   "path": "cstrike/sprites/pistol_smoke1.spr",
+   "file": "sprites/pistol_smoke1.spr.br",
+   "size": 370050,
+   "sha256": "fadbe48f1276a0fffecd5063ecffed32140262d809a795dbe6f04e777937a2ac"
+  },
+  {
+   "path": "cstrike/sprites/pistol_smoke2.spr",
+   "file": "sprites/pistol_smoke2.spr.br",
+   "size": 370050,
+   "sha256": "e53dcbe0ef346df5517ee76c1b38f3968f380ce390887ebb139ef3a5659e24d3"
+  },
+  {
+   "path": "cstrike/sprites/radar320.spr",
+   "file": "sprites/radar320.spr.br",
+   "size": 4926,
+   "sha256": "bf25863fadee2f1d3ec5c0926acd2c9b2f0b771d1dfa628b7d664cd0e5ef8a53"
+  },
+  {
+   "path": "cstrike/sprites/radar640.spr",
+   "file": "sprites/radar640.spr.br",
+   "size": 17214,
+   "sha256": "945db83664cb9c4c86f451f107edb5e2795bd8a07ce292ca44086919444d65bb"
+  },
+  {
+   "path": "cstrike/sprites/radio.spr",
+   "file": "sprites/radio.spr.br",
+   "size": 894,
+   "sha256": "bee272ff0bb7c43a9884c1e45a745452d0143b37259e04e0f4a56c9d153a1083"
+  },
+  {
+   "path": "cstrike/sprites/rifle_smoke1.spr",
+   "file": "sprites/rifle_smoke1.spr.br",
+   "size": 370050,
+   "sha256": "aae249f31605fdf3773d0753764dd4865873dca48a58108579923af755122fe5"
+  },
+  {
+   "path": "cstrike/sprites/rifle_smoke2.spr",
+   "file": "sprites/rifle_smoke2.spr.br",
+   "size": 370050,
+   "sha256": "8b20f268bb2ec78958b49dfb7426ae49eeec738eedf66895d40c0a1abbfde387"
+  },
+  {
+   "path": "cstrike/sprites/rifle_smoke3.spr",
+   "file": "sprites/rifle_smoke3.spr.br",
+   "size": 370050,
+   "sha256": "04f6e73e49e5bafe7c03fed8b80aad28f4c167f8a8c73bd2bf1fae8cbb154f3e"
+  },
+  {
+   "path": "cstrike/sprites/right.spr",
+   "file": "sprites/right.spr.br",
+   "size": 49982,
+   "sha256": "463fabb0469662d729b0161ddddcbbdd767a66d59300e53eebc4e25ab88f0a29"
+  },
+  {
+   "path": "cstrike/sprites/right2.spr",
+   "file": "sprites/right2.spr.br",
+   "size": 66366,
+   "sha256": "077d14c0bee1ba031286995af5378f86de88b3780d9df7ecaff56a8ad1252f1f"
+  },
+  {
+   "path": "cstrike/sprites/right3.spr",
+   "file": "sprites/right3.spr.br",
+   "size": 66366,
+   "sha256": "98061c1a04e0810b9801dd39f1a9b2e6b83aab402d1309cf84ad17afb130bd8a"
+  },
+  {
+   "path": "cstrike/sprites/smokepuff.spr",
+   "file": "sprites/smokepuff.spr.br",
+   "size": 11250,
+   "sha256": "2be5eaa3f9fea75390c24fc35c072dd29cd013b3c2a266e3ce254e085dd1012d"
+  },
+  {
+   "path": "cstrike/sprites/sniper_scope.spr",
+   "file": "sprites/sniper_scope.spr.br",
+   "size": 66366,
+   "sha256": "eb65dd96208e029c9c92d4de5b74a2654f7e7d5ee29659a63296eb025cbf7f72"
+  },
+  {
+   "path": "cstrike/sprites/snow.spr",
+   "file": "sprites/snow.spr.br",
+   "size": 148586,
+   "sha256": "437b1b7fb371dee6e4173244d5bb890ec3ae308422c62db8ef7326ed05d56240"
+  },
+  {
+   "path": "cstrike/sprites/top.spr",
+   "file": "sprites/top.spr.br",
+   "size": 29502,
+   "sha256": "d92f808e9b6715fb2644eb4a608cbc1fda38f01ae920170a22756fc5744bedd3"
+  },
+  {
+   "path": "cstrike/sprites/top2.spr",
+   "file": "sprites/top2.spr.br",
+   "size": 45886,
+   "sha256": "5573023247a59f689874d70f6941501bfd8af83ee1a2beb96e37723a04e8f04a"
+  },
+  {
+   "path": "cstrike/sprites/top3.spr",
+   "file": "sprites/top3.spr.br",
+   "size": 66366,
+   "sha256": "bc371e978b1783c17363b8f0d3021ec275e3d35e5050523f837bfe979aeed3e5"
+  },
+  {
+   "path": "cstrike/sprites/top_left.spr",
+   "file": "sprites/top_left.spr.br",
+   "size": 22334,
+   "sha256": "41a919a1920adde54ddca1345f115743274569b46fd3b9e5810c9c04338866db"
+  },
+  {
+   "path": "cstrike/sprites/top_left2.spr",
+   "file": "sprites/top_left2.spr.br",
+   "size": 45886,
+   "sha256": "1f1b0b080fac813d7f56dc91e06a5286661557dea9546e42ab7dfc1865255ea2"
+  },
+  {
+   "path": "cstrike/sprites/top_left3.spr",
+   "file": "sprites/top_left3.spr.br",
+   "size": 66366,
+   "sha256": "374f0ebfbdaa71fdfac4c25c83e78f30a9f45bdb4e00a2260d186b6d25d0d9a6"
+  },
+  {
+   "path": "cstrike/sprites/top_right.spr",
+   "file": "sprites/top_right.spr.br",
+   "size": 22334,
+   "sha256": "3ae349bd709e8b1ecc3b3759c47161a7e51a290fa2e982dee397c1956990297d"
+  },
+  {
+   "path": "cstrike/sprites/top_right2.spr",
+   "file": "sprites/top_right2.spr.br",
+   "size": 45886,
+   "sha256": "ab9114221e44ae1763464a1edd8a79bf9d253e6a1069b0c7f9908e711a8e3ea7"
+  },
+  {
+   "path": "cstrike/sprites/top_right3.spr",
+   "file": "sprites/top_right3.spr.br",
+   "size": 66366,
+   "sha256": "82ba2d7668b62841456bf24285d3dc97d476f691f2c1e173ef47c6975b66a835"
+  },
+  {
+   "path": "cstrike/sprites/vertical.spr",
+   "file": "sprites/vertical.spr.br",
+   "size": 11070,
+   "sha256": "ddc65ee357274f2dc8009a4fab7db46d6fb32c5a3752aff8a9cab81f07d90f5c"
+  },
+  {
+   "path": "cstrike/sprites/wall_puff1.spr",
+   "file": "sprites/wall_puff1.spr.br",
+   "size": 156930,
+   "sha256": "4811f91cca15c8ade73cd886ae594fdc0acca5d2ba4d5c606c8faa233a9cea52"
+  },
+  {
+   "path": "cstrike/sprites/wall_puff2.spr",
+   "file": "sprites/wall_puff2.spr.br",
+   "size": 156930,
+   "sha256": "a546efd52cec4bb22218f25effa15197e56fe7837573ffc409c842975a54010f"
+  },
+  {
+   "path": "cstrike/sprites/wall_puff3.spr",
+   "file": "sprites/wall_puff3.spr.br",
+   "size": 156930,
+   "sha256": "e053b04c167b2a266d5d3d0ca2a1a214665993a2ba6c48742d4a5a1153974b73"
+  },
+  {
+   "path": "cstrike/sprites/wall_puff4.spr",
+   "file": "sprites/wall_puff4.spr.br",
+   "size": 156930,
+   "sha256": "62dd5a0d8f58fef7654aedba5d0c643fa9850ba3aceb0a750cde5373201db3fd"
+  },
+  {
+   "path": "cstrike/sprites/weapon_ak47.txt",
+   "file": "sprites/weapon_ak47.txt.br",
+   "size": 359,
+   "sha256": "d861847f1580ba0cd80f5e78f0bab26afcc76eef14c77d00db9153a383882059"
+  },
+  {
+   "path": "cstrike/sprites/weapon_aug.txt",
+   "file": "sprites/weapon_aug.txt.br",
+   "size": 358,
+   "sha256": "812927b2cb268a792b6c61bf47d167435b3d30083a3404d2d87c871de51058fa"
+  },
+  {
+   "path": "cstrike/sprites/weapon_awp.txt",
+   "file": "sprites/weapon_awp.txt.br",
+   "size": 516,
+   "sha256": "295b4f91f830175d925782a1f4b3b0ef3be1a2da89d95a4c5518b1bfe1da6db8"
+  },
+  {
+   "path": "cstrike/sprites/weapon_c4.txt",
+   "file": "sprites/weapon_c4.txt.br",
+   "size": 203,
+   "sha256": "032b5e49f72492087de38e2e26404e9a646406d17ae71ab5a3cbf6362bb41946"
+  },
+  {
+   "path": "cstrike/sprites/weapon_deagle.txt",
+   "file": "sprites/weapon_deagle.txt.br",
+   "size": 359,
+   "sha256": "24ba48e4bca8a5951a1f3e72495b0f90219ee2c533ebd0a9845b8d60ca74f36f"
+  },
+  {
+   "path": "cstrike/sprites/weapon_elite.txt",
+   "file": "sprites/weapon_elite.txt.br",
+   "size": 360,
+   "sha256": "80fc6fb6376369b95f7cee79319860ef186f67ba4e5e015a81114b8189b098e4"
+  },
+  {
+   "path": "cstrike/sprites/weapon_fiveseven.txt",
+   "file": "sprites/weapon_fiveseven.txt.br",
+   "size": 366,
+   "sha256": "7924e27911632c71ac3a752e3d80a17a3b5643fc48680de739a2229a22b2d1f1"
+  },
+  {
+   "path": "cstrike/sprites/weapon_flashbang.txt",
+   "file": "sprites/weapon_flashbang.txt.br",
+   "size": 360,
+   "sha256": "a7be8c590fc5ca2a0f84e51c85b1fcec39ed8b079583929bbc2109c198291daf"
+  },
+  {
+   "path": "cstrike/sprites/weapon_g3sg1.txt",
+   "file": "sprites/weapon_g3sg1.txt.br",
+   "size": 518,
+   "sha256": "5ec627fb897522251f44bc4f4e1c6928b3106f6a6566ea88cfcf8340e46850e5"
+  },
+  {
+   "path": "cstrike/sprites/weapon_glock18.txt",
+   "file": "sprites/weapon_glock18.txt.br",
+   "size": 356,
+   "sha256": "8b1569aa74a7152652b5d8e922ac912edab4b665625b7d412d5cff50542931ba"
+  },
+  {
+   "path": "cstrike/sprites/weapon_hegrenade.txt",
+   "file": "sprites/weapon_hegrenade.txt.br",
+   "size": 358,
+   "sha256": "9dc2f98fce04beed15afeea36b4fca2beb0fed7b1c1acf0576f8eed4f5da8297"
+  },
+  {
+   "path": "cstrike/sprites/weapon_knife.txt",
+   "file": "sprites/weapon_knife.txt.br",
+   "size": 355,
+   "sha256": "8c0f3cb213b1fa1c9c0ca451d82cab749c743e54ca8563e82dbc08bf3a091809"
+  },
+  {
+   "path": "cstrike/sprites/weapon_m249.txt",
+   "file": "sprites/weapon_m249.txt.br",
+   "size": 353,
+   "sha256": "d474d30525b6fe8d75a1fb511b491cc7212731ca8a768ff143c40c2e0a769900"
+  },
+  {
+   "path": "cstrike/sprites/weapon_m3.txt",
+   "file": "sprites/weapon_m3.txt.br",
+   "size": 356,
+   "sha256": "313089efd90ebc4199e54a429c07d36897a04ae5ba01f2fb5de01db78d809fe6"
+  },
+  {
+   "path": "cstrike/sprites/weapon_m4a1.txt",
+   "file": "sprites/weapon_m4a1.txt.br",
+   "size": 354,
+   "sha256": "d641e9b7c2d05e73058153b79e58b0f1620a942e611349d28a59e57eee035ac4"
+  },
+  {
+   "path": "cstrike/sprites/weapon_mac10.txt",
+   "file": "sprites/weapon_mac10.txt.br",
+   "size": 358,
+   "sha256": "6ebaa9707f0ebc79af6add8b4f868692bed39636f7b5fa2013772c28f8555ec0"
+  },
+  {
+   "path": "cstrike/sprites/weapon_mp5navy.txt",
+   "file": "sprites/weapon_mp5navy.txt.br",
+   "size": 358,
+   "sha256": "acf0c1f573abb11d16eae39259d11e0867a25819524b6ef68a1e45c36072d36c"
+  },
+  {
+   "path": "cstrike/sprites/weapon_p228.txt",
+   "file": "sprites/weapon_p228.txt.br",
+   "size": 361,
+   "sha256": "38960b94917db88802b3796f9c7ddc20cf68795cf6368fe846e527c7c363df5e"
+  },
+  {
+   "path": "cstrike/sprites/weapon_p90.txt",
+   "file": "sprites/weapon_p90.txt.br",
+   "size": 362,
+   "sha256": "ff9fa5b8d987ed625136f3c473e1a63fd143ba98681be914b261138440d37791"
+  },
+  {
+   "path": "cstrike/sprites/weapon_scout.txt",
+   "file": "sprites/weapon_scout.txt.br",
+   "size": 513,
+   "sha256": "44dafe043d88d2f3d6cc24a43f4a361002cb7d328cd989032abc08dff73a71fe"
+  },
+  {
+   "path": "cstrike/sprites/weapon_sg550.txt",
+   "file": "sprites/weapon_sg550.txt.br",
+   "size": 520,
+   "sha256": "b8489e24e6694fc9322491682df130937bdbcae1856ecc3d91a92c14fb0aea41"
+  },
+  {
+   "path": "cstrike/sprites/weapon_sg552.txt",
+   "file": "sprites/weapon_sg552.txt.br",
+   "size": 357,
+   "sha256": "1efc61bc97e6d9c56d9a82c9fb5c5a4e25c96989074649f74a5d16bd5896129c"
+  },
+  {
+   "path": "cstrike/sprites/weapon_shield.txt",
+   "file": "sprites/weapon_shield.txt.br",
+   "size": 356,
+   "sha256": "19058b78e9c064168e918244a64a2abd41e156ca7bedd656e3c6de9fbc458374"
+  },
+  {
+   "path": "cstrike/sprites/weapon_smokegrenade.txt",
+   "file": "sprites/weapon_smokegrenade.txt.br",
+   "size": 362,
+   "sha256": "55453f62205e4352eb02a17415196476e2c9e712c797fcb052cd80ec42a13dbe"
+  },
+  {
+   "path": "cstrike/sprites/weapon_tmp.txt",
+   "file": "sprites/weapon_tmp.txt.br",
+   "size": 353,
+   "sha256": "3772c5130e3556e2736c757c21468a7b28fab0bce5d5aef12c3ba89a5df45524"
+  },
+  {
+   "path": "cstrike/sprites/weapon_ump45.txt",
+   "file": "sprites/weapon_ump45.txt.br",
+   "size": 360,
+   "sha256": "6d286bffb1107f2671a5ec418a034d4aba833302a564f566af0db7c18beaecd1"
+  },
+  {
+   "path": "cstrike/sprites/weapon_usp.txt",
+   "file": "sprites/weapon_usp.txt.br",
+   "size": 354,
+   "sha256": "929bc553567d41189d7ddaaa5e5d496dbf89a7fce91e9ae1cd95449e0be735b6"
+  },
+  {
+   "path": "cstrike/sprites/weapon_xm1014.txt",
+   "file": "sprites/weapon_xm1014.txt.br",
+   "size": 512,
+   "sha256": "046df996ac8c00dbf0754766ff859d49d521a6173b888ab994269ca4c5832370"
+  },
+  {
+   "path": "cstrike/titles.txt",
+   "file": "game/titles.txt.br",
+   "size": 21411,
+   "sha256": "d3fc2bfee931b00b9dbd102de1e42574ea33b5947b528f1c0710009511dd2fce"
+  },
+  {
+   "path": "cstrike/user.scr",
+   "file": "game/user.scr.br",
+   "size": 1865,
+   "sha256": "733aa3c3e5b1509814cc3e45c9e13ede4b7c172726ddb7670a4d61f40eb41fd2"
+  },
+  {
+   "path": "valve/1024_textscheme.txt",
+   "file": "game/base/1024_textscheme.txt.br",
+   "size": 1300,
+   "sha256": "43301d1d18e8de8f1b36a02015eb39fc8fc362b79d7d5d6ee0ff2805cfadf6f8"
+  },
+  {
+   "path": "valve/1152_textscheme.txt",
+   "file": "game/base/1152_textscheme.txt.br",
+   "size": 1312,
+   "sha256": "b07191050cb235ff03e57ad1e775fd802433e6e60613d07f6fe1104620bb3509"
+  },
+  {
+   "path": "valve/1280_textscheme.txt",
+   "file": "game/base/1280_textscheme.txt.br",
+   "size": 1300,
+   "sha256": "9c11de3d4673ab3ccc9e707a6af2bc4b185794700b382bde5e2af5af0ddca7f5"
+  },
+  {
+   "path": "valve/1600_textscheme.txt",
+   "file": "game/base/1600_textscheme.txt.br",
+   "size": 1301,
+   "sha256": "5494a96ebeee45370e060d814a2ff604670f46506956075ff6acd99806756523"
+  },
+  {
+   "path": "valve/320_textscheme.txt",
+   "file": "game/base/320_textscheme.txt.br",
+   "size": 1058,
+   "sha256": "27cf7774aae48e8c484af04a8098391540eedc24a3052a65f19d428671ccf207"
+  },
+  {
+   "path": "valve/400_textscheme.txt",
+   "file": "game/base/400_textscheme.txt.br",
+   "size": 1305,
+   "sha256": "d811a40ce4d89e619b0301b491571c4c303b3a93e902c5f9a112a794de2da039"
+  },
+  {
+   "path": "valve/512_textscheme.txt",
+   "file": "game/base/512_textscheme.txt.br",
+   "size": 1315,
+   "sha256": "94f1de8543971c555c95537c7a131f77e7bd4cfe60c6c73732d8701d7f38b15c"
+  },
+  {
+   "path": "valve/640_textscheme.txt",
+   "file": "game/base/640_textscheme.txt.br",
+   "size": 2089,
+   "sha256": "7700b92fc12e4e8883c6d488e804ad3e51ef3f9651e675982120b0f256ce8c4b"
+  },
+  {
+   "path": "valve/800_textscheme.txt",
+   "file": "game/base/800_textscheme.txt.br",
+   "size": 1300,
+   "sha256": "01f7ae3ed0a116732291b312cd0e3d32e22418664bcbd0b2f741dc55ef043e5e"
+  },
+  {
+   "path": "valve/cached.wad",
+   "file": "game/base/cached.wad.br",
+   "size": 129636,
+   "sha256": "b9ac3a6c455fa54a11d4f00f8248909800b8b19f84e84bb35e826e4c137f262d"
+  },
+  {
+   "path": "valve/decals.wad",
+   "file": "game/base/decals.wad.br",
+   "size": 924840,
+   "sha256": "17726e8174729011c7ea4e1e37b4ccfe7a9aa4abb82c2aaca87872cbe0c106d0"
+  },
+  {
+   "path": "valve/download.txt",
+   "file": "game/base/download.txt.br",
+   "size": 1662,
+   "sha256": "abb9d9b396348ef0c4b199ffb4eaadfe66c57c70580289dacc23df4abcd28db7"
+  },
+  {
+   "path": "valve/events/crossbow1.sc",
+   "file": "events/crossbow1.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/crossbow2.sc",
+   "file": "events/crossbow2.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/crowbar.sc",
+   "file": "events/crowbar.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/egon_effect.sc",
+   "file": "events/egon_effect.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/egon_fire.sc",
+   "file": "events/egon_fire.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/egon_stop.sc",
+   "file": "events/egon_stop.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/firehornet.sc",
+   "file": "events/firehornet.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/gauss.sc",
+   "file": "events/gauss.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/gaussspin.sc",
+   "file": "events/gaussspin.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/glock1.sc",
+   "file": "events/glock1.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/glock2.sc",
+   "file": "events/glock2.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/mp5.sc",
+   "file": "events/mp5.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/mp52.sc",
+   "file": "events/mp52.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/python.sc",
+   "file": "events/python.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/rpg.sc",
+   "file": "events/rpg.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/shotgun1.sc",
+   "file": "events/shotgun1.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/shotgun2.sc",
+   "file": "events/shotgun2.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/snarkfire.sc",
+   "file": "events/snarkfire.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/train.sc",
+   "file": "events/train.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/events/tripfire.sc",
+   "file": "events/tripfire.sc.br",
+   "size": 1778,
+   "sha256": "2c7d43b8dc6ea01a32acddb7798b9dabf0ec44c7a6dcf75160539a7fe53e029d"
+  },
+  {
+   "path": "valve/fonts.wad",
+   "file": "game/base/fonts.wad.br",
+   "size": 104034,
+   "sha256": "d6989bb9fc90c437f9957cc7bceb8f2550b38b8791df679753b7c08c98632b80"
+  },
+  {
+   "path": "valve/gfx.wad",
+   "file": "game/base/gfx.wad.br",
+   "size": 86608,
+   "sha256": "6fd53d6ef8d704299734018e3069ec12551e7fb2065804a1d4e5c936ac4033bd"
+  },
+  {
+   "path": "valve/gfx/shell/cb_checked.bmp",
+   "file": "menu/cb_checked.bmp.br",
+   "size": 1458,
+   "sha256": "4d86a3362c721e0e63a1a5426e65d001945ad910e4450ca281c72c2eb3835b14"
+  },
+  {
+   "path": "valve/gfx/shell/cb_disabled.bmp",
+   "file": "menu/cb_disabled.bmp.br",
+   "size": 1458,
+   "sha256": "3733d610783c5bb34e00063746452037de0ac169ba9de932bfea59b351c3e4b2"
+  },
+  {
+   "path": "valve/gfx/shell/cb_down.bmp",
+   "file": "menu/cb_down.bmp.br",
+   "size": 1458,
+   "sha256": "5c6ec4c93db93690bcb1df918569afea0171cc276a26f6ffa32d77e8c07cd46b"
+  },
+  {
+   "path": "valve/gfx/shell/cb_empty.bmp",
+   "file": "menu/cb_empty.bmp.br",
+   "size": 1458,
+   "sha256": "e7ab820798e6a0a93a7b9c3e82d192b5a20740495d18e7f4c634a57e7342d938"
+  },
+  {
+   "path": "valve/gfx/shell/cb_over.bmp",
+   "file": "menu/cb_over.bmp.br",
+   "size": 1458,
+   "sha256": "7647a8ec321f65fc937bf2cd2d772c6f9c4fbbb06aac62bf0b1dfb0aa9b60978"
+  },
+  {
+   "path": "valve/gfx/shell/cls_d.bmp",
+   "file": "menu/cls_d.bmp.br",
+   "size": 1458,
+   "sha256": "f0c864ce1549d0530b8a0b5a6b9d62fee8ee507004dd7dd6fe97c070d5a58687"
+  },
+  {
+   "path": "valve/gfx/shell/cls_f.bmp",
+   "file": "menu/cls_f.bmp.br",
+   "size": 1458,
+   "sha256": "41d9c63adfa1ed4071b91969ce3c02dc49fe5c6c3d2b4dad62283e57e1c7153e"
+  },
+  {
+   "path": "valve/gfx/shell/cls_n.bmp",
+   "file": "menu/cls_n.bmp.br",
+   "size": 1458,
+   "sha256": "637052253efb9d8ee007550419f9ff3f22ee29242d1f5e6e2d02afdd7a836c62"
+  },
+  {
+   "path": "valve/gfx/shell/dedicate.bmp",
+   "file": "menu/dedicate.bmp.br",
+   "size": 824,
+   "sha256": "d2bc816cdea1c1dc4a1786cde28e191a89c93ef3127c64400017903356fa1f1a"
+  },
+  {
+   "path": "valve/gfx/shell/dnarrowd.bmp",
+   "file": "menu/dnarrowd.bmp.br",
+   "size": 1334,
+   "sha256": "0b1de714c26bf1b1eef29c79996ab2acb6857cc76ba057f4a649baf32604dff4"
+  },
+  {
+   "path": "valve/gfx/shell/head_newgame.bmp",
+   "file": "menu/head_newgame.bmp.br",
+   "size": 37880,
+   "sha256": "430a16dad4fb58162437cc4d2def27deee44803ffb5079264ec50c3a3b1ae247"
+  },
+  {
+   "path": "valve/gfx/shell/kb_keys.lst",
+   "file": "menu/kb_keys.lst.br",
+   "size": 9506,
+   "sha256": "0817b5a5c8cec8894354207b8685de93e2cca8f9882632b048aaf2531a77288b"
+  },
+  {
+   "path": "valve/gfx/shell/larrowdefault.bmp",
+   "file": "menu/larrowdefault.bmp.br",
+   "size": 1334,
+   "sha256": "f318d94070fa71ce4b8e6dee3c6913ab55db8d60b1cedeeb30449742e424a448"
+  },
+  {
+   "path": "valve/gfx/shell/linux.bmp",
+   "file": "menu/linux.bmp.br",
+   "size": 824,
+   "sha256": "d204fabc1c3551bf67df38c8e5a31348d849262e7c67cd5bcd8d56dccb4004d2"
+  },
+  {
+   "path": "valve/gfx/shell/listen.bmp",
+   "file": "menu/listen.bmp.br",
+   "size": 1176,
+   "sha256": "fbebef999e158ea5169825193ee5dc584caee5f609bd6ec447ea8fe49261f18a"
+  },
+  {
+   "path": "valve/gfx/shell/lock.bmp",
+   "file": "menu/lock.bmp.br",
+   "size": 1336,
+   "sha256": "0fc66cbb649d0ebc3ea3933aa9db40b28f334cf831ec7e76e2c10bf5ca6827fc"
+  },
+  {
+   "path": "valve/gfx/shell/min_d.bmp",
+   "file": "menu/min_d.bmp.br",
+   "size": 1458,
+   "sha256": "e931c1448be432e20a32b02a61a54ad6af829d3530379dd6baa2a4a2712ea8d0"
+  },
+  {
+   "path": "valve/gfx/shell/min_f.bmp",
+   "file": "menu/min_f.bmp.br",
+   "size": 1458,
+   "sha256": "6a41babaaf746a51ebd4544365f4a93ad209d41d301ed0306b8a212efd4fc983"
+  },
+  {
+   "path": "valve/gfx/shell/min_n.bmp",
+   "file": "menu/min_n.bmp.br",
+   "size": 1458,
+   "sha256": "40c068d930dfb672abfc91c7bd843acaec705d00604f3985db5401272a48e7da"
+  },
+  {
+   "path": "valve/gfx/shell/nonfav.bmp",
+   "file": "menu/nonfav.bmp.br",
+   "size": 1336,
+   "sha256": "ab79f35bb12d7350a78f53929a7a05c87a6fd2e02b02d219b2c4b83a464b842b"
+  },
+  {
+   "path": "valve/gfx/shell/notsecure.bmp",
+   "file": "menu/notsecure.bmp.br",
+   "size": 1334,
+   "sha256": "f33fce92fd472be4e892f0a3802a7f28410c2faaeddb766d903118ef7d5ede00"
+  },
+  {
+   "path": "valve/gfx/shell/pcg.bmp",
+   "file": "menu/pcg.bmp.br",
+   "size": 15478,
+   "sha256": "54fb2ec5692d5d8447c96d6a70eb86058aba853d77bd7586fe024ae081feffe9"
+  },
+  {
+   "path": "valve/gfx/shell/proxy.bmp",
+   "file": "menu/proxy.bmp.br",
+   "size": 824,
+   "sha256": "af609c599aba4f1645d6ac57a5498ae8245a865b216511577baa7efef20f6243"
+  },
+  {
+   "path": "valve/gfx/shell/rarrowdefault.bmp",
+   "file": "menu/rarrowdefault.bmp.br",
+   "size": 1334,
+   "sha256": "cc2c5f55d07faa26bd4ea55d5b5430f6797447bfeb372727d25888ebd7e42623"
+  },
+  {
+   "path": "valve/gfx/shell/secure.bmp",
+   "file": "menu/secure.bmp.br",
+   "size": 1334,
+   "sha256": "bcf5ed86e9d724e1601cb06e5bd8b027f9e215c42610b865e8101676c877a431"
+  },
+  {
+   "path": "valve/gfx/shell/slider.bmp",
+   "file": "menu/slider.bmp.br",
+   "size": 1270,
+   "sha256": "daff5568f611fc027fc3fa82f64dc6c39fcd78d68381a8ae0740207d297c2852"
+  },
+  {
+   "path": "valve/gfx/shell/sm_dnarw.bmp",
+   "file": "menu/sm_dnarw.bmp.br",
+   "size": 1318,
+   "sha256": "13a05e5260cd7ccaa62e1f70dbc73c591d7586affe7be8021907dbcae52d59e0"
+  },
+  {
+   "path": "valve/gfx/shell/thumb.bmp",
+   "file": "menu/thumb.bmp.br",
+   "size": 1334,
+   "sha256": "1ed59029bcbfa703af000dd8277746ad876218d37d8f99a2fc39866c6d4262d5"
+  },
+  {
+   "path": "valve/gfx/shell/unlock.bmp",
+   "file": "menu/unlock.bmp.br",
+   "size": 1334,
+   "sha256": "bcf5ed86e9d724e1601cb06e5bd8b027f9e215c42610b865e8101676c877a431"
+  },
+  {
+   "path": "valve/gfx/shell/up.bmp",
+   "file": "menu/up.bmp.br",
+   "size": 248,
+   "sha256": "15473ef64c4dbcd3650ab2416dacde36afc8680de40ca2589562580cd7834f40"
+  },
+  {
+   "path": "valve/gfx/shell/uparrowd.bmp",
+   "file": "menu/uparrowd.bmp.br",
+   "size": 1334,
+   "sha256": "1482d4dadf5025de843eb0186771fcac3ee469cf7b01df51c82038ed44658334"
+  },
+  {
+   "path": "valve/gfx/shell/windows.bmp",
+   "file": "menu/windows.bmp.br",
+   "size": 824,
+   "sha256": "ba236c88bf2927f8582be9a587dbb51908a484fd88ef51b1200f4f1f2705cead"
+  },
+  {
+   "path": "valve/gfx/vgui/320_checked.tga",
+   "file": "hud/320_checked.tga.br",
+   "size": 1068,
+   "sha256": "e56f4790aec83ac5f13e609e13bc16b4905e1e0bf45cba6f5965c35710eccb9c"
+  },
+  {
+   "path": "valve/gfx/vgui/320_unchecked.tga",
+   "file": "hud/320_unchecked.tga.br",
+   "size": 1068,
+   "sha256": "766e19d7a219aafa1a49036e54f754032f350ab3b63180c03471605676eda12f"
+  },
+  {
+   "path": "valve/gfx/vgui/640_banner.tga",
+   "file": "hud/640_banner.tga.br",
+   "size": 32812,
+   "sha256": "0692b049994014f43af78721b886de02221f4cd3429983ffac3a05593bd80c10"
+  },
+  {
+   "path": "valve/gfx/vgui/640_checked.tga",
+   "file": "hud/640_checked.tga.br",
+   "size": 1068,
+   "sha256": "126ac79a5bdbc71f8b79d01fe5f416edbb690249efa959b723a874ca46b8449b"
+  },
+  {
+   "path": "valve/gfx/vgui/640_scoreboardtracker.tga",
+   "file": "hud/640_scoreboardtracker.tga.br",
+   "size": 1096,
+   "sha256": "3aa17aba0c0b36b6806cba498991fe14c42e3b910eea8f0d353eb750850a3792"
+  },
+  {
+   "path": "valve/gfx/vgui/640_speaker1.tga",
+   "file": "hud/640_speaker1.tga.br",
+   "size": 707,
+   "sha256": "0fb408e093e9608ca37636365e87a9ea6e4709d0964794de44b2692003594378"
+  },
+  {
+   "path": "valve/gfx/vgui/640_speaker2.tga",
+   "file": "hud/640_speaker2.tga.br",
+   "size": 751,
+   "sha256": "08e6b32083b0344ea416e61c726029c910b9a700ca3daab538b9e952982d609d"
+  },
+  {
+   "path": "valve/gfx/vgui/640_speaker3.tga",
+   "file": "hud/640_speaker3.tga.br",
+   "size": 835,
+   "sha256": "d18b12f6790cfa664d701ca26091768971f87935b494ed8d2574141a5f346e9f"
+  },
+  {
+   "path": "valve/gfx/vgui/640_speaker4.tga",
+   "file": "hud/640_speaker4.tga.br",
+   "size": 973,
+   "sha256": "c9d6779b7395d6777d4a70da2997a4c4f13f447c059f4c9d2c2be6beecaa9d1e"
+  },
+  {
+   "path": "valve/gfx/vgui/640_timer.tga",
+   "file": "hud/640_timer.tga.br",
+   "size": 828,
+   "sha256": "67b34922a90dc6a10f99e23539f4a0bcd1458e103b79ef1a78d5718e4ccb033d"
+  },
+  {
+   "path": "valve/gfx/vgui/640_unchecked.tga",
+   "file": "hud/640_unchecked.tga.br",
+   "size": 1068,
+   "sha256": "8d0abf3ab748b5035a18d041f8b8baa82d709dc5b1124ef62ec6ec9f6e0d713c"
+  },
+  {
+   "path": "valve/gfx/vgui/640_voiceblocked.tga",
+   "file": "hud/640_voiceblocked.tga.br",
+   "size": 1068,
+   "sha256": "26619855d0615c1f7d3ef9d358de7943d2bb41b6a1611c793b26b233c6fa34b3"
+  },
+  {
+   "path": "valve/gfx/vgui/arrowdown.tga",
+   "file": "hud/arrowdown.tga.br",
+   "size": 300,
+   "sha256": "a9eb3b1e5a5a2b180afada10c317822ead59207f7c906b9d30d554db0acd9753"
+  },
+  {
+   "path": "valve/gfx/vgui/arrowup.tga",
+   "file": "hud/arrowup.tga.br",
+   "size": 300,
+   "sha256": "9fce1334cc339dbe1020cae8a564abe438daf8d60a2858f87c203ea2e591562e"
+  },
+  {
+   "path": "valve/gfx/vgui/checked.tga",
+   "file": "hud/checked.tga.br",
+   "size": 551,
+   "sha256": "17f5cfed7504a8d547a872144cbd93421b22947b96a6dd783c68ba3f8bf15414"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1024_Briefing Text.tga",
+   "file": "hud/fonts/1024_Briefing Text.tga.br",
+   "size": 43258,
+   "sha256": "a67f1e75f5aa512cd92482485cfdafa0e46025e2b24cea5c8d8b0f2814655fb0"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1024_CommandMenu Text.tga",
+   "file": "hud/fonts/1024_CommandMenu Text.tga.br",
+   "size": 46233,
+   "sha256": "e956d82626b7f302431eb45478894fd7369fa10fe19d664104d0f8c12b2e7ac1"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1024_Primary Button Text.tga",
+   "file": "hud/fonts/1024_Primary Button Text.tga.br",
+   "size": 52653,
+   "sha256": "a0e76c8b3495fca1cb0dd87b90473ae3fbde0b44b322aa040347d7cff880faf3"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1024_Scoreboard Small Text.tga",
+   "file": "hud/fonts/1024_Scoreboard Small Text.tga.br",
+   "size": 28648,
+   "sha256": "b8a98520c0c6853b9faa52a87c4db5cad47a2b472acfedbab6f54e731e4997c8"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1024_Scoreboard Text.tga",
+   "file": "hud/fonts/1024_Scoreboard Text.tga.br",
+   "size": 43258,
+   "sha256": "a67f1e75f5aa512cd92482485cfdafa0e46025e2b24cea5c8d8b0f2814655fb0"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1024_Scoreboard Title Text.tga",
+   "file": "hud/fonts/1024_Scoreboard Title Text.tga.br",
+   "size": 53868,
+   "sha256": "af806271a674ba4730764507428cea3a3691d54b788c47b2e9a1d3bc3b3a6990"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1024_Team Info Text.tga",
+   "file": "hud/fonts/1024_Team Info Text.tga.br",
+   "size": 43258,
+   "sha256": "a67f1e75f5aa512cd92482485cfdafa0e46025e2b24cea5c8d8b0f2814655fb0"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1024_Title Font.tga",
+   "file": "hud/fonts/1024_Title Font.tga.br",
+   "size": 77028,
+   "sha256": "00f04c51be41f0fdb0bb99cceb7ebc28da2035b03d36ac1026f6ded7af98e585"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1152_Briefing Text.tga",
+   "file": "hud/fonts/1152_Briefing Text.tga.br",
+   "size": 46233,
+   "sha256": "e956d82626b7f302431eb45478894fd7369fa10fe19d664104d0f8c12b2e7ac1"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1152_CommandMenu Text.tga",
+   "file": "hud/fonts/1152_CommandMenu Text.tga.br",
+   "size": 52653,
+   "sha256": "a0e76c8b3495fca1cb0dd87b90473ae3fbde0b44b322aa040347d7cff880faf3"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1152_Primary Button Text.tga",
+   "file": "hud/fonts/1152_Primary Button Text.tga.br",
+   "size": 57223,
+   "sha256": "2f4c5ffc8192228d03a6af0bf0e1c848822b9b929df110f64b8b1905bec501fd"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1152_Scoreboard Small Text.tga",
+   "file": "hud/fonts/1152_Scoreboard Small Text.tga.br",
+   "size": 34948,
+   "sha256": "0c97c5569772742bcd26d3d6c69b153d20628db5f17b0de5cac51bbfdfdc088f"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1152_Scoreboard Text.tga",
+   "file": "hud/fonts/1152_Scoreboard Text.tga.br",
+   "size": 46233,
+   "sha256": "e956d82626b7f302431eb45478894fd7369fa10fe19d664104d0f8c12b2e7ac1"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1152_Scoreboard Title Text.tga",
+   "file": "hud/fonts/1152_Scoreboard Title Text.tga.br",
+   "size": 73313,
+   "sha256": "44dc684f0cc90751fe2b157bfde4adcb29ab467c731008e540e2f5ce92ef4c66"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1152_Team Info Text.tga",
+   "file": "hud/fonts/1152_Team Info Text.tga.br",
+   "size": 46233,
+   "sha256": "e956d82626b7f302431eb45478894fd7369fa10fe19d664104d0f8c12b2e7ac1"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1152_Title Font.tga",
+   "file": "hud/fonts/1152_Title Font.tga.br",
+   "size": 78043,
+   "sha256": "01ac6b6a704f13eb422eefc706f974c3e4bf9b07e81efe812be7d1d88b6a00bc"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1280_Briefing Text.tga",
+   "file": "hud/fonts/1280_Briefing Text.tga.br",
+   "size": 52653,
+   "sha256": "a0e76c8b3495fca1cb0dd87b90473ae3fbde0b44b322aa040347d7cff880faf3"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1280_CommandMenu Text.tga",
+   "file": "hud/fonts/1280_CommandMenu Text.tga.br",
+   "size": 57223,
+   "sha256": "2f4c5ffc8192228d03a6af0bf0e1c848822b9b929df110f64b8b1905bec501fd"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1280_Primary Button Text.tga",
+   "file": "hud/fonts/1280_Primary Button Text.tga.br",
+   "size": 62938,
+   "sha256": "722ca425755a3b9d16d80015b81e2f31f48876e520d52915acfe7a0b45f5b0a2"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1280_Scoreboard Small Text.tga",
+   "file": "hud/fonts/1280_Scoreboard Small Text.tga.br",
+   "size": 34948,
+   "sha256": "0c97c5569772742bcd26d3d6c69b153d20628db5f17b0de5cac51bbfdfdc088f"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1280_Scoreboard Text.tga",
+   "file": "hud/fonts/1280_Scoreboard Text.tga.br",
+   "size": 52653,
+   "sha256": "a0e76c8b3495fca1cb0dd87b90473ae3fbde0b44b322aa040347d7cff880faf3"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1280_Scoreboard Title Text.tga",
+   "file": "hud/fonts/1280_Scoreboard Title Text.tga.br",
+   "size": 84558,
+   "sha256": "31e0d14bdc7bfb03376dab434309799335b1c13538366aeb4218c4294211fc67"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1280_Team Info Text.tga",
+   "file": "hud/fonts/1280_Team Info Text.tga.br",
+   "size": 52653,
+   "sha256": "a0e76c8b3495fca1cb0dd87b90473ae3fbde0b44b322aa040347d7cff880faf3"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1280_Title Font.tga",
+   "file": "hud/fonts/1280_Title Font.tga.br",
+   "size": 97098,
+   "sha256": "7473ef871e1efc884348a4301290e83880acf2c0851ff77d8bbf1776b43b1456"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1600_Briefing Text.tga",
+   "file": "hud/fonts/1600_Briefing Text.tga.br",
+   "size": 52653,
+   "sha256": "a0e76c8b3495fca1cb0dd87b90473ae3fbde0b44b322aa040347d7cff880faf3"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1600_CommandMenu Text.tga",
+   "file": "hud/fonts/1600_CommandMenu Text.tga.br",
+   "size": 53868,
+   "sha256": "af806271a674ba4730764507428cea3a3691d54b788c47b2e9a1d3bc3b3a6990"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1600_Primary Button Text.tga",
+   "file": "hud/fonts/1600_Primary Button Text.tga.br",
+   "size": 62938,
+   "sha256": "722ca425755a3b9d16d80015b81e2f31f48876e520d52915acfe7a0b45f5b0a2"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1600_Scoreboard Small Text.tga",
+   "file": "hud/fonts/1600_Scoreboard Small Text.tga.br",
+   "size": 23243,
+   "sha256": "2e5fcd0992f502cfbacbbfe73f9b18a73b9684f9630cb690d471df8fb14f533f"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1600_Scoreboard Text.tga",
+   "file": "hud/fonts/1600_Scoreboard Text.tga.br",
+   "size": 52653,
+   "sha256": "a0e76c8b3495fca1cb0dd87b90473ae3fbde0b44b322aa040347d7cff880faf3"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1600_Scoreboard Title Text.tga",
+   "file": "hud/fonts/1600_Scoreboard Title Text.tga.br",
+   "size": 43813,
+   "sha256": "87ee0842512a0456af07c374a8ae6cb85f95d7c1f54367474c00def78b575b1e"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1600_Team Info Text.tga",
+   "file": "hud/fonts/1600_Team Info Text.tga.br",
+   "size": 52653,
+   "sha256": "a0e76c8b3495fca1cb0dd87b90473ae3fbde0b44b322aa040347d7cff880faf3"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/1600_Title Font.tga",
+   "file": "hud/fonts/1600_Title Font.tga.br",
+   "size": 102233,
+   "sha256": "7412dce1877a70aa9356d5cb722482ad68a5c6b0310173b809f9517191b714fc"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/320_Briefing Text.tga",
+   "file": "hud/fonts/320_Briefing Text.tga.br",
+   "size": 20258,
+   "sha256": "e94fd88cf9f657439ad77d90aef2b186638c45796a9b50a0933b398d0ed8599b"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/320_CommandMenu Text.tga",
+   "file": "hud/fonts/320_CommandMenu Text.tga.br",
+   "size": 15323,
+   "sha256": "3d0093ba3db056e172bfeca7fc95d8b45970542a930c7fe1f458abaff1d689b0"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/320_Primary Button Text.tga",
+   "file": "hud/fonts/320_Primary Button Text.tga.br",
+   "size": 15323,
+   "sha256": "3d0093ba3db056e172bfeca7fc95d8b45970542a930c7fe1f458abaff1d689b0"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/320_Scoreboard Text.tga",
+   "file": "hud/fonts/320_Scoreboard Text.tga.br",
+   "size": 15323,
+   "sha256": "3d0093ba3db056e172bfeca7fc95d8b45970542a930c7fe1f458abaff1d689b0"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/320_Team Info Text.tga",
+   "file": "hud/fonts/320_Team Info Text.tga.br",
+   "size": 20258,
+   "sha256": "e94fd88cf9f657439ad77d90aef2b186638c45796a9b50a0933b398d0ed8599b"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/320_Title Font.tga",
+   "file": "hud/fonts/320_Title Font.tga.br",
+   "size": 31718,
+   "sha256": "307419f8610832eb1b2c737c56c818b1451682a2ef1d89d24337cdb1b95f3b9d"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/400_Briefing Text.tga",
+   "file": "hud/fonts/400_Briefing Text.tga.br",
+   "size": 24443,
+   "sha256": "9f21879d4a989c2f7c081134134568ff489efa6f773b498f3a6156f3799418f7"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/400_CommandMenu Text.tga",
+   "file": "hud/fonts/400_CommandMenu Text.tga.br",
+   "size": 23243,
+   "sha256": "2e5fcd0992f502cfbacbbfe73f9b18a73b9684f9630cb690d471df8fb14f533f"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/400_Primary Button Text.tga",
+   "file": "hud/fonts/400_Primary Button Text.tga.br",
+   "size": 23243,
+   "sha256": "2e5fcd0992f502cfbacbbfe73f9b18a73b9684f9630cb690d471df8fb14f533f"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/400_Scoreboard Small Text.tga",
+   "file": "hud/fonts/400_Scoreboard Small Text.tga.br",
+   "size": 19688,
+   "sha256": "123e5d33c4f9ade6aa06d4f754a5df4ff933a97e825ee17dfe1495ddfe552cb5"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/400_Scoreboard Text.tga",
+   "file": "hud/fonts/400_Scoreboard Text.tga.br",
+   "size": 24443,
+   "sha256": "9f21879d4a989c2f7c081134134568ff489efa6f773b498f3a6156f3799418f7"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/400_Scoreboard Title Text.tga",
+   "file": "hud/fonts/400_Scoreboard Title Text.tga.br",
+   "size": 43813,
+   "sha256": "87ee0842512a0456af07c374a8ae6cb85f95d7c1f54367474c00def78b575b1e"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/400_Team Info Text.tga",
+   "file": "hud/fonts/400_Team Info Text.tga.br",
+   "size": 24443,
+   "sha256": "9f21879d4a989c2f7c081134134568ff489efa6f773b498f3a6156f3799418f7"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/400_Title Font.tga",
+   "file": "hud/fonts/400_Title Font.tga.br",
+   "size": 31548,
+   "sha256": "5bd463ae2b4e3dd00d2913d9fabbf8affc504fbb5bce4ea2b4447d3233b77bce"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/512_Briefing Text.tga",
+   "file": "hud/fonts/512_Briefing Text.tga.br",
+   "size": 24443,
+   "sha256": "9f21879d4a989c2f7c081134134568ff489efa6f773b498f3a6156f3799418f7"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/512_CommandMenu Text.tga",
+   "file": "hud/fonts/512_CommandMenu Text.tga.br",
+   "size": 23243,
+   "sha256": "2e5fcd0992f502cfbacbbfe73f9b18a73b9684f9630cb690d471df8fb14f533f"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/512_Primary Button Text.tga",
+   "file": "hud/fonts/512_Primary Button Text.tga.br",
+   "size": 23243,
+   "sha256": "2e5fcd0992f502cfbacbbfe73f9b18a73b9684f9630cb690d471df8fb14f533f"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/512_Scoreboard Small Text.tga",
+   "file": "hud/fonts/512_Scoreboard Small Text.tga.br",
+   "size": 15888,
+   "sha256": "5c8de76fc63a0cc6f6082776a6c2b0ca3082b284d0e39d312d0e60392e20b117"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/512_Scoreboard Text.tga",
+   "file": "hud/fonts/512_Scoreboard Text.tga.br",
+   "size": 19688,
+   "sha256": "123e5d33c4f9ade6aa06d4f754a5df4ff933a97e825ee17dfe1495ddfe552cb5"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/512_Scoreboard Title Text.tga",
+   "file": "hud/fonts/512_Scoreboard Title Text.tga.br",
+   "size": 34948,
+   "sha256": "0c97c5569772742bcd26d3d6c69b153d20628db5f17b0de5cac51bbfdfdc088f"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/512_Team Info Text.tga",
+   "file": "hud/fonts/512_Team Info Text.tga.br",
+   "size": 24443,
+   "sha256": "9f21879d4a989c2f7c081134134568ff489efa6f773b498f3a6156f3799418f7"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/512_Title Font.tga",
+   "file": "hud/fonts/512_Title Font.tga.br",
+   "size": 34573,
+   "sha256": "7a8a972d5830659cb155e090497834ec88b0ff1a9698751d1f9cbf544851a358"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/640_Basic Text.tga",
+   "file": "hud/fonts/640_Basic Text.tga.br",
+   "size": 39288,
+   "sha256": "40eaba708b649bc17dd9bb2560fa5072521f344f3f03efe138f8cc1604c5c551"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/640_Briefing Text.tga",
+   "file": "hud/fonts/640_Briefing Text.tga.br",
+   "size": 28648,
+   "sha256": "b8a98520c0c6853b9faa52a87c4db5cad47a2b472acfedbab6f54e731e4997c8"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/640_CommandMenu Text.tga",
+   "file": "hud/fonts/640_CommandMenu Text.tga.br",
+   "size": 28648,
+   "sha256": "b8a98520c0c6853b9faa52a87c4db5cad47a2b472acfedbab6f54e731e4997c8"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/640_Primary Button Text.tga",
+   "file": "hud/fonts/640_Primary Button Text.tga.br",
+   "size": 34948,
+   "sha256": "0c97c5569772742bcd26d3d6c69b153d20628db5f17b0de5cac51bbfdfdc088f"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/640_Scoreboard Small Text.tga",
+   "file": "hud/fonts/640_Scoreboard Small Text.tga.br",
+   "size": 19688,
+   "sha256": "123e5d33c4f9ade6aa06d4f754a5df4ff933a97e825ee17dfe1495ddfe552cb5"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/640_Scoreboard Text.tga",
+   "file": "hud/fonts/640_Scoreboard Text.tga.br",
+   "size": 23243,
+   "sha256": "2e5fcd0992f502cfbacbbfe73f9b18a73b9684f9630cb690d471df8fb14f533f"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/640_Scoreboard Title Text.tga",
+   "file": "hud/fonts/640_Scoreboard Title Text.tga.br",
+   "size": 43258,
+   "sha256": "a67f1e75f5aa512cd92482485cfdafa0e46025e2b24cea5c8d8b0f2814655fb0"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/640_Team Info Text.tga",
+   "file": "hud/fonts/640_Team Info Text.tga.br",
+   "size": 28648,
+   "sha256": "b8a98520c0c6853b9faa52a87c4db5cad47a2b472acfedbab6f54e731e4997c8"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/640_Title Font.tga",
+   "file": "hud/fonts/640_Title Font.tga.br",
+   "size": 52653,
+   "sha256": "a0e76c8b3495fca1cb0dd87b90473ae3fbde0b44b322aa040347d7cff880faf3"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/800_Briefing Text.tga",
+   "file": "hud/fonts/800_Briefing Text.tga.br",
+   "size": 31718,
+   "sha256": "307419f8610832eb1b2c737c56c818b1451682a2ef1d89d24337cdb1b95f3b9d"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/800_CommandMenu Text.tga",
+   "file": "hud/fonts/800_CommandMenu Text.tga.br",
+   "size": 39288,
+   "sha256": "40eaba708b649bc17dd9bb2560fa5072521f344f3f03efe138f8cc1604c5c551"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/800_Primary Button Text.tga",
+   "file": "hud/fonts/800_Primary Button Text.tga.br",
+   "size": 43813,
+   "sha256": "87ee0842512a0456af07c374a8ae6cb85f95d7c1f54367474c00def78b575b1e"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/800_Scoreboard Small Text.tga",
+   "file": "hud/fonts/800_Scoreboard Small Text.tga.br",
+   "size": 23243,
+   "sha256": "2e5fcd0992f502cfbacbbfe73f9b18a73b9684f9630cb690d471df8fb14f533f"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/800_Scoreboard Text.tga",
+   "file": "hud/fonts/800_Scoreboard Text.tga.br",
+   "size": 31718,
+   "sha256": "307419f8610832eb1b2c737c56c818b1451682a2ef1d89d24337cdb1b95f3b9d"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/800_Scoreboard Title Text.tga",
+   "file": "hud/fonts/800_Scoreboard Title Text.tga.br",
+   "size": 43813,
+   "sha256": "87ee0842512a0456af07c374a8ae6cb85f95d7c1f54367474c00def78b575b1e"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/800_Team Info Text.tga",
+   "file": "hud/fonts/800_Team Info Text.tga.br",
+   "size": 31718,
+   "sha256": "307419f8610832eb1b2c737c56c818b1451682a2ef1d89d24337cdb1b95f3b9d"
+  },
+  {
+   "path": "valve/gfx/vgui/fonts/800_Title Font.tga",
+   "file": "hud/fonts/800_Title Font.tga.br",
+   "size": 61178,
+   "sha256": "10e91a2ba1a3520bf6bb66aa8894827ccb19a93a17605ea4248a81cae10a877e"
+  },
+  {
+   "path": "valve/gfx/vgui/icntlk_ban.tga",
+   "file": "hud/icntlk_ban.tga.br",
+   "size": 1452,
+   "sha256": "ce63ddd9a524e86e90eb164be3238187c0083947b8ff27ca067ae9245e274505"
+  },
+  {
+   "path": "valve/gfx/vgui/icntlk_nottalking.tga",
+   "file": "hud/icntlk_nottalking.tga.br",
+   "size": 1452,
+   "sha256": "ddcdc7317caea0a01ae0ddbae8e00e03489bd83ffe4376cb206211bb320b1a6c"
+  },
+  {
+   "path": "valve/gfx/vgui/icntlk_pl.tga",
+   "file": "hud/icntlk_pl.tga.br",
+   "size": 4140,
+   "sha256": "43629f5aa0b98c054c5d57ff5160b808ef01ff7b49a52f2bebd8bdb9241a7a0e"
+  },
+  {
+   "path": "valve/gfx/vgui/icntlk_squelch.tga",
+   "file": "hud/icntlk_squelch.tga.br",
+   "size": 1452,
+   "sha256": "1dddcd5b419780d0d7000b44c8d3e72c4071f0ae5c525b8d8f7baeff59d3426c"
+  },
+  {
+   "path": "valve/gfx/vgui/icntlk_sv.tga",
+   "file": "hud/icntlk_sv.tga.br",
+   "size": 4140,
+   "sha256": "75a5960ba06b7cc4ba926dea2356849c947cd2110204a69fcf2fb6cf9ac15cb8"
+  },
+  {
+   "path": "valve/gfx/vgui/icntlk_talking.tga",
+   "file": "hud/icntlk_talking.tga.br",
+   "size": 1452,
+   "sha256": "6e8b2fa3138160c20328c665761dabc1c719fc24e124075b8bb74874222d923c"
+  },
+  {
+   "path": "valve/gfx/vgui/mouse.tga",
+   "file": "hud/mouse.tga.br",
+   "size": 1068,
+   "sha256": "5768afa6d5852d71d2551319ee8a62200592e9ae5e2a62dc4d921da2a23b7cd9"
+  },
+  {
+   "path": "valve/gfx/vgui/speaker4.tga",
+   "file": "hud/speaker4.tga.br",
+   "size": 1068,
+   "sha256": "beb2585031e8a6d88042c26559c45e7d7cd087e9c2ca85c4750e2311842fa371"
+  },
+  {
+   "path": "valve/gfx/vgui/unchecked.tga",
+   "file": "hud/unchecked.tga.br",
+   "size": 551,
+   "sha256": "591ce622f9d249819e1e913b03b1ae047056dc9b5a5357395b74db3c84863135"
+  },
+  {
+   "path": "valve/halflife.wad",
+   "file": "game/base/halflife.wad.br",
+   "size": 14256,
+   "sha256": "876e33452fb7c43f45998f779f6e5f27fc56127729234026d2f3c4755901eb14"
+  },
+  {
+   "path": "valve/hw/3Dfx.cfg",
+   "file": "game/graphics-cards/3Dfx.cfg.br",
+   "size": 1331,
+   "sha256": "a8883730020fe49633feca4536e5c98d037b3071d9a29edb576c2402a184c311"
+  },
+  {
+   "path": "valve/hw/3DfxVoodoo1.cfg",
+   "file": "game/graphics-cards/3DfxVoodoo1.cfg.br",
+   "size": 1312,
+   "sha256": "877ef38f7cb6b18efd7e032dc073901b7fe351a4ed91442b7092e70879155414"
+  },
+  {
+   "path": "valve/hw/3DfxVoodoo2.cfg",
+   "file": "game/graphics-cards/3DfxVoodoo2.cfg.br",
+   "size": 1312,
+   "sha256": "877ef38f7cb6b18efd7e032dc073901b7fe351a4ed91442b7092e70879155414"
+  },
+  {
+   "path": "valve/hw/3Dlabs.cfg",
+   "file": "game/graphics-cards/3Dlabs.cfg.br",
+   "size": 1330,
+   "sha256": "5f2416c585f8e4111fa7670d54f0f9ace70befcd76c874a8fd0ee7bd3c1b0695"
+  },
+  {
+   "path": "valve/hw/ATIRage128.cfg",
+   "file": "game/graphics-cards/ATIRage128.cfg",
+   "size": 157,
+   "sha256": "dfe8db504b46fb690cfff87234390a93680bb51acacd9e3c4f7929346700286f"
+  },
+  {
+   "path": "valve/hw/ATIRage128d3d.cfg",
+   "file": "game/graphics-cards/ATIRage128d3d.cfg",
+   "size": 157,
+   "sha256": "dfe8db504b46fb690cfff87234390a93680bb51acacd9e3c4f7929346700286f"
+  },
+  {
+   "path": "valve/hw/PowerVRSG.cfg",
+   "file": "game/graphics-cards/PowerVRSG.cfg.br",
+   "size": 1219,
+   "sha256": "ed1cdf2d0d7d7c1d5e437b552fb792f40c3a48f336eede90088d752af90c7da8"
+  },
+  {
+   "path": "valve/hw/d3d.cfg",
+   "file": "game/graphics-cards/d3d.cfg.br",
+   "size": 426,
+   "sha256": "73fb873d402ba757bee869d61efa82a44df5eb19f9741d31af04d5a09cb8f138"
+  },
+  {
+   "path": "valve/hw/geforce.cfg",
+   "file": "game/graphics-cards/geforce.cfg",
+   "size": 49,
+   "sha256": "d323951c8f87f16a0b126c3437daf2f970aecc538e1bcf5895834e3aea7885ff"
+  },
+  {
+   "path": "valve/hw/matrox.cfg",
+   "file": "game/graphics-cards/matrox.cfg",
+   "size": 32,
+   "sha256": "86339d424773b47bc86bffe47ce5d3777d6b3b14d68d5b0caf235b397783227c"
+  },
+  {
+   "path": "valve/hw/nvidiad3d.cfg",
+   "file": "game/graphics-cards/nvidiad3d.cfg",
+   "size": 100,
+   "sha256": "bb28fd86699914347786e33f6541944f7dfeec774be15f1bc8209378383101ef"
+  },
+  {
+   "path": "valve/hw/pcx2.cfg",
+   "file": "game/graphics-cards/pcx2.cfg.br",
+   "size": 1219,
+   "sha256": "ed1cdf2d0d7d7c1d5e437b552fb792f40c3a48f336eede90088d752af90c7da8"
+  },
+  {
+   "path": "valve/hw/riva128.cfg",
+   "file": "game/graphics-cards/riva128.cfg.br",
+   "size": 1283,
+   "sha256": "4d818e8f504788948cf299c637d3cd2adffccdf6241f5d1502be79611d12c499"
+  },
+  {
+   "path": "valve/hw/rivatnt.cfg",
+   "file": "game/graphics-cards/rivatnt.cfg",
+   "size": 32,
+   "sha256": "a38ef73f270f04ea4ab1f7c769a873c5b096c2495471c8dfc7714e09f816872a"
+  },
+  {
+   "path": "valve/hw/rivatntd3d.cfg",
+   "file": "game/graphics-cards/rivatntd3d.cfg",
+   "size": 14,
+   "sha256": "a96e01e209ef25f2c47b0cfb8e15b681b6c0a9ba296bb36968845e80f1349366"
+  },
+  {
+   "path": "valve/liblist.gam",
+   "file": "game/base/liblist.gam.br",
+   "size": 247,
+   "sha256": "3f7a7df28391d10e106665f54f886f0c3ec365065d867c93e518223a71421d9d"
+  },
+  {
+   "path": "valve/pak0.pak",
+   "file": "game/base/pak0.pak.br",
+   "size": 2692043,
+   "sha256": "075777b32f9023d0cda43d14a921de76e2b92dee0994fa75bfe4fda513c373b7"
+  },
+  {
+   "path": "valve/resource/GameUIScheme.res",
+   "file": "game/base/GameUIScheme.res.br",
+   "size": 10374,
+   "sha256": "f3f15f58e74f9353dc7eba1f89a240906e255c360cb71bcff4f5b0e95056b05d"
+  },
+  {
+   "path": "valve/rooms.lst",
+   "file": "game/base/rooms.lst",
+   "size": 198,
+   "sha256": "521849d70e2a7927e119e8c1fd438f4d43a80a68f447b4f1e85a01eea4f6b734"
+  },
+  {
+   "path": "valve/scripts/voicemodel.txt",
+   "file": "game/base/voicemodel.txt",
+   "size": 2,
+   "sha256": "811786ad1ae74adfdd20dd0372abaaebc6246e343aebd01da0bfc4c02bf0106c"
+  },
+  {
+   "path": "valve/spectatormenu.txt",
+   "file": "game/base/spectatormenu.txt.br",
+   "size": 1098,
+   "sha256": "759026435d26f1e924f6d3b3ae5cb72644ad01031a4292987f57b07d5815a153"
+  },
+  {
+   "path": "valve/spectcammenu.txt",
+   "file": "game/base/spectcammenu.txt.br",
+   "size": 768,
+   "sha256": "7414a4a09adfac4939a0328ef5c70a291ad0b5a15ec5d2da20b8d8299aebac05"
+  },
+  {
+   "path": "valve/spraypaint.wad",
+   "file": "game/base/spraypaint.wad.br",
+   "size": 87988,
+   "sha256": "bff7ad40b9b6ff446d56cf3fd05fd2e50c8d8d186dade45549e3313680815e82"
+  },
+  {
+   "path": "valve/sprites/camera.spr",
+   "file": "sprites/camera.spr.br",
+   "size": 1854,
+   "sha256": "90ea7528bb6e8a40f95cd7c787623f753cc2f777fe23b7f8ad95c9452411a512"
+  },
+  {
+   "path": "valve/sprites/icndeath.spr",
+   "file": "sprites/icndeath.spr.br",
+   "size": 1854,
+   "sha256": "4e81aa465f35635e32582b15106a0b13fd8f78fc33b08dbc03006c174b8c15e6"
+  },
+  {
+   "path": "valve/sprites/iflagblue.spr",
+   "file": "sprites/iflagblue.spr.br",
+   "size": 1854,
+   "sha256": "712bf723750220431bfdb1566f674e5c2d96e1b440adf2a90072f1c17f4be895"
+  },
+  {
+   "path": "valve/sprites/iflagred.spr",
+   "file": "sprites/iflagred.spr.br",
+   "size": 1854,
+   "sha256": "74701587c2b55b9d07df3980be2cf387382cc4f7a0602ea8f588b19103811ed2"
+  },
+  {
+   "path": "valve/sprites/iplayer.spr",
+   "file": "sprites/iplayer.spr.br",
+   "size": 1854,
+   "sha256": "2946561eeae1ff6d2ee7842ba9440bd0aff741f2c26d29471e4e6adfbf5831d5"
+  },
+  {
+   "path": "valve/sprites/iplayerblue.spr",
+   "file": "sprites/iplayerblue.spr.br",
+   "size": 1854,
+   "sha256": "fd7dc28e3bf5a9cd996632c1a3c4e07478f4f98c4a1a8ec27a300f401994b8ee"
+  },
+  {
+   "path": "valve/sprites/iplayerdead.spr",
+   "file": "sprites/iplayerdead.spr.br",
+   "size": 1854,
+   "sha256": "4e81aa465f35635e32582b15106a0b13fd8f78fc33b08dbc03006c174b8c15e6"
+  },
+  {
+   "path": "valve/sprites/iplayerred.spr",
+   "file": "sprites/iplayerred.spr.br",
+   "size": 1854,
+   "sha256": "1911e0020a6ec64580389feb3ff099869c172b0383e51404ef3f564024af8269"
+  },
+  {
+   "path": "valve/sprites/iunknown.spr",
+   "file": "sprites/iunknown.spr.br",
+   "size": 1854,
+   "sha256": "f3440fc31bb62ba325d7e759adf9ff8edd349e9231a0619bbc7004a86a1d1d23"
+  },
+  {
+   "path": "valve/sprites/shellchrome.spr",
+   "file": "sprites/shellchrome.spr.br",
+   "size": 4926,
+   "sha256": "7c6d3b5719cadce1f5ea55df021c4e5941c55d550e0686bb03a5ac78f0c350bc"
+  },
+  {
+   "path": "valve/sprites/tile.spr",
+   "file": "sprites/tile.spr.br",
+   "size": 4926,
+   "sha256": "68922842caa5bd50c43bf93fcf256ad09c6bf9e4f23f1dfb7730af4e8db4a4bd"
+  },
+  {
+   "path": "valve/sprites/voiceicon.spr",
+   "file": "sprites/voiceicon.spr.br",
+   "size": 1854,
+   "sha256": "989b1dacf1b4780fd34798ec72702b9de6832fcbc42d0a103e9c7dbd4549f930"
+  },
+  {
+   "path": "valve/valve.rc",
+   "file": "game/base/valve.rc.br",
+   "size": 356,
+   "sha256": "5b1b2dd68c2ff1fc6cda3f415cfa7087884ca075c371574aa19c1e4474c4d540"
+  },
+  {
+   "path": "valve/valvecomm.lst",
+   "file": "game/base/valvecomm.lst.br",
+   "size": 1053,
+   "sha256": "30302c2199deb7af370ee367eaeab9771414d1de16a4c947dcac5673b30ff4a8"
+  }
+ ]
+}
